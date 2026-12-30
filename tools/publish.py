@@ -1,10 +1,10 @@
 # site/ -> pub/ : גרסת GitHub, עם עמוד אמיתי לכל נושא בעברית ובאנגלית
 import subprocess,sys,time,shutil,os,re,json,html,datetime
 from playwright.sync_api import sync_playwright as P
-BASE='https://aviay138.github.io/alternativ/'
+BASE='https://alternativ.avihaydigital.com/'
 VERIFY=open('/home/claude/verify.txt').read().strip() if os.path.exists('/home/claude/verify.txt') else ''
 S='/home/claude/site/';O='/home/claude/pub/';today=datetime.date.today().isoformat();e=lambda s:html.escape(s,quote=True)
-keep={'.git','tools','og.jpg','icon.png','.nojekyll','README.md'}
+keep={'.git','CNAME','tools','og.jpg','icon.png','.nojekyll','README.md'}
 for f in os.listdir(O):
     if f not in keep: (shutil.rmtree if os.path.isdir(O+f) else os.remove)(O+f)
 shutil.copytree(S,O,dirs_exist_ok=True)
