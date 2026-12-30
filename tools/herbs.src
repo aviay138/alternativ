@@ -218,7 +218,7 @@ src: turm
 i: החומר שעושה פלפל חריף. על העור הוא שורף מעט, ואחר כך משתיק. | What makes chili hot. On skin it burns a little, and then it silences.
 g: כאבי ברכיים וידיים משחיקה | Knee and hand pain from wear | 2
 g: כאב גב תחתון, במדבקה או במשחה | Low back pain, as a patch or cream | 2
-g: כאב עצבי, במדבקה חזקה שרופא נותן | Nerve pain, as a strong patch given by a doctor | 3
+g: כאב עצבי, במדבקה חזקה שרופא נותן | Nerve pain, as a strong patch given by a doctor | 2
 w: הוא מפעיל שוב ושוב את חיישן החום של עצב הכאב, עד שהעצב מתרוקן מהחומר שמעביר כאב ונרגע. | It fires the heat sensor of the pain nerve again and again, until the nerve runs out of its pain messenger and quiets.
 best: משחה של 0.025 עד 0.075 אחוז, שכבה דקה, שלוש עד ארבע פעמים ביום, כל יום. מורחים בכפפה. | A 0.025 to 0.075 percent cream, a thin layer, three to four times a day, every day. Apply with a glove.
 alt: באוכל: חריף הוא תבלין טוב, אבל לא מטפל במפרק. | In food: chili is a good spice, but it does not treat a joint.
@@ -240,7 +240,7 @@ re: כמה ניסויים מצאו הקלה בגב לטווח קצר. האיכו
 src: back
 @chestnut
 i: זרע מבריק של עץ השדרות האירופי. גולמי הוא רעיל, ותמצית נקייה ממנו עוזרת לרגליים כבדות. | The shiny seed of the European avenue tree. Raw it is poisonous, and a clean extract helps heavy legs.
-g: רגליים כבדות, נפוחות וכואבות מאי־ספיקה ורידית | Heavy, swollen, aching legs from weak veins | 3
+g: רגליים כבדות, נפוחות וכואבות מאי־ספיקה ורידית | Heavy, swollen, aching legs from weak veins | 2
 w: אסצין מהדק את דופן הווריד ומקטין את הדליפה לרקמה, ולכן הנפיחות יורדת. | Aescin tightens the vein wall and lowers leakage into the tissue, so swelling goes down.
 best: כמוסות של תמצית תקנית שכתוב עליהן כמה אסצין יש, לפי התווית, אחרי שרופא ראה את הרגליים. | Capsules of a standardized extract that states its aescin content, by the label, after a doctor has seen the legs.
 alt: ג׳ל אסצין על עור שלם נעים לשוקיים. | Aescin gel on unbroken skin is pleasant for the calves.

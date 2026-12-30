@@ -39,5 +39,5 @@ def build(pair,known):
     D=[[pair(q[i],q[i+1]) for i in(0,2,4,6)] for q in map(S,L('dosha.src'))]
     for x in [*H.values(),*W.values()]:
         for k in x['src']:assert k in SRC or k in known,k
-    o="// הרחבות: עמוד לכל צמח, שיטות טיפול, נקודות, לשון ודושות. נבנה מ־i18n/*.src, כל משפט צריך שורה גם ב־en.js\nObject.assign(SRC,"+J(SRC)+");\nconst HX={\n"+",\n".join(f'{k}:{J(v)}' for k,v in H.items())+"\n};\nconst WAYS={\n"+",\n".join(f'{k}:{J(v)}' for k,v in W.items())+"\n};\nconst PX="+J(P)+";\nconst TONGUE="+J(T)+";\nconst DOSHA="+J(D)+";\n"
+    o="// הרחבות: עמוד לכל צמח, שיטות טיפול, נקודות, לשון ודושות. נבנה מ־i18n/*.src, כל משפט צריך שורה גם ב־en.js\nObject.assign(SRC,"+J(SRC)+");\nconst HX={\n"+",\n".join(f'{k}:{J(v)}' for k,v in H.items())+"\n};\nconst WAYS={\n"+",\n".join(f'{k}:{J(v)}' for k,v in W.items())+"\n};\nconst PTX="+J(P)+";\nconst TONGUE="+J(T)+";\nconst DOSHA="+J(D)+";\n"
     open('../site/deeper.js','w',encoding='utf8').write(o);print(len(H),'herbs',len(W),'ways',len(o))

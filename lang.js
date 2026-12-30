@@ -8,8 +8,8 @@ const setLang=(()=>{const HEB=/[א-ת]/,ATTR=['aria-label','placeholder'],root=d
   for(const a of ATTR)for(const e of document.body.querySelectorAll(`[${a}]`)){const v=e.getAttribute(a);if(HEB.test(v))nodes.push(()=>e.setAttribute(a,T(v)))}};
  // מאגרי התוכן: שומרים היכן ישב כל משפט ומחליפים במקום
  const scan=()=>{data=[];const seen=new Set(),go=o=>{if(!o||typeof o!=='object'||seen.has(o))return;seen.add(o);for(const k in o){const v=o[k];if(typeof v==='string'){if(HEB.test(v))data.push([o,k,v])}else go(v)}};
-  [LEVELS,STATES,SRC,HERBS,FOODS,POINTS,AREAS,C,DEEP,POSES,EATS,DRINKS,MENUS,FORMS,LAB,AROMA,BLENDS,SHOP,RITES,HEALERS,KINDS,PLACES,NEWS,THERAPIES,PATH,REIKI,KNOW,RSRC,RULES,RDAY,RFOOD,RNOT,RBC,STAGES,WHO,BABYN,CHILDN,ROOTS,MAKE,MEALS,GUIDE,WHATIS,MRULES,CACAO,DTIPS,NAT,GAPS,HX,WAYS,PX,TONGUE,DOSHA].forEach(go)};
- const load=()=>typeof TR_EN!=='undefined'?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='en.js?v=08014309';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
+  [LEVELS,STATES,SRC,HERBS,FOODS,POINTS,AREAS,C,DEEP,POSES,EATS,DRINKS,MENUS,FORMS,LAB,AROMA,BLENDS,SHOP,RITES,HEALERS,KINDS,PLACES,NEWS,THERAPIES,PATH,REIKI,KNOW,RSRC,RULES,RDAY,RFOOD,RNOT,RBC,STAGES,WHO,BABYN,CHILDN,ROOTS,MAKE,MEALS,GUIDE,WHATIS,MRULES,CACAO,DTIPS,NAT,GAPS,HX,WAYS,PTX,TONGUE,DOSHA].forEach(go)};
+ const load=()=>typeof TR_EN!=='undefined'?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='en.js?v=d388fd61';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
  return async(l,boot)=>{if(!nodes){grab();scan()}if(l==='en')try{await load()}catch{l='he'}
   LANG=l;root.lang=l;root.dir=l==='en'?'ltr':'rtl';for(const [o,k,v] of data)o[k]=T(v);for(const f of nodes)f();
   for(const b of document.querySelectorAll('.lang')){b.textContent=l==='en'?'עברית':'English';b.lang=l==='en'?'he':'en'}
