@@ -4,7 +4,8 @@ from playwright.sync_api import sync_playwright as P
 BASE='https://alternativ.avihaydigital.com/'
 VERIFY=open('/home/claude/verify.txt').read().strip() if os.path.exists('/home/claude/verify.txt') else ''
 S='/home/claude/site/';O='/home/claude/pub/';today=datetime.date.today().isoformat();e=lambda s:html.escape(s,quote=True)
-keep={'.git','CNAME','tools','og.jpg','icon.png','.nojekyll','README.md'}
+PWA='<link rel="manifest" href="/app.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="אלטרנטיב"><script>addEventListener("beforeinstallprompt",e=>{e.preventDefault();window.altIns=e;window.altInsUp?.()});if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").then(()=>navigator.serviceWorker.ready).then(r=>{if(matchMedia("(display-mode:standalone)").matches||navigator.standalone)r.active.postMessage("all")}).catch(()=>{}))</script>\n'
+keep={'app','.git','CNAME','tools','og.jpg','icon.png','.nojekyll','README.md'}
 for f in os.listdir(O):
     if f not in keep: (shutil.rmtree if os.path.isdir(O+f) else os.remove)(O+f)
 shutil.copytree(S,O,dirs_exist_ok=True)
@@ -22,7 +23,7 @@ def meta(t,d,url,alt,lang,typ='article',img=True):
 <meta property="og:image" content="{BASE}og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4efe3">
-'''
+{PWA}'''
 TX={'he':dict(site='אלטרנטיב',home='בית',feel='תחושות',herbs='צמחי מרפא',points='נקודות לחיצה',life='מעגל החיים',make='מכינים בבית',meals='מתכונים',lab='מעבדה טבעית',all='כל העמודים',open='לפתוח באתר האינטראקטיבי',other='English',used='למה משתמשים בו, ואיך',usedp='למה לוחצים עליה, ואיך',more='עוד בנושא',care='זהירות',
  foot='מידע כללי למבוגרים, לא אבחון ולא תחליף לרופא. התוכן נכתב בעזרת בינה מלאכותית ולא נבדק על ידי איש מקצוע רפואי. לא מפסיקים תרופה בגלל משהו שנכתב כאן.',em='מד"א 101. ער"ן 1201, בכל שעה. חשד להרעלה: 04-7771900.',emh='במצב חירום',about='מה האתר הזה',upd='עודכן',
  gt='כל המדריכים של אלטרנטיב: רפואה אלטרנטיבית מא׳ ועד ת׳',gd='כל עמודי האתר במקום אחד: תחושות, צמחי מרפא, נקודות לחיצה, מתכונים, שלבי החיים ומסורות מהעולם.',places='מקומות וקהילות',
@@ -36,7 +37,7 @@ VT={'what':('מהי רפואה אלטרנטיבית? מה עובד, מה לא ו
 'soul':('נפש ורוח: סוגי טיפול, רייקי ותרגול עצמי','Mind and spirit: therapies, reiki and self-practice'),'rambam':('בריאות לפי הרמב"ם: הנהגת היום והאוכל','Health according to Maimonides: the day and the table'),'know':('15 דברים שכדאי לדעת על בריאות טבעית','15 things worth knowing about natural health'),
 'healers':('איך בוחרים מטפל אלטרנטיבי: שאלות וסימני אזהרה','How to choose an alternative practitioner: questions and red flags'),'map':('קהילות אלטרנטיביות בעולם ובישראל: המפה המלאה','Alternative communities around the world: the full list'),'life':('מעגל החיים: בריאות טבעית מהיריון ועד זקנה','Circle of life: natural health from pregnancy to old age'),
 'meals':('מתכונים צמחיים בריאים לכל היום','Healthy plant-based recipes for the whole day'),'make':('אוכל טבעי שמכינים בבית: יוגורט, נבטים והחמצה','Natural food made at home: yoghurt, sprouts and ferments'),'cacao':('קקאו טקסי: איך מכינים ואיך עורכים טקס','Ceremonial cacao: how to prepare it and hold a ceremony'),
-'dance':('אקסטטיק דאנס: איפה רוקדים בישראל ובעולם','Ecstatic dance: where to dance around the world'),'roots':('רפואת עמי אמריקה: פרו, האמזונס ומרכז אמריקה','Indigenous medicine: Peru, the Amazon and Central America'),'ways':('שיטות טיפול טבעיות ומשלימות: 30 שיטות, מוסברות לעומק','Natural and complementary methods: 30 of them, explained in depth'),'tongue':('אבחון לשון: מה אומרים צבע הלשון, הציפוי והסדקים','Tongue reading: what the color, coating and cracks mean'),'dosha':('איזו דושה אני? שאלון ואטה, פיטה וקאפה','Which dosha am I? Vata, Pitta and Kapha quiz'),'method':('איך אנחנו עובדים: מקורות ודרגות ראיות','How we work: sources and evidence levels')}
+'dance':('אקסטטיק דאנס: איפה רוקדים בישראל ובעולם','Ecstatic dance: where to dance around the world'),'roots':('רפואת עמי אמריקה: פרו, האמזונס ומרכז אמריקה','Indigenous medicine: Peru, the Amazon and Central America'),'ways':('שיטות טיפול טבעיות ומשלימות: 30 שיטות, מוסברות לעומק','Natural and complementary methods: 30 of them, explained in depth'),'tongue':('אבחון לשון: מה אומרים צבע הלשון, הציפוי והסדקים','Tongue reading: what the color, coating and cracks mean'),'dosha':('איזו דושה אני? שאלון ואטה, פיטה וקאפה','Which dosha am I? Vata, Pitta and Kapha quiz'),'app':('אלטרנטיב בטלפון: אפליקציה חינם למסך הבית','Alternativ on your phone: a free home-screen app'),'method':('איך אנחנו עובדים: מקורות ודרגות ראיות','How we work: sources and evidence levels')}
 VT={k:v for k,v in VT.items()}
 JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class="soft small">${LEVELS[l].n}</span>`,esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
  const pg=document.getElementById('page');let t='',d='',b='';
@@ -156,6 +157,23 @@ for r,_,fs in os.walk(O):
             if f.endswith('.html'):
                 t=open(os.path.join(r,f)).read();n=re.sub(r'(href|src)="((?:\.\./)*[a-z0-9]+\.(?:css|js))"',lambda m:f'{m[1]}="{m[2]}?v={ver}"',t)
                 if n!=t:open(os.path.join(r,f),'w').write(n)
+# אפליקציה: מניפסט ושירות שעובד בלי רשת
+SC=[('לפי תחושה','/#feelings','feelings'),('צמחי מרפא','/#herbs','herbs'),('תרגול','/#practice','practice'),('מפת הקהילות','/#map','map')]
+json.dump({'id':'/','name':'אלטרנטיב','short_name':'אלטרנטיב','description':D,'lang':'he','dir':'rtl','start_url':'/','scope':'/','display':'standalone','background_color':'#f4efe3','theme_color':'#f4efe3','categories':['health','lifestyle'],'icons':[{'src':'/app/192.png','sizes':'192x192','type':'image/png'},{'src':'/app/512.png','sizes':'512x512','type':'image/png'},{'src':'/app/mask.png','sizes':'512x512','type':'image/png','purpose':'maskable'}],'screenshots':[{'src':f'/app/s{i}.png','sizes':'780x1688','type':'image/png','form_factor':'narrow'} for i in(1,2,3)],'shortcuts':[{'name':n,'url':u,'icons':[{'src':f'/app/{i}.png','sizes':'96x96','type':'image/png'}]} for n,u,i in SC]},open(O+'app.webmanifest','w'),ensure_ascii=False)
+al=[os.path.relpath(os.path.join(r,f),O) for r,_,fs in os.walk(O) if '.git' not in r and os.path.relpath(r,O).split('/')[0] in('.','art','body','fonts') for f in fs]
+v=lambda f:'/'+f+(f'?v={ver}' if f.endswith(('.js','.css')) and '/' not in f else '')
+core=['/']+[v(f) for f in al if (f.endswith(('.js','.css')) and '/' not in f and f not in('rail.js','sw.js')) or f.startswith('fonts/') or re.match(r'art/(mark|edge|figure|figure-on|paper-day|enso-day|hills-wide-day|line-day)\.webp',f) or f=='icon.svg']
+rest=[v(f) for f in al if f.startswith(('art/','body/')) and v(f) not in core]+['https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js']
+open(O+'sw.js','w').write('''// נוצר ב־publish.py. ליבה נשמרת מיד; כל הציורים נשמרים כשהאתר מותקן כאפליקציה.
+const N='alt-'''+ver+"',CORE="+json.dumps(core)+",REST="+json.dumps(rest)+''';
+addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>c.addAll(CORE)).then(()=>skipWaiting())));
+addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==N&&x.startsWith('alt-')).map(x=>caches.delete(x)))).then(()=>clients.claim())));
+addEventListener('message',e=>{if(e.data==='all')e.waitUntil(caches.open(N).then(async c=>{for(const u of REST)if(!await c.match(u))try{const r=await fetch(u);if(r.ok)await c.put(u,r)}catch{}}))});
+addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET')return;const u=new URL(q.url),me=u.origin===location.origin;if(!me&&!REST.includes(q.url))return;
+ if(q.mode==='navigate'){e.respondWith(fetch(q).then(r=>{if(r.ok){const k=r.clone();caches.open(N).then(c=>c.put(u.pathname==='/'?'/':q.url.split('#')[0],k)).catch(()=>{})}return r}).catch(async()=>await caches.match(q.url.split('#')[0])||await caches.match('/')));return}
+ e.respondWith(caches.match(q).then(h=>h||fetch(q).then(r=>{if(me&&r.ok&&/^\\/(art|body|fonts)\\/|\\?v=/.test(u.pathname+u.search)){const k=r.clone();caches.open(N).then(c=>c.put(q,k))}return r})))});
+''')
+print('app core',len(core),'rest',len(rest))
 # בדיקת קישורים
 bad=set();heb=set()
 for r,_,fs in os.walk(O):
@@ -164,7 +182,7 @@ for r,_,fs in os.walk(O):
         if f!='index.html':continue
         t=open(os.path.join(r,f)).read()
         for m in re.findall(r'(?:href|src)="([^"#?][^"]*)"',t):
-            if re.match(r'https?:|mailto|data:',m):continue
+            if re.match(r'https?:|mailto|data:|/',m):continue
             q=os.path.normpath(os.path.join(r,m.split('#')[0].split('?')[0]))
             if os.path.isdir(q):q+='/index.html'
             if not os.path.exists(q):bad.add(m)

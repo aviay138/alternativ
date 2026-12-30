@@ -1,6 +1,6 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1}  # מקור צר מ־960: 1 = להשתמש במקור
+SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1}  # מקור צר מ־960: 1 = להשתמש במקור
 P='''h-chamomile|Kamomillasaunio (Matricaria recutita).JPG|kallerna|CC BY-SA 3.0
 h-lemonbalm|Lemon balm plant.jpg|Amitchell125|CC BY-SA 4.0
 h-lavender|Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg|Wilfredo Rodríguez|CC0
@@ -58,6 +58,32 @@ rambam|Oliven V1.jpg|Poyraz 72|CC BY-SA 4.0
 know|Dülmen, Wildpark -- 2015 -- 8871-7.jpg|Dietmar Rabich|CC BY-SA 4.0
 herbs|Hibiscus Delight tisane.jpg|Violette79|CC BY 2.0
 ways|Dülmen, Wildpark -- 2018 -- 1417-21.jpg|Dietmar Rabich|CC BY-SA 4.0
+o-cedar|Moroccan Atlantic cedar.jpg|Nikos D. Karabelas|CC BY 4.0
+o-orange|Oranges - whole-halved-segment.jpg|Ivar Leidus|CC BY-SA 4.0
+o-lemon|P1030323.JPG|Elena Chochkova|CC BY-SA 4.0
+o-bergamot|Bergamot orange - whole and slice.jpg|Ivar Leidus|CC BY-SA 4.0
+o-geranium|(MHNT) Pelargonium graveolens flower and leaves.jpg|Didier Descouens|CC BY-SA 4.0
+o-teatree|Melaleuca alternifolia flowers.jpg|Geoff Derrin|CC BY-SA 4.0
+o-eucal|Eucalyptus globulus subsp. maidenii.jpg|Ian Brooker, David Kleinig|CC BY 3.0 AU
+o-boswellia|Boswellia sacra.jpg|Scott Zona|CC BY 2.0
+o-patchouli|Pogostemon cablin 001.jpg|Valérie75|CC BY-SA 3.0
+o-vetiver|Vetiver grass.jpg|Ratel|CC BY-SA 4.0
+o-ylang|Cananga odorata 01.JPG|Vinayaraj|CC BY-SA 3.0
+o-rosemary|Rosemary in bloom.JPG|Margalob|CC BY-SA 4.0
+o-muna|Muña.jpg|Digary|CC BY-SA 4.0
+o-uncaria|Uncaria tomentosa.png|Vangeliq.petrova|CC BY-SA 4.0
+o-croton|Sangre de Grado.jpg|natikka|CC BY 2.5
+o-cinchona|Starr 020501-0057 Cinchona pubescens.jpg|Forest & Kim Starr|CC BY 3.0
+o-guayusa|View of Ilex guayusa from above.jpg|Anna Premo|Free Art License
+o-matico|Buddleja globosa.jpg|Corsario CL|CC BY-SA 4.0
+o-chia|Salvia hispanica kz2.jpg|Krzysztof Ziarnek|CC BY-SA 4.0
+o-opuntia|Dikenli İncir (Opuntia ficus-indica) Gaziantep Turkey.IMG 1104.jpg|YG01|CC BY 4.0
+o-epazote|Dysphania ambrosioides NRCS-1 (cropped).jpg|Robert H. Mohlenbrock|Public domain
+o-lobata|Neurolaena lobata, known as Jackass Bitters. (9239761603).jpg|Dick Culbert|CC BY 2.0
+o-coca|Erythroxylum coca - Köhler–s Medizinal-Pflanzen-204.jpg||
+o-mate|Ilex paraguariensis - Köhler–s Medizinal-Pflanzen-074.jpg||
+o-boldo|Peumus boldus - Köhler–s Medizinal-Pflanzen-104.jpg||
+o-quassia|Quassia amara - Köhler–s Medizinal-Pflanzen-117.jpg||
 g-kapha|Pomegranate (opened).jpg|Ivar Leidus|CC BY-SA 4.0
 b-chamomile|Matricaria recutita - Köhler–s Medizinal-Pflanzen-091.jpg||
 b-lemonbalm|Melissa officinalis - Köhler–s Medizinal-Pflanzen-094.jpg||
