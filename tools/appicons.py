@@ -15,7 +15,7 @@ three=open('/home/claude/geo/node_modules/three/build/three.min.js').read()
 s=subprocess.Popen([sys.executable,'-m','http.server','8171','-d','/home/claude/site'],stdout=-3,stderr=-3);time.sleep(1)
 try:
     with P() as p:
-        g=p.chromium.launch(args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist']).new_page(viewport={'width':390,'height':844},device_scale_factor=2)
+        g=p.chromium.launch(args=['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist']).new_page(user_agent='bot',viewport={'width':390,'height':844},device_scale_factor=2)
         g.route('**/three.min.js',lambda r:r.fulfill(body=three,content_type='text/javascript'));g.route('https://upload.wikimedia.org/**',lambda r:r.abort())
         g.goto('http://localhost:8171/index.html');g.wait_for_timeout(9000);g.screenshot(path=O+'s1.png')
         g.evaluate("location.hash='kitchen'");g.wait_for_timeout(1200);g.evaluate("document.getElementById('e-0').scrollIntoView()");g.wait_for_timeout(1200);g.screenshot(path=O+'s2.png')

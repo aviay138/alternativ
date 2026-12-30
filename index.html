@@ -17,8 +17,8 @@
 <link rel="manifest" href="/app.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="אלטרנטיב"><script>addEventListener("beforeinstallprompt",e=>{e.preventDefault();window.altIns=e;window.altInsUp?.()});if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").then(()=>navigator.serviceWorker.ready).then(r=>{if(matchMedia("(display-mode:standalone)").matches||navigator.standalone)r.active.postMessage("all")}).catch(()=>{}))</script>
 <link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "אלטרנטיב", "alternateName": ["Alternativ", "אלטרנטיב רפואה אלטרנטיבית"], "url": "https://alternativ.avihaydigital.com/", "inLanguage": ["he", "en"], "description": "אלטרנטיב: מדריך לטיפול אלטרנטיבי וטבעי. כותבים מה מרגישים ומקבלים צמחי מרפא, נקודות לחיצה, תנועה ואוכל, עם דרגת ראיות ואזהרות."}</script>
-<link rel="stylesheet" href="style.css?v=e9248be6">
-<script>try{if(localStorage.getItem('alt-theme')==='dark')document.documentElement.dataset.theme='dark';if(localStorage.getItem('alt-lang')==='en')document.documentElement.classList.add('wait')}catch{}</script>
+<link rel="stylesheet" href="style.css?v=08c09b59">
+<script>try{if(localStorage.getItem('alt-theme')==='dark')document.documentElement.dataset.theme='dark';if(localStorage.getItem('alt-lang')==='en')document.documentElement.classList.add('wait')}catch{}if((!location.hash||location.hash==='#home')&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!/bot|crawl|spider|lighthouse/i.test(navigator.userAgent)){document.documentElement.classList.add('intro');setTimeout(()=>{if(!document.getElementById('intro'))document.documentElement.classList.remove('intro')},6000)}</script>
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -41,6 +41,7 @@
   <div id="bloom" aria-hidden="true"></div><div class="hills"></div>
  </section>
  <a id="getapp" href="#app"><span class="w"><img src="art/mark.webp" width="200" height="200" alt=""><b>להוסיף את אלטרנטיב לטלפון</b><span class="btn">איך מוסיפים</span></span></a>
+ <p id="again" class="w"><button data-intro>לראות שוב את מופע הכניסה</button></p>
  <section class="sec" id="feelings"><div class="w"><div class="fh"><div><h2>מה מרגישים?</h2><p class="soft">כותבים מילה, או פותחים אזור.</p></div><input type="search" id="ff" autocomplete="off" aria-label="מה מרגישים?" placeholder="למשל: בטן, צוואר, לא נרדם"></div>
   <div class="conds" id="fr" hidden aria-live="polite"></div><div id="areas"></div><p id="tobody"><a class="btn" href="#body">לבחור על ציור של הגוף</a></p><div id="saved" hidden style="margin-top:34px"></div></div></section>
  <section class="sec"><div class="w"><h2>מה עוד יש כאן</h2><div class="worlds" id="worlds"></div><h3 class="mt">עוד נושאים וכלים</h3><div class="tops" id="tops"></div></div></section>
@@ -67,8 +68,9 @@
 <dialog id="find" aria-label="חיפוש באתר"><div class="w"><div class="dh"><input id="q" type="search" autocomplete="off" aria-label="מה לחפש" placeholder="תחושה, צמח, מתכון, מקום"><button class="btn" data-close>סגירה</button></div><div id="res" class="res" aria-live="polite"></div></div></dialog>
 <dialog id="menu" aria-label="כל האתר"><div class="w"><div class="dh" style="justify-content:space-between"><span class="logo"><img src="art/mark.webp" width="200" height="200" alt="">אלטרנטיב</span><button class="btn" data-close>סגירה</button></div><nav class="all" id="all"></nav></div></dialog>
 
-<script src="art.js?v=e9248be6"></script><script src="lang.js?v=e9248be6"></script><script src="data.js?v=e9248be6"></script><script src="deep.js?v=e9248be6"></script><script src="life.js?v=e9248be6"></script><script src="mind.js?v=e9248be6"></script><script src="rambam.js?v=e9248be6"></script><script src="ages.js?v=e9248be6"></script><script src="roots.js?v=e9248be6"></script><script src="more.js?v=e9248be6"></script><script src="photos.js?v=e9248be6"></script><script src="deeper.js?v=e9248be6"></script><script src="visuals.js?v=e9248be6"></script><script src="world.js?v=e9248be6"></script><script src="points.js?v=e9248be6"></script><script src="body.js?v=e9248be6"></script>
-<script src="app.js?v=e9248be6"></script>
+<script src="art.js?v=08c09b59"></script><script src="lang.js?v=08c09b59"></script><script src="data.js?v=08c09b59"></script><script src="deep.js?v=08c09b59"></script><script src="life.js?v=08c09b59"></script><script src="mind.js?v=08c09b59"></script><script src="rambam.js?v=08c09b59"></script><script src="ages.js?v=08c09b59"></script><script src="roots.js?v=08c09b59"></script><script src="more.js?v=08c09b59"></script><script src="photos.js?v=08c09b59"></script><script src="deeper.js?v=08c09b59"></script><script src="visuals.js?v=08c09b59"></script><script src="world.js?v=08c09b59"></script><script src="points.js?v=08c09b59"></script><script src="body.js?v=08c09b59"></script>
+<script src="book.js?v=08c09b59"></script><script src="intro.js?v=08c09b59"></script>
+<script src="app.js?v=08c09b59"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="bloom.js?v=e9248be6"></script>
+<script src="bloom.js?v=08c09b59"></script>
 </body></html>
