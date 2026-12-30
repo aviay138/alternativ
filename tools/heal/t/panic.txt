@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: anxiety
+kind: mind
+src: NICE: הטיפולים המומלצים בהפרעת פאניקה | https://www.nice.org.uk/guidance/cg113/ifp/chapter/What-treatments-should-I-be-offered-for-panic-disorder | NICE: recommended treatments for panic disorder
+src: The Matrix, NHS Scotland: פאניקה, סיכום ראיות | https://matrix.nhs.scot/evidence-summaries/mental-health-difficulties-across-the-lifespan/panic-disorder-with-or-without-agoraphobia/ | The Matrix, NHS Scotland: panic disorder evidence summary
+== he
+n: התקפי חרדה ופאניקה
+s: פאניקה התקף חרדה התקפים דופק מהיר חנק רעד מחנק פחד למות פחד להשתגע
+i: גל של פחד שמגיע לשיא תוך דקות, עם דופק מהיר, חנק ורעד. הוא מפחיד מאוד, הוא עובר, ויש לו טיפול שעובד.
+what: בהתקף הגוף מפעיל אזעקת סכנה בלי סכנה. הלב דוהר, הנשימה מהירה, הידיים מעקצצות והראש אומר "אני מת" או "אני משתגע". רוב ההתקפים מגיעים לשיא בתוך עשר דקות ודועכים.
+what: מה שמשאיר את הפאניקה בחיים הוא הפחד מההתקף הבא. מתחילים להימנע מאוטובוס, מקניון או מנהיגה, והעולם מתכווץ. לכן הטיפול לא מלמד להימנע מהגל, אלא לגלות שאפשר לעבור אותו.
+now: אומרים בקול: "זה התקף פאניקה. הוא לא מסוכן, והוא יעבור."
+now: נושפים לאט, ארוך יותר מהשאיפה, במשך כמה דקות. לא נושמים עמוק ומהר, כי זה מגביר את הסחרחורת.
+now: מחפשים חמישה דברים בחדר ואומרים את שמם, ומרגישים את כפות הרגליים על הרצפה.
+now: אם אפשר, נשארים במקום עד שהגל יורד. לברוח מלמד את המוח שהייתה סכנה.
+help: CBT לפאניקה | לומדים מה הגוף עושה, ופוגשים בהדרגה את התחושות והמקומות שמפחידים. לפי NICE, מכל הטיפולים שנבדקו התועלת של טיפול נפשי נשמרת הכי הרבה זמן. | 3 | g-cbt
+help: עזרה עצמית מודרכת | ספר או תוכנית דיגיטלית לפי עקרונות CBT, עם ליווי של איש מקצוע. | 3
+help: תרופה | נוגדי דיכאון ממשפחת SSRI הם אפשרות מוכרת. ההשפעה לוקחת שבועות, ומפסיקים רק בהדרגה ועם רופא. | 3
+help: תנועה קבועה | הליכה מהירה או ריצה קלה מרגילה לדופק גבוה ולהתנשפות, בלי שזה אומר סכנה. | 2 | i-k-move
+help: מדיטציה והרפיה | מתאימות לתרגול יומי בין ההתקפים. אם עצימת עיניים מפחידה, מתרגלים בעיניים פקוחות. | 2 | g-medit
+trad: סין | פאניקה מתוארת כ"צ׳י שרץ למעלה כמו גורים". לוחצים על PC6 ו־HT7 ומחממים כפות רגליים.
+trad: האנדים | סוסטו, הבהלה, מטופלת בקריאה בשם, בעשבים ובנוכחות של הקהילה.
+live: פחות קפאין, מעט אלכוהול ושינה סדירה מורידים את רמת הדריכות. כדאי לבחור מקום אחד שנמנעתם ממנו ולחזור אליו בצעדים קטנים, קודם עם מישהו ואחר כך לבד.
+dr: כאב לוחץ בחזה, התעלפות או קוצר נשימה בפעם הראשונה: חייגו 101. לא מניחים לבד שזו פאניקה.
+dr: ההתקפים חוזרים, או שהתחלתם להימנע ממקומות
+dr: יש דיכאון, שימוש באלכוהול כדי להירגע, או מחשבות לפגוע בעצמכם. ער"ן: 1201
+== en
+n: Panic attacks
+s: panic attack racing heart choking shaking fear of dying agoraphobia
+i: A wave of fear that peaks within minutes, with a racing heart, choking and shaking. It is terrifying, it passes, and there is treatment that works.
+what: In an attack the body sounds a danger alarm without danger. The heart races, breathing speeds up, hands tingle and the mind says "I am dying" or "I am going mad". Most attacks peak within ten minutes and fade.
+what: What keeps panic alive is fear of the next attack. People start avoiding buses, malls or driving, and the world shrinks. So treatment does not teach you to dodge the wave but to find that you can ride it.
+now: Say aloud: "This is a panic attack. It is not dangerous and it will pass."
+now: Breathe out slowly, longer than you breathe in, for a few minutes. Avoid fast deep breaths, which increase dizziness.
+now: Find five things in the room and name them. Feel your feet on the floor.
+now: If you can, stay where you are until the wave drops. Running away teaches the brain there was danger.
+help: CBT for panic | You learn what the body is doing and gradually meet the feelings and places that frighten you. According to NICE, of the treatments studied the benefits of psychological treatment last longest. | 3 | g-cbt
+help: Guided self-help | A book or digital programme based on CBT, with a professional checking in. | 3
+help: Medicine | SSRI antidepressants are an established option. They take weeks to work, and are stopped only gradually and with a doctor. | 3
+help: Regular movement | Brisk walking or easy running gets you used to a fast pulse that does not mean danger. | 2 | i-k-move
+help: Meditation and relaxation | Good for daily practice between attacks. If closed eyes frighten you, keep them open. | 2 | g-medit
+trad: China | Panic is described as "running piglets", qi rushing upwards. PC6 and HT7 are pressed and the feet warmed.
+trad: The Andes | Susto, fright, is treated by calling the person's name, with herbs and the presence of the community.
+live: Less caffeine, little alcohol and steady sleep lower the level of alarm. Choose one place you have been avoiding and return to it in small steps, first with someone and then alone.
+dr: Pressing chest pain, fainting or breathlessness for the first time: call an ambulance. Do not assume it is panic.
+dr: Attacks keep returning, or you have begun to avoid places
+dr: There is depression, drinking to calm down, or thoughts of harming yourself. In Israel call ERAN, 1201

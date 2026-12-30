@@ -1,0 +1,45 @@
+date: 2026-12-31
+icon: cough
+kind: body
+src: קוקריין: תרגילי נשימה למבוגרים עם אסתמה | https://www.cochrane.org/evidence/CD001277 | Cochrane: breathing exercises for adults with asthma
+src: PubMed: הסקירה המלאה, 2020 | https://pubmed.ncbi.nlm.nih.gov/32212422/ | PubMed: the full review, 2020
+== he
+n: אסתמה
+s: אסטמה אסתמה קצרת צפצופים משאף ונטולין קוצר נשימה סימפונות
+i: דרכי אוויר רגישות שמתכווצות ומתנפחות. המשאף מגן, ותרגול נשימה, אוויר נקי וזיהוי של מה שמעורר מוסיפים שקט.
+what: באסתמה הסימפונות דלוקים קצת כל הזמן, גם כשמרגישים טוב. מגע עם אבק, אבקה, קור, וירוס, עשן או מאמץ מכווץ אותם, ואז יש צפצוף, שיעול ולחץ. לכן יש שני סוגי משאפים: אחד שמרגיע דלקת לאורך זמן, ואחד שפותח מהר.
+what: מי שצריך את המשאף הפותח שוב ושוב אינו "רגיל לזה". זה סימן שהדלקת לא מאוזנת ושצריך לשנות טיפול.
+now: בהתקף: יושבים זקוף, משתמשים במשאף הפותח לפי התוכנית שקיבלתם מהרופא, רצוי עם ספייסר, ונושפים לאט.
+now: מתרחקים מהעשן, מהאבק או מהקור.
+now: אם אין שיפור תוך דקות, או שקשה לדבר: 101.
+help: משאף מונע | הטיפול שמונע התקפים קשים ומוות. לוקחים גם בימים טובים. | 3
+help: תרגילי נשימה | בוטייקו, נשימה סרעפתית ויוגית. לפי קוקריין, 22 מחקרים ו־2,880 משתתפים, הם כנראה משפרים איכות חיים באסתמה קלה עד בינונית. לצד המשאף, לא במקומו. | 2 | practice
+help: תוכנית פעולה כתובה | מה עושים בירוק, בצהוב ובאדום. מפחיתה ביקורים במיון. | 3
+help: תנועה | שחייה והליכה משפרות כושר. מתחממים לאט, ולוקחים משאף לפני אם הרופא אמר. | 2 | i-k-move
+help: שמנים אתריים ועשן צמחים | עלולים לעורר התקף. מוותרים. | 0
+trad: סין | מחזקים ריאה וכליה, עם דיקור וצמחים. חלק מהצמחים מכילים אפדרה, שמסוכנת ללב.
+trad: יוון ומצרים | שאפו אדים של צמחים. חלק מהתרופות הפותחות של היום הגיעו מחומר דומה, של צמח הבלדונה.
+live: מצעים במים חמים, בלי עישון בבית, בלי עובש. חיסון שפעת. רושמים מתי זה קורה, וכך מגלים את המעורר. כדורי איבופרופן ואספירין מחמירים אצל חלק מהאנשים.
+dr: קשה לדבר במשפטים, שפתיים כחולות, או שהמשאף לא עוזר: 101
+dr: צריכים משאף פותח יותר מפעמיים בשבוע, או מתעוררים בלילה
+dr: היריון עם אסתמה: ממשיכים טיפול ונמצאים במעקב
+== en
+n: Asthma
+s: asthma wheezing inhaler ventolin shortness of breath bronchi
+i: Sensitive airways that tighten and swell. The inhaler protects, and breathing practice, clean air and knowing your triggers add calm.
+what: In asthma the airways are slightly inflamed all the time, even when you feel well. Dust, pollen, cold, a virus, smoke or effort tightens them, and then come wheezing, cough and pressure. So there are two kinds of inhaler: one calms inflammation over time and one opens quickly.
+what: Needing the reliever again and again is not something to get used to. It means inflammation is not controlled and treatment should change.
+now: In an attack: sit upright, use the reliever according to the plan from your doctor, preferably with a spacer, and breathe out slowly.
+now: Move away from smoke, dust or cold.
+now: No improvement within minutes, or hard to speak: call an ambulance.
+help: Preventer inhaler | The treatment that prevents severe attacks and death. Take it on good days too. | 3
+help: Breathing exercises | Buteyko, diaphragmatic and yogic breathing. According to Cochrane, 22 studies with 2,880 people, they probably improve quality of life in mild to moderate asthma. Beside the inhaler, not instead. | 2 | practice
+help: A written action plan | What to do in green, yellow and red. Reduces emergency visits. | 3
+help: Movement | Swimming and walking build fitness. Warm up slowly, and use an inhaler first if your doctor said so. | 2 | i-k-move
+help: Essential oils and herbal smoke | They can set off an attack. Skip them. | 0
+trad: China | Lung and kidney are strengthened with acupuncture and herbs. Some formulas hold ephedra, which is risky for the heart.
+trad: Greece and Egypt | They inhaled plant vapours. Some of today's opening medicines came from a similar compound in belladonna.
+live: Hot-wash bedding, no smoking at home, no mould. A flu vaccine. Note when it happens and you will find the trigger. Ibuprofen and aspirin make some people worse.
+dr: Hard to speak in sentences, blue lips, or the inhaler does not help: call an ambulance
+dr: Needing the reliever more than twice a week, or waking at night
+dr: Pregnancy with asthma: continue treatment and stay in follow-up

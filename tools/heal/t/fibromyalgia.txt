@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: muscles
+kind: body
+src: NCCIH: גוף־נפש בפיברומיאלגיה, מה המחקר אומר | https://nccih.nih.gov/health/providers/digest/fibromyalgia-science | NCCIH: mind and body practices for fibromyalgia
+src: NCCIH: פיברומיאלגיה לעומק | https://nccih.nih.gov/health/fibromyalgia | NCCIH: fibromyalgia in depth
+== he
+n: פיברומיאלגיה
+s: פיברומיאלגיה דאבת שרירים כאב בכל הגוף ערפל מוח עייפות כאב כרוני נקודות רגישות
+i: כאב בכל הגוף, עייפות ושינה שלא מרעננת. הכאב אמיתי, גם כשהבדיקות תקינות, ותנועה עדינה היא התרופה הבדוקה ביותר.
+what: בפיברומיאלגיה מערכת העצבים מגבירה את הווליום של הכאב. מגע רגיל, רעש או קור מרגישים חזק מדי. אין פגיעה בשריר או במפרק, ולכן הצילומים תקינים. מתלווים אליה עייפות, "ערפל", בטן רגישה ומצב רוח ירוד.
+what: מי שחי עם זה שמע לא פעם "אין לך כלום". יש לך. האבחון נעשה לפי התסמינים, אחרי שבודקים שאין מחלה אחרת כמו בלוטת תריס או דלקת מפרקים.
+now: מקלחת חמה או כרית חום, ואז חמש דקות של תנועה איטית.
+now: מחלקים את המשימה לשלושה חלקים עם מנוחה באמצע, גם ביום טוב.
+now: נשיפה ארוכה, והרפיה מכפות הרגליים למעלה.
+help: פעילות אירובית הדרגתית | הליכה, מים או אופניים. מתחילים מתחת ליכולת ומוסיפים לאט. | 3 | i-k-move
+help: טאי צ׳י | בניסוי עם 226 משתתפים, במשך שנה, הוא עזר כמו פעילות אירובית או יותר. | 2 | g-taichi
+help: CBT ומיינדפולנס | מקלים על כאב, על שינה ועל הפחד מתנועה. | 2 | g-cbt
+help: דיקור | תוצאות סותרות. יש מחקרים עם הקלה, ומול דיקור מדומה ההבדל קטן או נעלם. | 1 | g-acup
+help: עיסוי ומים חמים | הקלה קטנה וזמנית. לבקש מגע עדין. | 2 | g-massage
+help: תרופות | כמה תרופות עוזרות לחלק מהאנשים. אופיואידים לא מומלצים. | 2
+trad: סין | "תקיעות של צ׳י ודם". חימום, תנועה איטית ודיקור.
+trad: רחצה | מעיינות חמים בישראל, בטורקיה וביפן. בלנאותרפיה נבדקה והקלה במידה מתונה.
+live: שינה היא טיפול: שעה קבועה, חדר חשוך, ובדיקת דום נשימה אם נוחרים. "לרוץ" ביום טוב ולקרוס אחר כך מזין את המעגל, ולכן עושים כל יום בערך אותו דבר. קבוצת תמיכה מחזירה תחושה שלא המצאתם את זה.
+dr: מפרק נפוח, חום, ירידה במשקל או חולשה אמיתית בשריר: לא פיברומיאלגיה עד שבדקו
+dr: כאב חדש שונה מהרגיל
+dr: ייאוש מהכאב. ער"ן 1201
+== en
+n: Fibromyalgia
+s: fibromyalgia widespread pain chronic pain brain fog tender points fatigue
+i: Pain all over, exhaustion and sleep that does not refresh. The pain is real even when tests are normal, and gentle movement is the best-tested medicine.
+what: In fibromyalgia the nervous system turns up the volume of pain. Ordinary touch, noise or cold feels too strong. Muscles and joints are not damaged, so scans are normal. Fatigue, "fog", a sensitive belly and low mood come along.
+what: People living with it have often heard "there is nothing wrong with you". There is. Diagnosis goes by symptoms, after checking for other illness such as thyroid disease or arthritis.
+now: A warm shower or heat pad, then five minutes of slow movement.
+now: Split the task in three with rest between, even on a good day.
+now: A long out-breath, relaxing from the feet up.
+help: Gradual aerobic exercise | Walking, water or cycling. Start below your ability and add slowly. | 3 | i-k-move
+help: Tai chi | In a year-long trial of 226 people it helped as much as aerobic exercise or more. | 2 | g-taichi
+help: CBT and mindfulness | Ease pain, sleep and fear of movement. | 2 | g-cbt
+help: Acupuncture | Mixed results. Some studies show relief, and beside sham the difference is small or vanishes. | 1 | g-acup
+help: Massage and warm water | Small, temporary relief. Ask for a light touch. | 2 | g-massage
+help: Medicines | A few help some people. Opioids are not recommended. | 2
+trad: China | "Stuck qi and blood". Warmth, slow movement and acupuncture.
+trad: Bathing | Hot springs in Israel, Turkey and Japan. Balneotherapy was studied and eased pain moderately.
+live: Sleep is treatment: a fixed hour, a dark room, and a check for apnoea if you snore. Running on a good day and crashing after feeds the loop, so do about the same every day. A support group reminds you that you did not invent it.
+dr: A swollen joint, fever, weight loss or true muscle weakness: not fibromyalgia until checked
+dr: New pain unlike the usual
+dr: Despair over pain: call for help. In Israel, ERAN 1201

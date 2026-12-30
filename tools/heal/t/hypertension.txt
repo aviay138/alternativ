@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: legs
+kind: body
+src: NCCIH: גישות משלימות ליתר לחץ דם | https://www.nccih.nih.gov/health/providers/digest/Hypertension-science | NCCIH: complementary approaches for hypertension
+src: NCCIH: יתר לחץ דם | https://nccih.nih.gov/health/hypertension | NCCIH: hypertension
+== he
+n: לחץ דם גבוה
+s: יתר לחץ דם לחץ דם גבוה היפרטנשן לחץ 140 90 מלח לב
+i: כמעט תמיד בלי שום סימן, ולכן מודדים. אוכל, תנועה, נשימה ולפעמים תרופה מורידים אותו ושומרים על הלב, המוח והכליות.
+what: לחץ דם הוא הכוח שהדם מפעיל על דופן העורקים. כשהוא גבוה שנים, הדופן מתקשה, הלב מתאמץ, והסיכון לשבץ, להתקף לב ולמחלת כליות עולה. ברוב המקרים אין סיבה אחת: תורשה, גיל, מלח, משקל, מתח ודום נשימה בשינה מצטרפים.
+what: מספר אחד במרפאה לא מספיק. מודדים בבית, בישיבה, אחרי חמש דקות מנוחה, פעמיים בבוקר ופעמיים בערב במשך שבוע, ומביאים את הממוצע לרופא.
+now: יושבים, רגליים על הרצפה, גב נשען. חמש דקות שקט, ואז מודדים שוב.
+now: נושמים לאט, כשש נשימות בדקה, במשך חמש עד עשר דקות.
+now: לא נבהלים ממדידה אחת גבוהה בלי תסמינים. מודדים שוב, ומדברים עם הרופא.
+help: פחות מלח, יותר צמחים | תזונת DASH או ים־תיכונית: ירקות, קטניות, דגן מלא, אגוזים, ומעט אוכל מעובד. | 3 | i-k-salt
+help: תנועה | הליכה מהירה ברוב ימי השבוע, ופעמיים בשבוע כוח. | 3 | i-k-move
+help: תרופה | כששינוי באורח החיים לא מספיק. היא מונעת שבץ והתקפי לב. לא מפסיקים לבד גם כשהמספרים טובים. | 3
+help: מדיטציה, יוגה וטאי צ׳י | לפי NCCIH, השפעה קטנה ומועילה, כתוספת. | 2 | g-taichi
+help: סלק והיביסקוס | מיץ סלק וחליטת היביסקוס מורידים מעט. מי שכבר לוקח תרופה ממשיך למדוד. | 2 | i-e-6
+help: תמצית שום | הורדה קטנה במחקרים חלשים. מגבירה דימום עם מדללי דם. | 2 | i-e-9
+trad: סין | "יאנג של הכבד עולה": כעס ומתח שעולים לראש. לוחצים על LR3 ומרגיעים.
+trad: אפריקה | כרכדה, תה היביסקוס אדום, נשתה קר במצרים ובסודן.
+live: אלכוהול, עישון, ליקריץ אמיתי וכדורי איבופרופן מעלים לחץ. שינה מעל שש שעות עוזרת. אם נוחרים ומתעוררים עייפים, בודקים דום נשימה.
+dr: מעל 180/120 עם כאב בחזה, קוצר נשימה, חולשה בצד אחד, בלבול או הפרעה בראייה: 101
+dr: ממוצע ביתי של 135/85 ומעלה
+dr: היריון עם לחץ דם גבוה, כאב ראש או ראייה מטושטשת: בדיקה באותו יום
+== en
+n: High blood pressure
+s: hypertension blood pressure 140 90 salt heart
+i: Almost always without any sign, so you measure. Food, movement, breath and sometimes medicine bring it down and protect heart, brain and kidneys.
+what: Blood pressure is the force of blood on the artery wall. When it stays high for years the wall stiffens, the heart strains, and the risk of stroke, heart attack and kidney disease rises. Usually there is no single cause: genes, age, salt, weight, stress and sleep apnoea add up.
+what: One number at a clinic is not enough. Measure at home, seated, after five minutes of rest, twice in the morning and twice in the evening for a week, and bring the average to your doctor.
+now: Sit with feet on the floor and back supported. Five quiet minutes, then measure again.
+now: Breathe slowly, about six breaths a minute, for five to ten minutes.
+now: Do not panic over one high reading without symptoms. Measure again and talk to your doctor.
+help: Less salt, more plants | DASH or Mediterranean eating: vegetables, legumes, whole grain, nuts and little processed food. | 3 | i-k-salt
+help: Movement | Brisk walking most days, and strength twice a week. | 3 | i-k-move
+help: Medicine | When lifestyle is not enough. It prevents strokes and heart attacks. Do not stop alone even when the numbers look good. | 3
+help: Meditation, yoga and tai chi | According to NCCIH, a small helpful effect, as an addition. | 2 | g-taichi
+help: Beet and hibiscus | Beet juice and hibiscus tea lower it slightly. If you take medicine, keep measuring. | 2 | i-e-6
+help: Garlic extract | A small drop in weak studies. Raises bleeding risk with blood thinners. | 2 | i-e-9
+trad: China | "Liver yang rising": anger and tension climbing to the head. LR3 is pressed.
+trad: Africa | Karkade, red hibiscus tea, is drunk cold in Egypt and Sudan.
+live: Alcohol, smoking, real liquorice and ibuprofen raise pressure. Sleeping more than six hours helps. If you snore and wake tired, get checked for sleep apnoea.
+dr: Above 180/120 with chest pain, breathlessness, weakness on one side, confusion or changed sight: call an ambulance
+dr: A home average of 135/85 or more
+dr: Pregnancy with high pressure, headache or blurred sight: be seen the same day

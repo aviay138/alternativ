@@ -1,0 +1,45 @@
+date: 2026-12-31
+icon: focus
+kind: mind
+src: חשיפה ומניעת תגובה ב־OCD, סקירה | https://pmc.ncbi.nlm.nih.gov/articles/PMC6935308 | Exposure and response prevention in OCD, review
+src: טיפול קוגניטיבי־התנהגותי ב־OCD, עדכון | https://pmc.ncbi.nlm.nih.gov/articles/PMC9063577 | CBT for OCD, update
+== he
+n: OCD, הפרעה טורדנית־כפייתית
+s: OCD או סי די טורדנית כפייתית כפייתיות מחשבות טורדניות בדיקות ניקיון שטיפת ידיים טקסים סדר ספירה אובססיה
+i: מחשבות שנתקעות ופעולות שחייבים לעשות כדי להירגע. לא "אהבת סדר" אלא מעגל מתיש, ויש לו טיפול טוב מאוד.
+what: מחשבה פולשת, למשל "אולי לא כיביתי את הגז" או "אולי אפגע במישהו", מגיעה לכולם. ב־OCD היא מקבלת משמעות נוראית, החרדה עולה, ופעולה חוזרת מורידה אותה לרגע. ההקלה מלמדת את המוח לחזור שוב.
+what: יש גם OCD שלא רואים מבחוץ: תפילה בראש, בדיקה של רגשות, חיפוש ודאות באינטרנט. מחשבות מפחידות על פגיעה או מין הן חלק מוכר מההפרעה, והן לא אומרות שאתם רוצים את זה.
+now: נותנים לזה שם: "זו מחשבת OCD". לא מתווכחים איתה.
+now: דוחים את הטקס בחמש דקות, ואז בעוד חמש. החרדה יורדת גם לבד.
+now: עושים פעולה אחת בלי לבדוק שוב, קטנה מספיק כדי להצליח.
+help: חשיפה ומניעת תגובה (ERP) | פוגשים בהדרגה את מה שמפחיד ולא עושים את הטקס. זה קו ראשון, וניסויים רבים תומכים בו. חשוב למצוא מטפל שהוכשר בזה ממש. | 3 | g-cbt
+help: תרופות SSRI | קו ראשון נוסף, לבד או יחד עם ERP. לרוב צריך כמה שבועות עד שמרגישים. | 3
+help: הדרכת המשפחה | כשכולם בבית משתתפים בטקסים, ההפרעה מתחזקת. לומדים לעצור בעדינות וביחד. | 3
+help: מיינדפולנס ו־ACT | לראות מחשבה כמחשבה. תוספת טובה, לא תחליף. | 2 | g-act
+help: צמחים ותוספים | אין צמח שהוכח. היפריקום מתנגש עם SSRI ועלול להיות מסוכן. | 0 | h-sjw
+trad: הבודהיזם | המחשבה היא אורח. רואים אותה נכנסת ולא מגישים לה תה.
+trad: הרמב"ם | תיקון של מידה בפעולה חוזרת לכיוון ההפוך, צעד אחר צעד. זה דומה ברוחו לחשיפה.
+live: שינה, תנועה ופחות זמן לבד עם הטלפון מורידים את העומס. לא מחפשים ודאות בגוגל. כותבים יומן קצר: מה הייתה המחשבה, כמה זמן חיכיתי, ומה קרה באמת.
+dr: הטקסים לוקחים יותר משעה ביום, או פוגעים בלימודים, בעבודה או בזוגיות
+dr: אצל ילד: הופעה פתאומית תוך ימים, עם שינוי חד בהתנהגות
+dr: ייאוש או מחשבות אובדניות. ער"ן 1201
+== en
+n: Obsessive-compulsive disorder (OCD)
+s: ocd obsessions compulsions intrusive thoughts checking washing hands rituals counting
+i: Thoughts that get stuck and actions you must do to calm down. Not "liking things tidy" but an exhausting loop, with very good treatment.
+what: An intrusive thought, such as "maybe I left the gas on" or "maybe I will hurt someone", comes to everyone. In OCD it gains a terrible meaning, anxiety climbs, and a repeated act lowers it for a moment. The relief teaches the brain to do it again.
+what: Some OCD is invisible: silent prayers, checking feelings, searching the internet for certainty. Frightening thoughts about harm or sex are a known part of the disorder and do not mean you want them.
+now: Name it: "This is an OCD thought". Do not argue with it.
+now: Delay the ritual by five minutes, then five more. Anxiety falls on its own too.
+now: Do one thing without rechecking, small enough to succeed.
+help: Exposure and response prevention (ERP) | You gradually meet what frightens you and do not do the ritual. It is first-line and supported by many trials. Find a therapist truly trained in it. | 3 | g-cbt
+help: SSRI medicines | Another first-line choice, alone or with ERP. They usually need several weeks. | 3
+help: Family guidance | When everyone at home joins the rituals, the disorder grows. You learn to stop kindly and together. | 3
+help: Mindfulness and ACT | Seeing a thought as a thought. A good addition, not a replacement. | 2 | g-act
+help: Herbs and supplements | None is proven. St John's wort clashes with SSRIs and can be dangerous. | 0 | h-sjw
+trad: Buddhism | A thought is a guest. You see it come in and do not serve it tea.
+trad: Maimonides | Repairing a trait by repeated action in the opposite direction, step by step. In spirit, close to exposure.
+live: Sleep, movement and less time alone with the phone lower the load. Do not look for certainty online. Keep a short diary: what the thought was, how long I waited, what really happened.
+dr: Rituals take more than an hour a day, or harm study, work or relationships
+dr: In a child: sudden onset within days with a sharp change in behaviour
+dr: Despair or suicidal thoughts: call for help now. In Israel, ERAN 1201

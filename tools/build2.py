@@ -10,7 +10,7 @@ def pair(h,e):
     if re.search('[א-ת]',h):T.setdefault(h,e)
     return h
 for l in open('extra.src',encoding='utf8'):
-    if l.strip():pair(*l.rstrip('\n').split(' | '))
+    if l.strip():p=l.rstrip('\n').split(' | ');pair(*(p if len(p)==2 else (' | '.join(p[:2]),' | '.join(p[2:]))))
 S=[];mode=None;SR={};WHO={};N={'BABY':{},'CHILD':{}};cur=None
 for n,l in enumerate(open('ages.src',encoding='utf8'),1):
     l=l.rstrip('\n')
@@ -60,6 +60,7 @@ D=[[d[0],pair(d[1],d[2]),pair(d[3],d[4]),d[5],d[6],'d',pair(d[7],d[8]),d[9]] for
 o3="// מכינים בבית, קקאו, ריקוד, ומה קורה אם לא עושים כלום. כל משפט כאן צריך שורה גם ב־en.js\nObject.assign(SRC,"+J({k:[pair(*v[0]),v[1]] for k,v in M.SRC2.items()})+");\nconst MAKE="+J(W(M.MAKE)).replace('], ["','],\n["')+";\nconst MRULES="+J(W(M.RULES5))+";\nconst CACAO="+J(W(M.CACAO))+";\nconst DTIPS="+J(W(M.DTIPS))+";\nconst NAT="+J(W(M.NAT))+";\nconst MEALS="+J([[W(y) if isinstance(y,(tuple,list)) and i!=8 else y for i,y in enumerate(m)] for m in M.MEALS]).replace('], ["','],\n["')+";\nconst GUIDE="+J({k:{a:[[pair(*t),pair(*x)] for t,x in l] for a,l in v.items()} for k,v in M.GUIDE.items()})+";\nconst WHATIS="+J(W(M.WHAT))+";\nconst GAPS="+J(W(M.GAPS))+";\nKINDS.d='אקסטטיק דאנס, מרחבי ריקוד';\nPLACES.push(..."+J(D)+".map(([id,n,c,y,x,k,d,u])=>({id,n,c,y,x,k,d,u})));\n"
 open('../site/more.js','w',encoding='utf8').write(o3)
 import deeper;KN=set(re.findall(r'["\'\s{,](\w+)"?: *\[',open('../site/data.js',encoding='utf8').read()+open('../site/deep.js',encoding='utf8').read()+o+o2+o3));deeper.build(pair,KN)
+import herbs2;herbs2.build(pair)
 app=open('../site/app.js',encoding='utf8').read();miss=set()
 for m in re.finditer(r'T\(("(?:[^"\\]|\\.)*")\)',app):
     s=json.loads(m[1]);

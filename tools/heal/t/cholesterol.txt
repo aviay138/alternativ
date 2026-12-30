@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: kitchen
+kind: body
+src: NCCIH: כולסטרול גבוה ומוצרים טבעיים | https://nccih.nih.gov/health/providers/digest/cholesterol-science | NCCIH: high cholesterol and natural products
+src: NCCIH: שמונה טיפים, כולסטרול ותוספים | https://www.nccih.nih.gov/health/tips/high-cholesterol-and-dietary-supplements | NCCIH: tips on cholesterol and supplements
+== he
+n: כולסטרול גבוה
+s: כולסטרול LDL שומנים בדם טריגליצרידים סטטינים טרשת עורקים לב
+i: לא מרגישים אותו, רואים אותו בבדיקת דם. לאוכל יש כאן כוח אמיתי, ולפעמים צריך גם תרופה.
+what: כולסטרול הוא חומר שומני שכל תא צריך. חלקיקי LDL נושאים אותו בדם, וכשיש רבים מהם לאורך שנים, חלק נתקעים בדופן העורק ויוצרים רובד. זה תהליך שקט של עשורים.
+what: רוב הכולסטרול נוצר בכבד ולא מגיע מהצלחת, ולכן יש אנשים רזים וספורטאים עם ערכים גבוהים. אם במשפחה היו התקפי לב בגיל צעיר, בודקים אפשרות לכולסטרול גבוה תורשתי.
+now: מוסיפים היום קערת שיבולת שועל או כוס קטניות.
+now: מחליפים חמאה ושומן מוצק בשמן זית, באגוזים ובטחינה.
+now: מוצאים את הבדיקה האחרונה ורושמים LDL, לחץ דם וסיפור משפחתי לקראת הרופא.
+help: סיבים מסיסים | שיבולת שועל, קטניות ופסיליום מורידים LDL. | 3 | i-e-11
+help: שומן צמחי במקום רווי | אגוזים, זית, טחינה ואבוקדו במקום חמאה ובשר שמן. | 3 | i-e-13
+help: סטנולים וסטרולים צמחיים | במזון מועשר או בתוסף, עם הארוחה. לפי NCCIH הם מורידים כולסטרול. | 3
+help: סטטינים | אם הסיכון גבוה, הם מונעים התקפי לב ושבץ. מדברים על כאבי שרירים אם מופיעים, ולא מפסיקים לבד. | 3
+help: סויה ושום | השפעה קטנה. לאכול בשביל הטעם. | 2 | i-e-9
+help: אורז שמרים אדום | מכיל לפעמים חומר שזהה לסטטין, במינון לא ידוע, ולעיתים זיהום שפוגע בכליות. | 0
+trad: סין | "ליחה בדם". נותנים עוזרד, תה ותנועה.
+trad: הים התיכון | קטניות, ירק בר ושמן זית: לא דיאטה אלא ארוחה רגילה.
+live: תנועה מעלה את הכולסטרול ה"טוב", והפסקת עישון מורידה את הסיכון יותר מכל מאכל. חוזרים על הבדיקה אחרי כשלושה חודשים של שינוי, וכך יודעים מה עבד אצלכם.
+dr: כאב לוחץ בחזה, קוצר נשימה או חולשה פתאומית: 101
+dr: LDL גבוה מאוד, או התקף לב במשפחה לפני גיל 55 לגבר ו־65 לאישה
+dr: כאב שרירים חזק או שתן כהה עם סטטין
+== en
+n: High cholesterol
+s: cholesterol ldl triglycerides statins atherosclerosis heart lipids
+i: You do not feel it, you see it in a blood test. Food has real power here, and sometimes medicine is needed too.
+what: Cholesterol is a waxy substance every cell needs. LDL particles carry it in the blood, and when there are many over years, some lodge in the artery wall and form plaque. It is a silent process of decades.
+what: Most cholesterol is made in the liver and does not come from the plate, so slim, athletic people can have high values. If heart attacks came young in your family, ask about inherited high cholesterol.
+now: Add a bowl of oats or a cup of legumes today.
+now: Swap butter and solid fat for olive oil, nuts and tahini.
+now: Find your last test and note LDL, blood pressure and family history for your doctor.
+help: Soluble fibre | Oats, legumes and psyllium lower LDL. | 3 | i-e-11
+help: Plant fat instead of saturated | Nuts, olive, tahini and avocado instead of butter and fatty meat. | 3 | i-e-13
+help: Plant stanols and sterols | In enriched food or a supplement, with meals. According to NCCIH they lower cholesterol. | 3
+help: Statins | When risk is high they prevent heart attacks and strokes. Report muscle pain, and do not stop alone. | 3
+help: Soy and garlic | A small effect. Eat them for the taste. | 2 | i-e-9
+help: Red yeast rice | Sometimes holds a compound identical to a statin in an unknown dose, and at times a contaminant that harms kidneys. | 0
+trad: China | "Phlegm in the blood". Hawthorn, tea and movement are given.
+trad: The Mediterranean | Legumes, wild greens and olive oil: not a diet but an ordinary meal.
+live: Movement raises the "good" cholesterol, and quitting smoking lowers risk more than any food. Test again after about three months of change, and you will know what worked for you.
+dr: Pressing chest pain, breathlessness or sudden weakness: call an ambulance
+dr: Very high LDL, or a heart attack in the family before 55 in a man or 65 in a woman
+dr: Strong muscle pain or dark urine on a statin

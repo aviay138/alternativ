@@ -1,0 +1,45 @@
+date: 2026-12-31
+icon: skin
+kind: body
+src: קוקריין: טיפולים משלימים באקנה | https://www.cochrane.org/evidence/CD009436_complementary-therapies-acne-vulgaris | Cochrane: complementary therapies for acne
+src: NCCIH: מצבי עור | https://nccih.nih.gov/health/providers/digest/skinconditions | NCCIH: skin conditions
+== he
+n: אקנה ופצעי בגרות
+s: אקנה פצעונים חצ׳קונים פצעי בגרות שומניות צלקות נקודות שחורות עור שמן
+i: נקבוביות שנסתמות, שומן, חיידק ודלקת. לא לכלוך ולא אשמה. עם סבלנות של שבועות רואים שינוי.
+what: הורמונים מגבירים את ייצור השומן בעור, תאים מתים סותמים את הנקבובית, חיידק מתרבה, והגוף מגיב בדלקת. זה נפוץ בגיל ההתבגרות, וגם נשים בנות שלושים וארבעים מכירות את זה, לעיתים סביב המחזור.
+what: שטיפה חזקה לא עוזרת. היא מייבשת, והעור מגיב בעוד שומן. מה שעובד לוקח שישה עד 12 שבועות, והטעות הנפוצה היא להחליף מוצר כל שבוע.
+now: שוטפים פעמיים ביום בתכשיר עדין, בידיים ולא במברשת.
+now: לא מפוצצים. שמים קומפרס פושר חמש דקות, או מדבקת הידרוקולואיד.
+now: בודקים שהקרם, המסנן והאיפור מסומנים "לא קומדוגני".
+help: בנזואיל פרוקסיד או אדפלן | קו ראשון ללא מרשם. מתחילים כל יומיים, מעט. מלבין מגבות. אדפלן לא בהיריון. | 3
+help: טיפול מרשם | אנטיביוטיקה לזמן קצר, גלולות או איזוטרטינואין לאקנה קשה. איזוטרטינואין גורם למומים בעובר ודורש מניעה ומעקב. | 3
+help: ג׳ל עץ התה 5% | לפי קוקריין, ראיות באיכות נמוכה לירידה בפצעונים. עלול לייבש. אף פעם לא שמן לא מהול. | 2 | i-a-6
+help: פחות סוכר ודגן מעובד | אולי עוזר לחלק מהאנשים. לא דיאטה, רק החלפות קטנות. | 2 | i-k-plate
+help: דבש, לימון ומשחת שיניים על הפנים | לימון שורף בשמש, ומשחת שיניים מגרה. | 0
+trad: סין | "חום בריאה ובקיבה". ממליצים על תה חרציות ופחות חריף ומטוגן.
+trad: אוסטרליה | בני הבונדג׳לונג השתמשו בעלי עץ התה לעור מודלק.
+live: ציפית נקייה, טלפון נקי, שיער אסוף, ומסנן קרינה שמונע כתמים כהים. אם המראה תופסת את היום, זה כאב אמיתי ולא גאווה. מדברים על זה.
+dr: גושים עמוקים וכואבים, או צלקות: רופא עור מוקדם
+dr: אקנה עם מחזור לא סדיר ושיעור יתר: בירור הורמונלי
+dr: דיכאון או הימנעות מאנשים. ער"ן 1201
+== en
+n: Acne
+s: acne pimples spots blackheads oily skin scars breakouts
+i: Blocked pores, oil, a bacterium and inflammation. Not dirt and not blame. With weeks of patience you see change.
+what: Hormones raise oil in the skin, dead cells plug the pore, a bacterium multiplies and the body answers with inflammation. It is common in the teens, and women of thirty and forty know it too, sometimes around the period.
+what: Harsh washing does not help. It dries, and skin answers with more oil. What works takes six to twelve weeks, and the common mistake is changing product every week.
+now: Wash twice a day with something gentle, using hands and not a brush.
+now: Do not squeeze. Use a lukewarm compress for five minutes or a hydrocolloid patch.
+now: Check that cream, sunscreen and make-up say "non-comedogenic".
+help: Benzoyl peroxide or adapalene | First choice without prescription. Start every other day, a little. It bleaches towels. No adapalene in pregnancy. | 3
+help: Prescription treatment | Short antibiotics, the pill, or isotretinoin for severe acne. Isotretinoin causes birth defects and needs contraception and monitoring. | 3
+help: Tea tree gel 5% | According to Cochrane, low-quality evidence for fewer spots. It can dry skin. Never the undiluted oil. | 2 | i-a-6
+help: Less sugar and refined grain | May help some people. Not a diet, only small swaps. | 2 | i-k-plate
+help: Honey, lemon and toothpaste on the face | Lemon burns in sunlight and toothpaste irritates. | 0
+trad: China | "Heat in lung and stomach". Chrysanthemum tea and less spicy, fried food.
+trad: Australia | The Bundjalung used tea tree leaves for inflamed skin.
+live: A clean pillowcase, a clean phone, hair tied back, and sunscreen that prevents dark marks. If the mirror takes over the day, that is real pain and not vanity. Talk about it.
+dr: Deep painful lumps, or scars: see a dermatologist early
+dr: Acne with irregular periods and extra hair: hormone tests
+dr: Depression or avoiding people. In Israel, ERAN 1201

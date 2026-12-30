@@ -1,0 +1,1962 @@
+{
+"what": [
+"what",
+"מהי רפואה אלטרנטיבית?",
+"What is alternative medicine?"
+],
+"herbs": [
+"herbs",
+"צמחי מרפא",
+"Healing herbs"
+],
+"points": [
+"points",
+"נקודות לחיצה",
+"Pressure points"
+],
+"kitchen": [
+"kitchen",
+"מטבח מרפא",
+"Healing kitchen"
+],
+"lab": [
+"lab",
+"מעבדה טבעית",
+"Natural lab"
+],
+"practice": [
+"practice",
+"תרגול",
+"Practice"
+],
+"soul": [
+"soul",
+"נפש ורוח",
+"Mind and spirit"
+],
+"rambam": [
+"rambam",
+"לפי הרמב\"ם",
+"According to Maimonides"
+],
+"know": [
+"know",
+"לדעת",
+"Good to know"
+],
+"healers": [
+"healers",
+"איך בוחרים מטפל",
+"How to choose a practitioner"
+],
+"map": [
+"map",
+"מפת הקהילות",
+"Community map"
+],
+"life": [
+"life",
+"מעגל החיים",
+"The circle of life"
+],
+"meals": [
+"meals",
+"מתכונים לארוחות",
+"Meal recipes"
+],
+"make": [
+"make",
+"מכינים בבית",
+"Homemade"
+],
+"cacao": [
+"cacao",
+"קקאו טקסי",
+"Ceremonial cacao"
+],
+"dance": [
+"dance",
+"אקסטטיק דאנס",
+"Ecstatic dance"
+],
+"roots": [
+"roots",
+"עמי אמריקה",
+"Peoples of the Americas"
+],
+"ways": [
+"ways",
+"שיטות טיפול",
+"Healing methods"
+],
+"tongue": [
+"tongue",
+"קריאת הלשון",
+"Reading the tongue"
+],
+"dosha": [
+"dosha",
+"איזו דושה אני?",
+"Which dosha am I?"
+],
+"app": [
+"app",
+"נוה בטלפון",
+"Naveh on your phone"
+],
+"method": [
+"method",
+"איך אנחנו עובדים",
+"How we work"
+],
+"headache": [
+"headache",
+"כאב ראש",
+"Headache"
+],
+"migraine": [
+"migraine",
+"מיגרנה",
+"Migraine"
+],
+"eyes": [
+"eyes",
+"עיניים עייפות",
+"Tired eyes"
+],
+"cold": [
+"cold",
+"הצטננות ואף סתום",
+"Cold and blocked nose"
+],
+"allergy": [
+"allergy",
+"אלרגיה עונתית",
+"Seasonal allergy"
+],
+"cough": [
+"cough",
+"שיעול",
+"Cough"
+],
+"throat": [
+"throat",
+"כאב גרון",
+"Sore throat"
+],
+"neck": [
+"neck",
+"צוואר וכתפיים תפוסים",
+"Stiff neck and shoulders"
+],
+"muscles": [
+"muscles",
+"כאבי שרירים",
+"Muscle pain"
+],
+"nausea": [
+"nausea",
+"בחילה",
+"Nausea"
+],
+"bloating": [
+"bloating",
+"נפיחות וגזים",
+"Bloating and gas"
+],
+"ibs": [
+"ibs",
+"כאבי בטן ומעי רגיז",
+"Stomach pain and irritable bowel"
+],
+"constipation": [
+"constipation",
+"עצירות",
+"Constipation"
+],
+"heartburn": [
+"heartburn",
+"צרבת",
+"Heartburn"
+],
+"back": [
+"back",
+"כאב גב",
+"Back pain"
+],
+"period": [
+"period",
+"כאבי מחזור",
+"Period pain"
+],
+"knee": [
+"knee",
+"ברכיים ומפרקים",
+"Knees and joints"
+],
+"legs": [
+"legs",
+"רגליים כואבות וכבדות",
+"Sore and heavy legs"
+],
+"cramps": [
+"cramps",
+"התכווצויות שרירים",
+"Muscle cramps"
+],
+"skin": [
+"skin",
+"עור יבש ומגרד",
+"Dry, itchy skin"
+],
+"insomnia": [
+"insomnia",
+"קשיי שינה",
+"Trouble sleeping"
+],
+"stress": [
+"stress",
+"מתח ועומס",
+"Stress and overload"
+],
+"anxiety": [
+"anxiety",
+"חרדה",
+"Anxiety"
+],
+"lowmood": [
+"lowmood",
+"דיכאון ומצב רוח ירוד",
+"Depression and low mood"
+],
+"fatigue": [
+"fatigue",
+"עייפות",
+"Fatigue"
+],
+"focus": [
+"focus",
+"חוסר ריכוז",
+"Trouble focusing"
+],
+"life-pre": [
+"life/pre",
+"לפני היריון",
+"Before pregnancy"
+],
+"life-preg": [
+"life/preg",
+"היריון",
+"Pregnancy"
+],
+"life-birth": [
+"life/birth",
+"לידה",
+"Birth"
+],
+"life-after": [
+"life/after",
+"אחרי הלידה",
+"After birth"
+],
+"life-baby": [
+"life/baby",
+"תינוקות",
+"Babies"
+],
+"life-tod": [
+"life/tod",
+"פעוטות וגן",
+"Toddlers and preschool"
+],
+"life-kid": [
+"life/kid",
+"ילדות וילדים",
+"Children"
+],
+"life-teen": [
+"life/teen",
+"נערות ונערים",
+"Teenagers"
+],
+"life-young": [
+"life/young",
+"צעירות וצעירים",
+"Young adults"
+],
+"life-mid": [
+"life/mid",
+"אמצע החיים",
+"Midlife"
+],
+"life-old": [
+"life/old",
+"גיל שלישי",
+"Older age"
+],
+"life-end": [
+"life/end",
+"סוף החיים ואבל",
+"End of life and grief"
+],
+"life-women": [
+"life/women",
+"נשים",
+"Women"
+],
+"life-men": [
+"life/men",
+"גברים",
+"Men"
+],
+"h-chamomile": [
+"herbs/chamomile",
+"קמומיל",
+"Chamomile"
+],
+"h-lemonbalm": [
+"herbs/lemonbalm",
+"מליסה",
+"Lemon balm"
+],
+"h-lavender": [
+"herbs/lavender",
+"לבנדר",
+"Lavender"
+],
+"h-passion": [
+"herbs/passion",
+"שעונית (פסיפלורה)",
+"Passionflower"
+],
+"h-valerian": [
+"herbs/valerian",
+"ולריאן",
+"Valerian"
+],
+"h-peppermint": [
+"herbs/peppermint",
+"מנטה",
+"Peppermint"
+],
+"h-ginger": [
+"herbs/ginger",
+"ג'ינג'ר",
+"Ginger"
+],
+"h-thyme": [
+"herbs/thyme",
+"קורנית (תימין)",
+"Thyme"
+],
+"h-ivy": [
+"herbs/ivy",
+"עלי קיסוס (סירופ)",
+"Ivy leaf (syrup)"
+],
+"h-pelargonium": [
+"herbs/pelargonium",
+"פלרגוניום",
+"Pelargonium"
+],
+"h-marsh": [
+"herbs/marsh",
+"שורש חטמית",
+"Marshmallow root"
+],
+"h-sage": [
+"herbs/sage",
+"מרווה",
+"Sage"
+],
+"h-ezov": [
+"herbs/ezov",
+"אזוב מצוי",
+"Wild hyssop (za'atar)"
+],
+"h-louisa": [
+"herbs/louisa",
+"לואיזה",
+"Lemon verbena"
+],
+"h-fennel": [
+"herbs/fennel",
+"שומר",
+"Fennel"
+],
+"h-psyllium": [
+"herbs/psyllium",
+"פסיליום",
+"Psyllium"
+],
+"h-senna": [
+"herbs/senna",
+"סנה",
+"Senna"
+],
+"h-turmeric": [
+"herbs/turmeric",
+"כורכום",
+"Turmeric"
+],
+"h-capsaicin": [
+"herbs/capsaicin",
+"קפסאיצין (פלפל חריף, למריחה)",
+"Capsaicin (chilli, on the skin)"
+],
+"h-devil": [
+"herbs/devil",
+"ציפורן השטן",
+"Devil's claw"
+],
+"h-chestnut": [
+"herbs/chestnut",
+"ערמון סוסים (תמצית)",
+"Horse chestnut (extract)"
+],
+"h-sjw": [
+"herbs/sjw",
+"היפריקום (פרע)",
+"St. John's wort"
+],
+"h-saffron": [
+"herbs/saffron",
+"זעפרן (תמצית)",
+"Saffron (extract)"
+],
+"h-ashwagandha": [
+"herbs/ashwagandha",
+"אשווגנדה",
+"Ashwagandha"
+],
+"h-ginseng": [
+"herbs/ginseng",
+"ג'ינסנג",
+"Ginseng"
+],
+"h-rhodiola": [
+"herbs/rhodiola",
+"רודיולה",
+"Rhodiola"
+],
+"h-feverfew": [
+"herbs/feverfew",
+"בת־חרצית (פיברפיו)",
+"Feverfew"
+],
+"h-butterbur": [
+"herbs/butterbur",
+"פטסיטס (באטרבר)",
+"Butterbur"
+],
+"h-kava": [
+"herbs/kava",
+"קאווה",
+"Kava"
+],
+"h-ginkgo": [
+"herbs/ginkgo",
+"גינקו",
+"Ginkgo"
+],
+"h-rosemary": [
+"herbs/rosemary",
+"רוזמרין",
+"Rosemary"
+],
+"h-basil": [
+"herbs/basil",
+"ריחן (בזיליקום)",
+"Basil"
+],
+"h-tulsi": [
+"herbs/tulsi",
+"טולסי, ריחן קדוש",
+"Tulsi, holy basil"
+],
+"h-oregano": [
+"herbs/oregano",
+"אורגנו",
+"Oregano"
+],
+"h-cinnamon": [
+"herbs/cinnamon",
+"קינמון",
+"Cinnamon"
+],
+"h-clove": [
+"herbs/clove",
+"ציפורן",
+"Clove"
+],
+"h-cardamom": [
+"herbs/cardamom",
+"הל",
+"Cardamom"
+],
+"h-cumin": [
+"herbs/cumin",
+"כמון",
+"Cumin"
+],
+"h-nigella": [
+"herbs/nigella",
+"קצח",
+"Nigella, black seed"
+],
+"h-fenugreek": [
+"herbs/fenugreek",
+"חילבה",
+"Fenugreek"
+],
+"h-coriander": [
+"herbs/coriander",
+"כוסברה",
+"Coriander, cilantro"
+],
+"h-dill": [
+"herbs/dill",
+"שמיר",
+"Dill"
+],
+"h-parsley": [
+"herbs/parsley",
+"פטרוזיליה",
+"Parsley"
+],
+"h-anise": [
+"herbs/anise",
+"אניס",
+"Anise"
+],
+"h-caraway": [
+"herbs/caraway",
+"קימל",
+"Caraway"
+],
+"h-bay": [
+"herbs/bay",
+"עלי דפנה",
+"Bay laurel"
+],
+"h-blackpepper": [
+"herbs/blackpepper",
+"פלפל שחור",
+"Black pepper"
+],
+"h-garlic": [
+"herbs/garlic",
+"שום",
+"Garlic"
+],
+"h-calendula": [
+"herbs/calendula",
+"קלנדולה (ציפורני חתול)",
+"Calendula"
+],
+"h-echinacea": [
+"herbs/echinacea",
+"אכינצאה",
+"Echinacea"
+],
+"h-elder": [
+"herbs/elder",
+"סמבוק",
+"Elder"
+],
+"h-nettle": [
+"herbs/nettle",
+"סרפד",
+"Nettle"
+],
+"h-dandelion": [
+"herbs/dandelion",
+"שן הארי",
+"Dandelion"
+],
+"h-milkthistle": [
+"herbs/milkthistle",
+"גדילן מצוי",
+"Milk thistle"
+],
+"h-artichoke": [
+"herbs/artichoke",
+"ארטישוק",
+"Artichoke"
+],
+"h-hawthorn": [
+"herbs/hawthorn",
+"עוזרד",
+"Hawthorn"
+],
+"h-hibiscus": [
+"herbs/hibiscus",
+"היביסקוס (כרכדה)",
+"Hibiscus, roselle"
+],
+"h-rosehip": [
+"herbs/rosehip",
+"פרי ורד הבר",
+"Rosehip"
+],
+"h-rose": [
+"herbs/rose",
+"ורד דמשקאי",
+"Damask rose"
+],
+"h-linden": [
+"herbs/linden",
+"תרזה (טיליה)",
+"Linden, lime flower"
+],
+"h-hops": [
+"herbs/hops",
+"כשות",
+"Hops"
+],
+"h-calipoppy": [
+"herbs/calipoppy",
+"פרג קליפורני",
+"California poppy"
+],
+"h-skullcap": [
+"herbs/skullcap",
+"קערורית",
+"Skullcap"
+],
+"h-yarrow": [
+"herbs/yarrow",
+"אכילאה",
+"Yarrow"
+],
+"h-mullein": [
+"herbs/mullein",
+"בוצין",
+"Mullein"
+],
+"h-plantain": [
+"herbs/plantain",
+"לחך",
+"Plantain leaf"
+],
+"h-licorice": [
+"herbs/licorice",
+"שוש קירח (ליקריץ)",
+"Liquorice"
+],
+"h-astragalus": [
+"herbs/astragalus",
+"אסטרגלוס (הואנג צ׳י)",
+"Astragalus"
+],
+"h-goji": [
+"herbs/goji",
+"גוג׳י",
+"Goji berry"
+],
+"h-schisandra": [
+"herbs/schisandra",
+"שיזנדרה",
+"Schisandra"
+],
+"h-dongquai": [
+"herbs/dongquai",
+"דונג גוואי",
+"Dong quai"
+],
+"h-peony": [
+"herbs/peony",
+"אדמונית לבנה",
+"White peony"
+],
+"h-chrysanthemum": [
+"herbs/chrysanthemum",
+"חרצית סינית",
+"Chrysanthemum flower"
+],
+"h-greentea": [
+"herbs/greentea",
+"תה ירוק",
+"Green tea"
+],
+"h-gotukola": [
+"herbs/gotukola",
+"גוטו קולה",
+"Gotu kola"
+],
+"h-bacopa": [
+"herbs/bacopa",
+"ברהמי (בקופה)",
+"Bacopa, brahmi"
+],
+"h-moringa": [
+"herbs/moringa",
+"מורינגה",
+"Moringa"
+],
+"h-neem": [
+"herbs/neem",
+"נים",
+"Neem"
+],
+"h-amla": [
+"herbs/amla",
+"אמלה",
+"Amla, Indian gooseberry"
+],
+"h-shatavari": [
+"herbs/shatavari",
+"שטאווארי",
+"Shatavari"
+],
+"h-aloe": [
+"herbs/aloe",
+"אלוורה",
+"Aloe vera"
+],
+"h-witchhazel": [
+"herbs/witchhazel",
+"המאמליס",
+"Witch hazel"
+],
+"h-arnica": [
+"herbs/arnica",
+"ארניקה",
+"Arnica"
+],
+"h-comfrey": [
+"herbs/comfrey",
+"סימפיטון",
+"Comfrey"
+],
+"h-eucalyptus": [
+"herbs/eucalyptus",
+"אקליפטוס",
+"Eucalyptus"
+],
+"h-boswellia": [
+"herbs/boswellia",
+"לבונה הודית",
+"Indian frankincense"
+],
+"h-myrrh": [
+"herbs/myrrh",
+"מור",
+"Myrrh"
+],
+"h-vitex": [
+"herbs/vitex",
+"שיח אברהם",
+"Chaste tree"
+],
+"h-blackcohosh": [
+"herbs/blackcohosh",
+"קוהוש שחור",
+"Black cohosh"
+],
+"h-raspberryleaf": [
+"herbs/raspberryleaf",
+"עלי פטל",
+"Raspberry leaf"
+],
+"h-redclover": [
+"herbs/redclover",
+"תלתן אדום",
+"Red clover"
+],
+"h-sawpalmetto": [
+"herbs/sawpalmetto",
+"דקל ננסי",
+"Saw palmetto"
+],
+"h-horsetail": [
+"herbs/horsetail",
+"שבטבט",
+"Horsetail"
+],
+"h-cranberry": [
+"herbs/cranberry",
+"חמוציות",
+"Cranberry"
+],
+"h-bilberry": [
+"herbs/bilberry",
+"אוכמנית שחורה",
+"Bilberry"
+],
+"h-oliveleaf": [
+"herbs/oliveleaf",
+"עלי זית",
+"Olive leaf"
+],
+"h-mallow": [
+"herbs/mallow",
+"חובזה (חלמית)",
+"Mallow"
+],
+"h-wormwood": [
+"herbs/wormwood",
+"לענה",
+"Wormwood"
+],
+"h-gentian": [
+"herbs/gentian",
+"ערבז צהוב (גנציאן)",
+"Gentian"
+],
+"h-willow": [
+"herbs/willow",
+"קליפת ערבה",
+"Willow bark"
+],
+"h-andrographis": [
+"herbs/andrographis",
+"אנדרוגרפיס",
+"Andrographis"
+],
+"h-eleuthero": [
+"herbs/eleuthero",
+"אלאותרו",
+"Eleuthero"
+],
+"h-zuta": [
+"herbs/zuta",
+"זוטה לבנה",
+"White-leaved savory (zuta)"
+],
+"h-sumac": [
+"herbs/sumac",
+"סומאק (אוג הבורסקאים)",
+"Sumac"
+],
+"p-LI4": [
+"points/li4",
+"LI4 הֶה־גוּ",
+"LI4 Hegu"
+],
+"p-PC6": [
+"points/pc6",
+"PC6 נֵיי־גוּאָן",
+"PC6 Neiguan"
+],
+"p-HT7": [
+"points/ht7",
+"HT7 שֶׁן־מֶן",
+"HT7 Shenmen"
+],
+"p-ST36": [
+"points/st36",
+"ST36 דְזוּ־סַאן־לִי",
+"ST36 Zusanli"
+],
+"p-SP6": [
+"points/sp6",
+"SP6 סַאן־יִין־גִ׳יאוֹ",
+"SP6 Sanyinjiao"
+],
+"p-LR3": [
+"points/lr3",
+"LR3 טַאי־צ׳וֹנְג",
+"LR3 Taichong"
+],
+"p-YT": [
+"points/yt",
+"יִין־טַאנְג",
+"Yintang"
+],
+"p-TY": [
+"points/ty",
+"טַאי־יַאנְג",
+"Taiyang"
+],
+"p-LI20": [
+"points/li20",
+"LI20 יִינְג־שְׂיַאנְג",
+"LI20 Yingxiang"
+],
+"p-GB20": [
+"points/gb20",
+"GB20 פֶנְג־צִ׳י",
+"GB20 Fengchi"
+],
+"p-GB21": [
+"points/gb21",
+"GB21 גִ׳יאֶן־גִ׳ינְג",
+"GB21 Jianjing"
+],
+"p-BL57": [
+"points/bl57",
+"BL57 צֶ׳נְג־שַׁאן",
+"BL57 Chengshan"
+],
+"p-KI1": [
+"points/ki1",
+"KI1 יוֹנְג־צ׳וּאַן",
+"KI1 Yongquan"
+],
+"g-tcm": [
+"ways/tcm",
+"רפואה סינית",
+"Chinese medicine"
+],
+"g-merid": [
+"ways/merid",
+"מרידיאנים, לעומק",
+"Meridians in depth"
+],
+"g-ayur": [
+"ways/ayur",
+"איורוודה",
+"Ayurveda"
+],
+"g-vata": [
+"ways/vata",
+"ואטה",
+"Vata"
+],
+"g-pitta": [
+"ways/pitta",
+"פיטה",
+"Pitta"
+],
+"g-kapha": [
+"ways/kapha",
+"קאפה",
+"Kapha"
+],
+"g-acup": [
+"ways/acup",
+"דיקור",
+"Acupuncture"
+],
+"g-natur": [
+"ways/natur",
+"נטורופתיה והרבליזם",
+"Naturopathy and herbalism"
+],
+"g-massage": [
+"ways/massage",
+"עיסוי ושיאצו",
+"Massage and shiatsu"
+],
+"g-reflex": [
+"ways/reflex",
+"רפלקסולוגיה",
+"Reflexology"
+],
+"g-chiro": [
+"ways/chiro",
+"כירופרקטיקה ואוסטאופתיה",
+"Chiropractic and osteopathy"
+],
+"g-yoga": [
+"ways/yoga",
+"יוגה",
+"Yoga"
+],
+"g-taichi": [
+"ways/taichi",
+"טאי צ׳י וצ׳י קונג",
+"Tai chi and qigong"
+],
+"g-medit": [
+"ways/medit",
+"מדיטציה ומיינדפולנס",
+"Meditation and mindfulness"
+],
+"g-aroma": [
+"ways/aroma",
+"ארומתרפיה",
+"Aromatherapy"
+],
+"g-reiki": [
+"ways/reiki",
+"רייקי",
+"Reiki"
+],
+"g-homeo": [
+"ways/homeo",
+"הומאופתיה",
+"Homeopathy"
+],
+"g-cbt": [
+"ways/cbt",
+"CBT, טיפול קוגניטיבי־התנהגותי",
+"CBT, cognitive behavioural therapy"
+],
+"g-act": [
+"ways/act",
+"ACT ומיינדפולנס",
+"ACT and mindfulness"
+],
+"g-dyn": [
+"ways/dyn",
+"טיפול דינמי",
+"Psychodynamic therapy"
+],
+"g-emdr": [
+"ways/emdr",
+"EMDR",
+"EMDR"
+],
+"g-se": [
+"ways/se",
+"חוויה סומטית",
+"Somatic Experiencing"
+],
+"g-ifs": [
+"ways/ifs",
+"IFS, עבודה עם חלקים",
+"IFS, working with parts"
+],
+"g-psysyn": [
+"ways/psysyn",
+"פסיכוסינתזה",
+"Psychosynthesis"
+],
+"g-transp": [
+"ways/transp",
+"פסיכותרפיה טרנספרסונלית",
+"Transpersonal psychotherapy"
+],
+"g-arts": [
+"ways/arts",
+"טיפול באמנות, במוזיקה ובתנועה",
+"Art, music and movement therapy"
+],
+"g-holo": [
+"ways/holo",
+"נשימה הולוטרופית",
+"Holotropic breathwork"
+],
+"g-muscle": [
+"ways/muscle",
+"כאבי שרירים",
+"Muscle pain"
+],
+"g-jewish": [
+"ways/jewish",
+"בריאות טבעית מהמקורות",
+"Natural health from Jewish sources"
+],
+"g-music": [
+"ways/music",
+"מוזיקה לנשמה",
+"Music for the soul"
+],
+"i-e-0": [
+"kitchen/e-0",
+"קיווי",
+"Kiwi"
+],
+"i-e-1": [
+"kitchen/e-1",
+"שזיפים מיובשים",
+"Prunes"
+],
+"i-e-2": [
+"kitchen/e-2",
+"דובדבן חמוץ",
+"Tart cherry"
+],
+"i-e-3": [
+"kitchen/e-3",
+"רימון",
+"Pomegranate"
+],
+"i-e-4": [
+"kitchen/e-4",
+"לימון והדרים",
+"Lemon and citrus"
+],
+"i-e-5": [
+"kitchen/e-5",
+"בננה",
+"Banana"
+],
+"i-e-6": [
+"kitchen/e-6",
+"סלק",
+"Beetroot"
+],
+"i-e-7": [
+"kitchen/e-7",
+"עלים ירוקים",
+"Leafy greens"
+],
+"i-e-8": [
+"kitchen/e-8",
+"גזר ובטטה",
+"Carrot and sweet potato"
+],
+"i-e-9": [
+"kitchen/e-9",
+"שום ובצל",
+"Garlic and onion"
+],
+"i-e-10": [
+"kitchen/e-10",
+"שומר",
+"Fennel"
+],
+"i-e-11": [
+"kitchen/e-11",
+"שיבולת שועל",
+"Oats"
+],
+"i-e-12": [
+"kitchen/e-12",
+"פשתן טחון",
+"Ground flaxseed"
+],
+"i-e-13": [
+"kitchen/e-13",
+"אגוזי מלך",
+"Walnuts"
+],
+"i-e-14": [
+"kitchen/e-14",
+"קטניות",
+"Legumes"
+],
+"i-e-15": [
+"kitchen/e-15",
+"פטריות שיטאקי",
+"Shiitake mushrooms"
+],
+"i-e-16": [
+"kitchen/e-16",
+"רעמת האריה",
+"Lion's mane"
+],
+"i-e-17": [
+"kitchen/e-17",
+"ריישי",
+"Reishi"
+],
+"i-d-0": [
+"kitchen/d-0",
+"גזר, תפוז וג'ינג'ר",
+"Carrot, orange and ginger"
+],
+"i-d-1": [
+"kitchen/d-1",
+"ירוק ורך",
+"Green and gentle"
+],
+"i-d-2": [
+"kitchen/d-2",
+"סלק ותפוח",
+"Beetroot and apple"
+],
+"i-d-3": [
+"kitchen/d-3",
+"אננס ומנטה",
+"Pineapple and mint"
+],
+"i-d-4": [
+"kitchen/d-4",
+"חלב זהב",
+"Golden milk"
+],
+"i-d-5": [
+"kitchen/d-5",
+"קורנית ולימון",
+"Thyme and lemon"
+],
+"i-f-0": [
+"kitchen/f-0",
+"חליטה",
+"Infusion"
+],
+"i-f-1": [
+"kitchen/f-1",
+"מרתח",
+"Decoction"
+],
+"i-f-2": [
+"kitchen/f-2",
+"תמצית באלכוהול",
+"Alcohol tincture"
+],
+"i-f-3": [
+"kitchen/f-3",
+"שמן מושרה",
+"Infused oil"
+],
+"i-f-4": [
+"kitchen/f-4",
+"סירופ",
+"Syrup"
+],
+"i-f-5": [
+"kitchen/f-5",
+"קומפרס",
+"Compress"
+],
+"i-m-0": [
+"kitchen/m-0",
+"יום לבטן רגועה",
+"A day for a calm stomach"
+],
+"i-m-1": [
+"kitchen/m-1",
+"יום לאנרגיה וברזל",
+"A day for energy and iron"
+],
+"i-m-2": [
+"kitchen/m-2",
+"יום לשינה טובה",
+"A day for good sleep"
+],
+"i-m-3": [
+"kitchen/m-3",
+"יום של הצטננות",
+"A day with a cold"
+],
+"i-n-0": [
+"roots/n-0",
+"קצ׳ואה ואיימארה",
+"Quechua and Aymara"
+],
+"i-n-1": [
+"roots/n-1",
+"שיפיבו־קוניבו",
+"Shipibo-Konibo"
+],
+"i-n-2": [
+"roots/n-2",
+"אשאנינקה",
+"Asháninka"
+],
+"i-n-3": [
+"roots/n-3",
+"קיצ׳ווה של האמזונס",
+"Amazonian Kichwa"
+],
+"i-n-4": [
+"roots/n-4",
+"מפוצ׳ה",
+"Mapuche"
+],
+"i-n-5": [
+"roots/n-5",
+"גוארני",
+"Guaraní"
+],
+"i-n-6": [
+"roots/n-6",
+"מאיה",
+"Maya"
+],
+"i-n-7": [
+"roots/n-7",
+"נאהואה",
+"Nahua"
+],
+"i-n-8": [
+"roots/n-8",
+"בריברי וקאבקאר",
+"Bribri and Cabécar"
+],
+"i-n-9": [
+"roots/n-9",
+"גונה",
+"Guna"
+],
+"i-n-10": [
+"roots/n-10",
+"גאריפונה",
+"Garífuna"
+],
+"i-q-0": [
+"roots/q-0",
+"מוניה",
+"Muña"
+],
+"i-q-1": [
+"roots/q-1",
+"מאקה",
+"Maca"
+],
+"i-q-2": [
+"roots/q-2",
+"ציפורן החתול (אוניה דה גאטו)",
+"Cat's claw (uña de gato)"
+],
+"i-q-3": [
+"roots/q-3",
+"דם הדרקון",
+"Dragon's blood (sangre de drago)"
+],
+"i-q-4": [
+"roots/q-4",
+"קינה",
+"Cinchona"
+],
+"i-q-5": [
+"roots/q-5",
+"עלי קוקה",
+"Coca leaf"
+],
+"i-q-6": [
+"roots/q-6",
+"גוואיוסה",
+"Guayusa"
+],
+"i-q-7": [
+"roots/q-7",
+"יֶרבה מאטה",
+"Yerba mate"
+],
+"i-q-8": [
+"roots/q-8",
+"בולדו",
+"Boldo"
+],
+"i-q-9": [
+"roots/q-9",
+"מאטיקו",
+"Matico"
+],
+"i-q-10": [
+"roots/q-10",
+"קקאו",
+"Cacao"
+],
+"i-q-11": [
+"roots/q-11",
+"צ׳יה",
+"Chia"
+],
+"i-q-12": [
+"roots/q-12",
+"נופל",
+"Nopal"
+],
+"i-q-13": [
+"roots/q-13",
+"אפאסוטה",
+"Epazote"
+],
+"i-q-14": [
+"roots/q-14",
+"שלושה קוצים (טרס פונטאס)",
+"Tres puntas"
+],
+"i-q-15": [
+"roots/q-15",
+"אומברה גראנדה",
+"Hombre grande"
+],
+"i-v-0": [
+"roots/v-0",
+"תודה לאדמה",
+"Thanks to the earth"
+],
+"i-v-1": [
+"roots/v-1",
+"לספר חלומות עם שחר",
+"Telling dreams at dawn"
+],
+"i-v-2": [
+"roots/v-2",
+"מעגל מאטה",
+"A mate circle"
+],
+"i-v-3": [
+"roots/v-3",
+"לימפיה, ניקוי בעשבים",
+"Limpia, cleansing with herbs"
+],
+"i-v-4": [
+"roots/v-4",
+"טמסקל",
+"Temazcal"
+],
+"i-v-5": [
+"roots/v-5",
+"סובאדה וסגירת אגן",
+"Sobada and closing the hips"
+],
+"i-v-6": [
+"roots/v-6",
+"שיר שמרפא",
+"A song that heals"
+],
+"i-r-0": [
+"soul/r-0",
+"אמבט רגליים של ערב",
+"Evening foot bath"
+],
+"i-r-1": [
+"soul/r-1",
+"טקס תה",
+"Tea ritual"
+],
+"i-r-2": [
+"soul/r-2",
+"מעגל הקשבה",
+"Listening circle"
+],
+"i-r-3": [
+"soul/r-3",
+"לכתוב ולשחרר",
+"Write and let go"
+],
+"i-r-4": [
+"soul/r-4",
+"עשן צמחים",
+"Herb smoke"
+],
+"i-r-5": [
+"soul/r-5",
+"ראש חודש",
+"New moon"
+],
+"i-r-6": [
+"soul/r-6",
+"ברכת בוקר",
+"Morning blessing"
+],
+"i-a-0": [
+"lab/a-0",
+"לבנדר",
+"Lavender"
+],
+"i-a-1": [
+"lab/a-1",
+"ארז אטלס",
+"Atlas cedar"
+],
+"i-a-2": [
+"lab/a-2",
+"תפוז מתוק",
+"Sweet orange"
+],
+"i-a-3": [
+"lab/a-3",
+"לימון",
+"Lemon"
+],
+"i-a-4": [
+"lab/a-4",
+"ברגמוט FCF",
+"Bergamot FCF"
+],
+"i-a-5": [
+"lab/a-5",
+"גרניום",
+"Geranium"
+],
+"i-a-6": [
+"lab/a-6",
+"עץ התה",
+"Tea tree"
+],
+"i-a-7": [
+"lab/a-7",
+"מנטה",
+"Peppermint"
+],
+"i-a-8": [
+"lab/a-8",
+"אקליפטוס",
+"Eucalyptus"
+],
+"i-a-9": [
+"lab/a-9",
+"לבונה",
+"Frankincense"
+],
+"i-a-10": [
+"lab/a-10",
+"פצ׳ולי",
+"Patchouli"
+],
+"i-a-11": [
+"lab/a-11",
+"וטיבר",
+"Vetiver"
+],
+"i-a-12": [
+"lab/a-12",
+"ילנג ילנג",
+"Ylang ylang"
+],
+"i-a-13": [
+"lab/a-13",
+"רוזמרין",
+"Rosemary"
+],
+"i-t-0": [
+"soul/t-0",
+"CBT",
+"CBT"
+],
+"i-t-1": [
+"soul/t-1",
+"ACT ומיינדפולנס",
+"ACT and mindfulness"
+],
+"i-t-2": [
+"soul/t-2",
+"טיפול דינמי",
+"Psychodynamic therapy"
+],
+"i-t-3": [
+"soul/t-3",
+"EMDR",
+"EMDR"
+],
+"i-t-4": [
+"soul/t-4",
+"חוויה סומטית (SE)",
+"Somatic Experiencing (SE)"
+],
+"i-t-5": [
+"soul/t-5",
+"IFS, עבודה עם חלקים",
+"IFS, working with parts"
+],
+"i-t-6": [
+"soul/t-6",
+"פסיכוסינתזה",
+"Psychosynthesis"
+],
+"i-t-7": [
+"soul/t-7",
+"פסיכותרפיה טרנספרסונלית",
+"Transpersonal psychotherapy"
+],
+"i-t-8": [
+"soul/t-8",
+"טיפול באמנות, במוזיקה ובתנועה",
+"Art, music and movement therapy"
+],
+"i-t-9": [
+"soul/t-9",
+"נשימה הולוטרופית",
+"Holotropic breathwork"
+],
+"i-t-10": [
+"soul/t-10",
+"רייקי",
+"Reiki"
+],
+"i-t-11": [
+"soul/t-11",
+"שיאצו ומגע",
+"Shiatsu and touch"
+],
+"i-w-0": [
+"soul/w-0",
+"לנחות",
+"Landing"
+],
+"i-w-1": [
+"soul/w-1",
+"להיות העד",
+"Being the witness"
+],
+"i-w-2": [
+"soul/w-2",
+"לפגוש חלק",
+"Meeting a part"
+],
+"i-w-3": [
+"soul/w-3",
+"לשאול את החכם",
+"Asking the wise one"
+],
+"i-w-4": [
+"soul/w-4",
+"להקשיב לחלום",
+"Listening to a dream"
+],
+"i-w-5": [
+"soul/w-5",
+"למצוא כיוון",
+"Finding direction"
+],
+"i-w-6": [
+"soul/w-6",
+"לחזור ולשלב",
+"Coming back and weaving in"
+],
+"i-z-oat": [
+"meals/oat",
+"דייסת שיבולת שועל עם אגס וקינמון",
+"Oat porridge with pear and cinnamon"
+],
+"i-z-chick": [
+"meals/chick",
+"חביתת חומוס וירק",
+"Chickpea and greens omelette"
+],
+"i-z-shak": [
+"meals/shak",
+"שקשוקת טופו",
+"Tofu shakshuka"
+],
+"i-z-chia": [
+"meals/chia",
+"פודינג צ׳יה ופירות יער",
+"Chia and berry pudding"
+],
+"i-z-maj": [
+"meals/maj",
+"מג׳דרה עם לימון ועלים",
+"Mujaddara with lemon and greens"
+],
+"i-z-red": [
+"meals/red",
+"מרק עדשים כתומות ולימון",
+"Red lentil soup with lemon"
+],
+"i-z-ging": [
+"meals/ging",
+"מרק של הצטננות",
+"Soup for a cold"
+],
+"i-z-kit": [
+"meals/kit",
+"קיצ׳רי, תבשיל של מנוחה",
+"Kitchari, a dish of rest"
+],
+"i-z-buck": [
+"meals/buck",
+"סלט כוסמת, סלק ועשבים",
+"Buckwheat, beetroot and herb salad"
+],
+"i-z-tray": [
+"meals/tray",
+"מגש שורשים, חומוס וטחינה",
+"Roots, chickpeas and tahini tray bake"
+],
+"i-z-spin": [
+"meals/spin",
+"תבשיל חומוס ותרד",
+"Chickpea and spinach stew"
+],
+"i-z-stir": [
+"meals/stir",
+"מוקפץ טופו, ברוקולי וג'ינג'ר",
+"Tofu, broccoli and ginger stir-fry"
+],
+"i-z-taco": [
+"meals/taco",
+"קערת שעועית שחורה, תירס ואבוקדו",
+"Black bean, corn and avocado bowl"
+],
+"i-z-bolo": [
+"meals/bolo",
+"ספגטי בולונז עדשים",
+"Lentil bolognese"
+],
+"i-z-orange": [
+"meals/orange",
+"מרק כתום של ערב",
+"Orange evening soup"
+],
+"i-z-ball": [
+"meals/ball",
+"כדורי תמר, שקדים וקקאו",
+"Date, almond and cocoa balls"
+],
+"i-u-sprout": [
+"make/sprout",
+"נבטי עדשים או מש",
+"Lentil or mung sprouts"
+],
+"i-u-soyog": [
+"make/soyog",
+"יוגורט סויה",
+"Soy yoghurt"
+],
+"i-u-labneh": [
+"make/labneh",
+"לבנה מסויה",
+"Soy labneh"
+],
+"i-u-kraut": [
+"make/kraut",
+"כרוב כבוש",
+"Sauerkraut"
+],
+"i-u-pickle": [
+"make/pickle",
+"מלפפונים במלח",
+"Salt-brined cucumbers"
+],
+"i-u-sour": [
+"make/sour",
+"מחמצת",
+"Sourdough starter"
+],
+"i-u-almond": [
+"make/almond",
+"משקה שקדים",
+"Almond drink"
+],
+"i-u-tofu": [
+"make/tofu",
+"טופו ביתי",
+"Homemade tofu"
+],
+"i-u-beans": [
+"make/beans",
+"קטניות מאפס",
+"Legumes from scratch"
+],
+"i-u-cashew": [
+"make/cashew",
+"גבינת קשיו",
+"Cashew cheese"
+],
+"i-u-kombu": [
+"make/kombu",
+"קומבוצ׳ה",
+"Kombucha"
+],
+"i-u-dry": [
+"make/dry",
+"ייבוש צמחי תה",
+"Drying tea herbs"
+],
+"i-u-broth": [
+"make/broth",
+"ציר ירקות מקליפות",
+"Vegetable broth from peelings"
+],
+"i-l-melt": [
+"lab/melt",
+"סבון ראשון, בלי סודה קאוסטית",
+"A first soap, with no caustic soda"
+],
+"i-l-cold": [
+"lab/cold",
+"סבון שמן זית בתהליך קר",
+"Cold process olive oil soap"
+],
+"i-l-hand": [
+"lab/hand",
+"סבון ידיים מקציף",
+"Foaming hand soap"
+],
+"i-l-laundry": [
+"lab/laundry",
+"אבקת כביסה",
+"Laundry powder"
+],
+"i-l-clean": [
+"lab/clean",
+"תרסיס ניקוי כללי",
+"All-purpose cleaning spray"
+],
+"i-l-deo": [
+"lab/deo",
+"קרם דאודורנט",
+"Deodorant cream"
+],
+"i-l-balm": [
+"lab/balm",
+"משחת קלנדולה",
+"Calendula balm"
+],
+"i-l-bodyoil": [
+"lab/bodyoil",
+"שמן גוף לעיסוי",
+"Body massage oil"
+],
+"i-l-bath": [
+"lab/bath",
+"מלח אמבט",
+"Bath salts"
+],
+"i-l-candle": [
+"lab/candle",
+"נר שעוות סויה",
+"Soy wax candle"
+],
+"i-l-room": [
+"lab/room",
+"תרסיס לחדר ולמצעים",
+"Room and linen spray"
+],
+"i-y-child": [
+"practice/y-child",
+"תנוחת הילד",
+"Child's pose"
+],
+"i-y-cat": [
+"practice/y-cat",
+"חתול ופרה",
+"Cat and cow"
+],
+"i-y-cobra": [
+"practice/y-cobra",
+"קוברה נמוכה",
+"Low cobra"
+],
+"i-y-dog": [
+"practice/y-dog",
+"כלב מביט מטה",
+"Downward dog"
+],
+"i-y-bridge": [
+"practice/y-bridge",
+"גשר",
+"Bridge"
+],
+"i-y-wall": [
+"practice/y-wall",
+"רגליים על הקיר",
+"Legs up the wall"
+],
+"i-y-fold": [
+"practice/y-fold",
+"כפיפה בישיבה",
+"Seated forward bend"
+],
+"i-y-tree": [
+"practice/y-tree",
+"עץ",
+"Tree"
+],
+"i-y-calf": [
+"practice/y-calf",
+"מתיחת שוק מול קיר",
+"Calf stretch at the wall"
+],
+"i-y-corpse": [
+"practice/y-corpse",
+"שכיבה מלאה",
+"Full rest"
+],
+"i-k-sleep": [
+"know/k-sleep",
+"שינה היא התרופה הראשונה",
+"Sleep is the first medicine"
+],
+"i-k-move": [
+"know/k-move",
+"150 דקות בשבוע, וגם כוח",
+"150 minutes a week, and strength too"
+],
+"i-k-plate": [
+"know/k-plate",
+"חצי צלחת מהאדמה",
+"Half a plate from the earth"
+],
+"i-k-salt": [
+"know/k-salt",
+"מלח: כפית אחת לכל היום",
+"Salt: one teaspoon for the whole day"
+],
+"i-k-water": [
+"know/k-water",
+"מים, בלי להשתגע",
+"Water, without going crazy"
+],
+"i-k-detox": [
+"know/k-detox",
+"הגוף לא צריך דיטוקס",
+"The body does not need a detox"
+],
+"i-k-sober": [
+"know/k-sober",
+"עישון ואלכוהול",
+"Smoking and alcohol"
+],
+"i-k-sun": [
+"know/k-sun",
+"שמש, מעט ובחוכמה",
+"Sun, a little and wisely"
+],
+"i-k-bonds": [
+"know/k-bonds",
+"קשרים הם גורם בריאות",
+"Relationships are a health factor"
+],
+"i-k-screens": [
+"know/k-screens",
+"מסך שלא מנהל אתכם",
+"A screen that does not run you"
+],
+"i-k-vegan": [
+"know/k-vegan",
+"אם אתם טבעונים",
+"If you are vegan"
+],
+"i-k-checks": [
+"know/k-checks",
+"בדיקות וחיסונים בזמן",
+"Tests and vaccines on time"
+],
+"i-k-meds": [
+"know/k-meds",
+"כשצמח פוגש תרופה",
+"When a herb meets a medicine"
+],
+"i-k-buy": [
+"know/k-buy",
+"איך קונים תוסף",
+"How to buy a supplement"
+],
+"i-k-study": [
+"know/k-study",
+"איך לקרוא מחקר",
+"How to read a study"
+],
+"i-b-0": [
+"rambam/b-0",
+"לאכול רק כשרעבים",
+"Eat only when hungry"
+],
+"i-b-1": [
+"rambam/b-1",
+"לעצור ברבע לפני השובע",
+"Stop a quarter before full"
+],
+"i-b-2": [
+"rambam/b-2",
+"לזוז לפני שאוכלים",
+"Move before you eat"
+],
+"i-b-3": [
+"rambam/b-3",
+"לישון שמונה שעות",
+"Sleep eight hours"
+],
+"i-b-4": [
+"rambam/b-4",
+"להמתין בין אוכל לשינה",
+"Wait between food and sleep"
+],
+"i-b-5": [
+"rambam/b-5",
+"לשמור על מעיים רכים",
+"Keep the bowels soft"
+],
+"i-b-6": [
+"rambam/b-6",
+"לטפל קודם בנפש",
+"Care for the soul first"
+],
+"i-b-7": [
+"rambam/b-7",
+"לחפש אוויר טוב",
+"Look for good air"
+],
+"i-b-8": [
+"rambam/b-8",
+"להתחיל מהקל",
+"Start with the lightest"
+],
+"i-b-9": [
+"rambam/b-9",
+"לגור במקום שיש בו רופא",
+"Live where there is a doctor"
+]
+}

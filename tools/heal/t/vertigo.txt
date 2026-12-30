@@ -1,0 +1,45 @@
+date: 2026-12-31
+icon: nausea
+kind: body
+src: קוקריין: תמרון אפלי לסחרחורת תנוחתית | https://www.cochrane.org/evidence/CD003162_canalith-repositioning-procedure-epley-manoeuvre-benign-paroxysmal-positional-vertigo | Cochrane: the Epley manoeuvre for positional vertigo
+src: PubMed: הסקירה המלאה | https://www.pubmed.gov/25485940/ | PubMed: the full review
+== he
+n: סחרחורת וורטיגו
+s: סחרחורת ורטיגו הכול מסתובב סחרור אוזן פנימית שיווי משקל BPPV גבישים מנייר
+i: כשהחדר מסתובב, הסיבה היא הרבה פעמים גביש זעיר באוזן הפנימית, ויש תנועה פשוטה שמחזירה אותו.
+what: באוזן הפנימית יש גבישים קטנים שעוזרים לחוש כובד. לפעמים אחד משתחרר ונכנס לתעלה הלא נכונה. אז כל סיבוב של הראש במיטה נותן סיבוב חזק של פחות מדקה. זו סחרחורת תנוחתית שפירה, BPPV, והנפוצה מכולן.
+what: יש סוגים אחרים: דלקת בעצב שיווי המשקל נמשכת ימים, מיגרנה, מחלת מנייר עם ירידה בשמיעה, ירידת לחץ דם בקימה, חרדה ותרופות. לכן מתארים לרופא בדיוק: כמה זמן, ומה מעורר.
+now: יושבים או שוכבים מיד, ומקבעים מבט בנקודה אחת.
+now: קמים בשלבים: צד, ישיבה, דקה, ואז עמידה.
+now: לא נוהגים, לא מטפסים, ומחזיקים מעקה.
+help: תמרון אפלי | סדרה של ארבע תנוחות אצל רופא או פיזיותרפיסט. לפי קוקריין, 11 מחקרים, הוא בטוח ויעיל לטווח הקצר ב־BPPV. | 3
+help: פיזיותרפיה וסטיבולרית | תרגילי עיניים וראש שמלמדים את המוח לפצות. | 3
+help: טאי צ׳י | משפר שיווי משקל ומפחית נפילות. אחרי שהשלב החריף עבר. | 2 | g-taichi
+help: ג׳ינג׳ר ו־PC6 | לבחילה שמגיעה עם הסחרור, לא לסיבה. | 2 | p-PC6
+help: גינקו | אין ראיות טובות, והוא מגביר דימום עם מדללים. | 1 | h-ginkgo
+trad: סין | "רוח פנימית". לוחצים על GB20 ועל LR3.
+trad: הודו | נשימה איטית, שמן חם לראש ומנוחה מתנועה.
+live: BPPV חוזרת אצל חלק מהאנשים, ואפשר ללמוד את התמרון לבית מפיזיותרפיסט שזיהה באיזה צד. חזרה הדרגתית לתנועה מחלימה מהר יותר משכיבה. שותים מספיק, ובודקים לחץ דם בשכיבה ובעמידה.
+dr: עם קושי לדבר, חולשה, ראייה כפולה, חוסר יציבות קשה או כאב ראש חזק: 101. זה יכול להיות שבץ
+dr: אחרי מכה בראש, עם חום, או עם ירידה פתאומית בשמיעה: אותו יום
+dr: עילפון, דפיקות לב או כאב בחזה
+== en
+n: Dizziness and vertigo
+s: vertigo dizziness spinning inner ear balance bppv crystals meniere
+i: When the room spins, the reason is often a tiny crystal in the inner ear, and a simple movement can put it back.
+what: Small crystals in the inner ear help you sense gravity. Sometimes one breaks loose and enters the wrong canal. Then each turn of the head in bed gives strong spinning for less than a minute. This is benign positional vertigo, BPPV, the commonest kind.
+what: There are others: inflammation of the balance nerve lasts days; migraine; Ménière's with hearing loss; a drop in pressure on standing; anxiety and medicines. So describe exactly: how long, and what sets it off.
+now: Sit or lie down at once and fix your eyes on one point.
+now: Get up in stages: side, sitting, a minute, then standing.
+now: No driving or climbing, and hold the rail.
+help: The Epley manoeuvre | Four positions done by a doctor or physiotherapist. According to Cochrane, 11 studies, it is safe and effective in the short term for BPPV. | 3
+help: Vestibular physiotherapy | Eye and head exercises that teach the brain to compensate. | 3
+help: Tai chi | Improves balance and reduces falls. After the acute stage. | 2 | g-taichi
+help: Ginger and PC6 | For the nausea that comes with spinning, not for the cause. | 2 | p-PC6
+help: Ginkgo | No good evidence, and it raises bleeding with thinners. | 1 | h-ginkgo
+trad: China | "Inner wind". GB20 and LR3 are pressed.
+trad: India | Slow breath, warm oil on the head and rest from movement.
+live: BPPV returns in some people, and a physiotherapist who found the side can teach you the manoeuvre for home. A gradual return to movement heals faster than lying down. Drink enough, and check blood pressure lying and standing.
+dr: With trouble speaking, weakness, double vision, severe unsteadiness or strong headache: call an ambulance. It may be a stroke
+dr: After a blow to the head, with fever, or sudden hearing loss: the same day
+dr: Fainting, palpitations or chest pain

@@ -1,0 +1,45 @@
+date: 2026-12-31
+icon: headache
+kind: body
+src: קוקריין: CBT לטינטון | https://www.cochrane.org/evidence/CD012614_cognitive-behavioural-therapy-tinnitus | Cochrane: CBT for tinnitus
+src: קוקריין: גינקו לטינטון | https://cochrane.org/evidence/CD013514_ginkgo-biloba-herbal-supplement-tinnitus | Cochrane: ginkgo for tinnitus
+== he
+n: טינטון, צפצופים באוזניים
+s: טינטון צפצוף באוזן צלצולים באוזניים זמזום רעש באוזן שמיעה
+i: צליל שרק אתם שומעים. לרוב אי אפשר לכבות אותו בכפתור, אבל אפשר ללמד את המוח להפסיק לשים לב אליו.
+what: כשהאוזן שולחת פחות קול, המוח מעלה את הווליום ושומע את עצמו. לכן טינטון קשור לירידה בשמיעה, לרעש חזק, ולעיתים ללסת, לצוואר או לתרופות. הוא גובר בשקט ובמתח.
+what: הסבל לא תלוי רק בעוצמה. המוח שואל "זה מסוכן?", ואם התשובה היא כן, הוא מקשיב עוד. כשהצליל מסומן כלא חשוב, הוא נדחק לרקע, כמו המקרר במטבח.
+now: לא יושבים בשקט מוחלט. מפעילים מאוורר, גשם או מוזיקה שקטה, מעט מתחת לעוצמת הצפצוף.
+now: מרפים לסת וכתפיים, ונושפים ארוך עשר פעמים.
+now: מזיזים את תשומת הלב לידיים: תה, בצק, נגינה.
+help: CBT לטינטון | לפי קוקריין, כנראה מפחית את הפגיעה של הטינטון באיכות החיים. הצליל נשאר, הסבל יורד. | 3 | g-cbt
+help: בדיקת שמיעה ומכשיר | אם יש ירידה בשמיעה, מכשיר מקל הרבה פעמים גם על הצפצוף. | 2
+help: העשרת צליל | רעש רקע נעים, בעיקר לפני השינה. | 2
+help: מיינדפולנס | לומדים להיות עם הצליל בלי להילחם. מחקרים קטנים ומעודדים. | 2 | g-medit
+help: גינקו | לפי קוקריין, מעט השפעה או כלום לעומת פלצבו. | 0 | h-ginkgo
+trad: סין | מחוברת לכליות: האוזן היא הפתח שלהן. משפשפים אוזניים וגב תחתון עד חום.
+trad: צ׳י קונג | "תיפוף השמיים": כפות ידיים על האוזניים ונקישה עדינה בעורף. נעים, ולא נבדק היטב.
+live: שומרים על אוזניים ברעש, אבל לא חובשים אטמים כל היום, כי זה מגביר רגישות. שינה סדירה. נגנים: אטמים מסננים למוזיקאים.
+dr: ירידה פתאומית בשמיעה באוזן אחת: רופא באותו יום. הטיפול יעיל רק בימים הראשונים
+dr: טינטון שפועם עם הדופק, רק בצד אחד, או עם סחרחורת או חולשה בפנים
+dr: הצליל מביא לייאוש. ער"ן 1201
+== en
+n: Tinnitus, ringing in the ears
+s: tinnitus ringing ears buzzing noise hearing
+i: A sound only you can hear. Usually there is no switch, but the brain can be taught to stop paying attention to it.
+what: When the ear sends less sound, the brain turns up the volume and hears itself. So tinnitus is linked with hearing loss, loud noise, and at times the jaw, neck or medicines. It grows in silence and in stress.
+what: Suffering does not depend on loudness alone. The brain asks "is it dangerous?", and if the answer is yes it listens harder. Once the sound is marked as unimportant it fades, like the fridge in the kitchen.
+now: Do not sit in total silence. Use a fan, rain or quiet music, slightly below the level of the ringing.
+now: Loosen jaw and shoulders, with ten long out-breaths.
+now: Move your attention to your hands: tea, dough, an instrument.
+help: CBT for tinnitus | According to Cochrane it probably reduces the impact on quality of life. The sound stays, the suffering drops. | 3 | g-cbt
+help: Hearing test and aid | If hearing is reduced, an aid often eases the ringing too. | 2
+help: Sound enrichment | Pleasant background noise, above all before sleep. | 2
+help: Mindfulness | Learning to be with the sound without a fight. Small, encouraging studies. | 2 | g-medit
+help: Ginkgo | According to Cochrane, little or no effect compared with placebo. | 0 | h-ginkgo
+trad: China | Linked with the kidneys, whose opening is the ear. Ears and lower back are rubbed until warm.
+trad: Qigong | "Beating the heavenly drum": palms over ears and light taps at the back of the head. Pleasant, not well tested.
+live: Protect ears in noise, but do not wear plugs all day, which raises sensitivity. Regular sleep. Musicians: filtered earplugs.
+dr: Sudden hearing loss in one ear: a doctor the same day. Treatment works only in the first days
+dr: Tinnitus that beats with your pulse, on one side only, or with vertigo or facial weakness
+dr: The sound brings despair: call for help. In Israel, ERAN 1201

@@ -1,0 +1,48 @@
+date: 2026-12-31
+icon: skin
+kind: body
+src: סקירה: טיפול בצמחים בפסוריאזיס, 2025 | https://pubmed.ncbi.nlm.nih.gov/40210174/ | Review: herbal medicine for psoriasis, 2025
+src: סקירה: גישות משלימות לפסוריאזיס רובדי | https://pubmed.ncbi.nlm.nih.gov/30193251 | Review: complementary approaches for plaque psoriasis
+src: NCCIH: מצבי עור | https://www.nccih.nih.gov/health/providers/digest/skinconditions-science | NCCIH: skin conditions
+== he
+n: פסוריאזיס (ספחת)
+s: פסוריאזיס ספחת קשקשים כתמים אדומים בעור מרפקים קרקפת ים המלח
+i: מערכת החיסון מאיצה את העור, והוא נערם בשכבות. לא מדבק, לא באשמתכם, ויש הרבה מה לעשות.
+what: תא עור רגיל מתחדש בערך בחודש. בפסוריאזיס זה קורה תוך ימים, ולכן נוצרים כתמים עבים, אדומים או סגולים, עם קשקש כסוף, לרוב במרפקים, בברכיים, בקרקפת ובגב התחתון. יש גלים: תקופות שקטות והתלקחויות.
+what: זו לא רק מחלת עור. אותה דלקת יכולה להגיע למפרקים ומעלה מעט סיכון למחלות לב, ומבטים של אחרים פוגעים בנפש. לכן כדאי לטפל בכל האדם.
+now: מורחים שכבה עבה של קרם שמן בלי בושם, מיד אחרי מקלחת פושרת.
+now: לא מקלפים קשקשים. פציעה של העור יכולה ליצור כתם חדש.
+now: קומפרס קריר לגירוד, וציפורניים קצרות.
+help: משחות מרשם | סטרואידים ונגזרות ויטמין D, לפי הנחיית רופא עור. | 3
+help: טיפול באור | UVB מדוד במרפאה. עוזר לרבים. | 3
+help: תרופות ביולוגיות | לפסוריאזיס קשה או כשהמפרקים מעורבים. שינו את חייהם של חולים רבים. | 3
+help: ים המלח | שילוב של שמש מדורגת, מים ומנוחה, עם ליווי רפואי. יש ראיות לשיפור. | 2
+help: אינדיגו טבעי ומהוניה | משחות צמחים. הן המבטיחות ביותר בסקירות, במחקרים קטנים. אינדיגו מכתים. | 2
+help: אלוורה וכורכום | אלוורה בקרם, וכורכומין כתוסף. ראיות ראשוניות. | 2 | h-turmeric
+trad: סין | "חום בדם": מקררים עם צ׳ינג דאי, שהוא האינדיגו שנבדק היום במעבדות.
+trad: ים המלח | כבר לפני אלפיים שנה תיארו את כוחו של הבוץ. היום מגיעים אליו חולים מכל העולם.
+live: מתח, דלקת גרון, עישון, אלכוהול וחלק מהתרופות מעוררים התלקחות. מדיטציה בזמן טיפול באור האיצה שיפור במחקר קטן. לספר לאדם אחד קרוב איך זה באמת מרגיש.
+dr: כאב, נפיחות או נוקשות בוקר במפרקים: מטפלים מוקדם כדי למנוע נזק
+dr: רוב העור אדום, חם וכואב, או שלפוחיות מוגלה עם חום: מיון
+dr: דיכאון או הימנעות מאנשים בגלל העור
+== en
+n: Psoriasis
+s: psoriasis scaly red patches elbows scalp dead sea
+i: The immune system speeds up the skin, and it piles in layers. Not contagious, not your fault, and there is much to do.
+what: A normal skin cell renews in about a month. In psoriasis it takes days, so thick red or purple patches with silvery scale form, mostly on elbows, knees, scalp and lower back. It comes in waves: quiet times and flares.
+what: It is not only a skin disease. The same inflammation can reach joints and slightly raises heart risk, and other people's looks wound the spirit. So treat the whole person.
+now: Apply a thick layer of fragrance-free ointment right after a lukewarm shower.
+now: Do not peel the scale. Injured skin can form a new patch.
+now: A cool compress for itching, and short nails.
+help: Prescription creams | Steroids and vitamin D derivatives, as a dermatologist advises. | 3
+help: Light therapy | Measured UVB at a clinic. Helps many. | 3
+help: Biologic medicines | For severe psoriasis or joint involvement. They changed many lives. | 3
+help: The Dead Sea | Graded sun, water and rest, under medical guidance. There is evidence of improvement. | 2
+help: Indigo naturalis and mahonia | Herbal ointments, the most promising in reviews of small studies. Indigo stains. | 2
+help: Aloe and turmeric | Aloe in a cream, curcumin as a supplement. Early evidence. | 2 | h-turmeric
+trad: China | "Heat in the blood", cooled with qing dai, the same indigo now tested in laboratories.
+trad: The Dead Sea | Its mud was praised two thousand years ago. Today patients come from all over the world.
+live: Stress, throat infection, smoking, alcohol and some medicines trigger flares. In a small study, meditation during light therapy sped up clearing. Tell one close person how it truly feels.
+dr: Joint pain, swelling or morning stiffness: treat early to prevent damage
+dr: Most of the skin red, hot and sore, or pus blisters with fever: emergency room
+dr: Depression, or avoiding people because of your skin

@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: soul
+kind: mind
+src: המרכז האמריקאי לפוסט־טראומה: גישות משלימות | https://www.ptsd.va.gov/understand_tx/cih_ptsd.asp | US National Center for PTSD: complementary and integrative health
+src: סקירה: רפואה משלבת לפוסט־טראומה | https://pmc.ncbi.nlm.nih.gov/articles/PMC6519541/ | Review: integrative health for PTSD
+== he
+n: פוסט־טראומה
+s: פוסט טראומה הלם קרב PTSD פלאשבק סיוטים דריכות מלחמה פיגוע תאונה טראומה פגיעה חרדת קרב
+i: האירוע נגמר, והגוף עוד בפנים: פלאשבקים, סיוטים, דריכות והתרחקות. זו פציעה, לא חולשה, ואפשר להחלים ממנה.
+what: אחרי אירוע מסוכן כמעט כולם רועדים, לא ישנים ונזכרים. אצל רוב האנשים זה נרגע תוך שבועות. כשזה נמשך יותר מחודש ומפריע לחיים, קוראים לזה פוסט־טראומה.
+what: הזיכרון לא נשמר כמו סיפור עם התחלה וסוף, אלא כרסיסים: ריח, רעש, תמונה. כל אחד מהם יכול להדליק את האזעקה מחדש. לכן נמנעים, וההימנעות משאירה את הזיכרון חי.
+now: מסתכלים סביב לאט ואומרים: התאריך היום, המקום שבו אני נמצא, מי איתי.
+now: לוחצים כפות רגליים לרצפה וידיים זו בזו, ונושפים ארוך.
+now: מחזיקים משהו קר או מחוספס ומתארים אותו במילים.
+now: אומרים לאדם אחד שסומכים עליו: "קשה לי עכשיו, תישאר איתי רגע."
+help: טיפול ממוקד טראומה | CBT ממוקד טראומה או חשיפה ממושכת. אלה הטיפולים המומלצים ביותר בהנחיות. | 3 | g-cbt
+help: EMDR | עיבוד של הזיכרון עם מטפל מוסמך, תוך תנועות עיניים או נקישות. | 3 | g-emdr
+help: יוגה מותאמת לטראומה | כתוספת לטיפול. המחקר מבטיח ומוגבל. בוחרים מורה שלא נוגע בלי רשות. | 2 | g-yoga
+help: דיקור | יש מחקרים קטנים עם הקלה. מתאים כתוספת, בעיקר לשינה ולכאב. | 2 | g-acup
+help: עבודה עם הגוף, SE | גישה עדינה שמתחילה בתחושות. הראיות עוד מעטות. | 1 | g-se
+trad: עמי אמריקה | טקסי שיבה ללוחמים: רחצה, אדים, שיר, והקהילה ששומעת את הסיפור.
+trad: יוון העתיקה | לוחמים צפו יחד בטרגדיות על מלחמה. יש קבוצות שעושות זאת גם היום.
+live: שגרה קטנה וידועה מראש, שינה בשעה קבועה, תנועה, וחזרה הדרגתית לאנשים. אלכוהול וקנאביס מרחיקים לרגע ומקשים על ההחלמה. בני משפחה: לשאול "מה עוזר לך עכשיו" במקום "מה קרה".
+dr: מחשבות אובדניות או תחושה שאין טעם. ער"ן 1201, בכל שעה. בסכנה מיידית 101
+dr: התסמינים נמשכים מעל חודש, או שאתם לא מתפקדים
+dr: בישראל: מרכזי החוסן, נט"ל בטלפון 1-800-363-363, ולמי ששירת, אגף השיקום
+== en
+n: Post-traumatic stress (PTSD)
+s: ptsd trauma flashback nightmares combat war shell shock accident hypervigilance
+i: The event is over and the body is still inside it: flashbacks, nightmares, alarm and withdrawal. It is an injury and not a weakness, and people recover.
+what: After danger almost everyone shakes, sleeps badly and remembers. For most people this settles within weeks. When it lasts more than a month and disrupts life, it is called PTSD.
+what: The memory is not stored as a story with a beginning and an end but as fragments: a smell, a noise, an image. Each can set off the alarm again. So you avoid, and avoidance keeps the memory alive.
+now: Look around slowly and say today's date, where you are and who is with you.
+now: Press your feet to the floor and your hands together, with a long out-breath.
+now: Hold something cold or rough and describe it in words.
+now: Tell one person you trust: "This is hard right now, stay with me for a moment."
+help: Trauma-focused therapy | Trauma-focused CBT or prolonged exposure, the treatments guidelines recommend most. | 3 | g-cbt
+help: EMDR | Working through the memory with a certified therapist, using eye movements or taps. | 3 | g-emdr
+help: Trauma-sensitive yoga | As an addition to treatment. Research is promising and limited. Choose a teacher who never touches without permission. | 2 | g-yoga
+help: Acupuncture | Small studies show relief. An addition, mostly for sleep and pain. | 2 | g-acup
+help: Body-based work, SE | A gentle approach that begins with sensation. Evidence is still thin. | 1 | g-se
+trad: Peoples of the Americas | Homecoming ceremonies for warriors: washing, steam, song, and a community that hears the story.
+trad: Ancient Greece | Soldiers watched tragedies about war together. Some groups do so again today.
+live: A small, predictable routine, a fixed bedtime, movement and a gradual return to people. Alcohol and cannabis push it away for a moment and make recovery harder. Family: ask "what helps you now" rather than "what happened".
+dr: Suicidal thoughts or a sense that nothing matters: call for help now. In Israel, ERAN 1201; in immediate danger, 101
+dr: Symptoms last more than a month, or you cannot function
+dr: In Israel: resilience centres and NATAL, 1-800-363-363

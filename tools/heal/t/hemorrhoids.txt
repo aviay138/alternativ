@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: constipation
+kind: body
+src: קוקריין: סיבים לטיפול בטחורים | https://www.cochrane.org/evidence/CD004649 | Cochrane: fibre for haemorrhoids
+src: AAFP: סיכום הראיות לרופאים | https://www.aafp.org/afp/2006/0801/p413.html | AAFP: evidence summary
+== he
+n: טחורים
+s: טחורים דימום ברקטום פי הטבעת גירוד כאב ביציאה דם בנייר בליטה
+i: כריות של כלי דם שהתנפחו. מביך, נפוץ מאוד, ולרוב נרגע בבית תוך ימים.
+what: לכולם יש בפי הטבעת כריות קטנות של כלי דם שעוזרות לסגור. מאמץ בשירותים, ישיבה ארוכה, היריון או הרמת משאות מנפחים אותן, והן מדממות, מגרדות או בולטות. טחור פנימי לרוב מדמם בלי כאב. טחור חיצוני עם קריש כואב מאוד.
+what: שורש העניין הוא כמעט תמיד צואה קשה ומאמץ. כשמרככים את הצואה, רוב הסיפור נפתר.
+now: ישיבת אמבט: מים פושרים, עשר עד רבע שעה, כמה פעמים ביום. מייבשים בטפיחה.
+now: קר עטוף בבד, עשר דקות, אם יש נפיחות.
+now: שרפרף מתחת לרגליים, בלי טלפון, ולא יותר מחמש דקות בשירותים.
+now: שותים, ומוסיפים שזיפים מיובשים או קיווי עוד היום.
+help: סיבים | לפי קוקריין, תוספת סיבים הורידה בערך בחצי את הסיכון לדימום ולתסמינים שנמשכים. מתחילים בהדרגה ועם הרבה מים. | 3 | h-psyllium
+help: משחות מבית המרקחת | להקלה של ימים בודדים. סטרואיד לא יותר משבוע, כי הוא מדלל עור. | 2
+help: קשירת גומי במרפאה | לטחור פנימי שממשיך לדמם. הליך קצר. | 3
+help: המאמליס | פדים מרגיעים לגירוד. מסורת טובה ומעט מחקר. | 1
+help: שום, חומץ או שמן אתרי במקום | שורפים ריריות. לא. | 0
+trad: הרמב"ם | כתב ספר שלם על טחורים, לבנו של שליט. הבסיס: אוכל שמרכך, ולא למהר לחתוך.
+trad: הודו | ישיבת אמבט פושרת, וטריפלה בערב.
+live: לא מתאפקים. הולכים כל יום, ומחליפים ישיבה בעמידה כל שעה. בהיריון ואחרי לידה זה נפוץ, ושואלים מיילדת מה מותר. ראו גם עצירות.
+dr: דם בפעם הראשונה, דם כהה או מעורב בצואה, שינוי ביציאות או ירידה במשקל. לא מניחים שזה טחורים, במיוחד אחרי גיל 45
+dr: כאב עז עם גוש כחלחל: ביומיים הראשונים יש טיפול שמקל מהר
+dr: דימום שלא נעצר, סחרחורת או חום: מיון
+== en
+n: Haemorrhoids (piles)
+s: hemorrhoids haemorrhoids piles rectal bleeding itching anus lump blood on paper
+i: Cushions of blood vessels that swelled. Embarrassing, very common, and usually calm within days at home.
+what: Everyone has small vascular cushions that help the anus close. Straining, long sitting, pregnancy or lifting swells them, and they bleed, itch or bulge. An internal one usually bleeds without pain. An external one with a clot hurts a lot.
+what: The root is almost always hard stool and straining. Soften the stool and most of the story is solved.
+now: Sitz bath: lukewarm water for ten to fifteen minutes, a few times a day. Pat dry.
+now: Something cold wrapped in cloth for ten minutes if swollen.
+now: A footstool, no phone, and no more than five minutes on the toilet.
+now: Drink, and add prunes or kiwi today.
+help: Fibre | According to Cochrane, added fibre roughly halved the risk of continued bleeding and symptoms. Build up slowly with plenty of water. | 3 | h-psyllium
+help: Pharmacy creams | For a few days of relief. Steroid no longer than a week, as it thins skin. | 2
+help: Rubber band treatment | For an internal one that keeps bleeding. A short clinic procedure. | 3
+help: Witch hazel | Soothing pads for itching. Good tradition, little research. | 1
+help: Garlic, vinegar or essential oil on the spot | They burn delicate lining. No. | 0
+trad: Maimonides | He wrote a whole treatise on them for a ruler's son. The base: food that softens, and no hurry to cut.
+trad: India | A lukewarm sitz bath, and triphala in the evening.
+live: Do not hold back. Walk daily and stand up every hour. In pregnancy and after birth it is common; ask your midwife what is allowed. See constipation too.
+dr: Bleeding for the first time, dark or mixed blood, changed bowel habits or weight loss. Do not assume it is piles, above all after 45
+dr: Severe pain with a bluish lump: in the first two days there is treatment that helps fast
+dr: Bleeding that does not stop, dizziness or fever: emergency room

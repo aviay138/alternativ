@@ -1,0 +1,47 @@
+date: 2026-12-31
+icon: kitchen
+kind: body
+src: NCCIH: סוכרת סוג 2 ותוספים | https://www.nccih.nih.gov/health/providers/digest/type-2-diabetes-and-dietary-supplements-science | NCCIH: type 2 diabetes and supplements
+src: NCCIH: סוכרת ותוספי תזונה, מה צריך לדעת | https://nccih.nih.gov/health/diabetes/supplements | NCCIH: diabetes and supplements, what to know
+== he
+n: סוכרת סוג 2 וטרום סוכרת
+s: סוכרת סוכר גבוה טרום סוכרת סכרת אינסולין A1C המוגלובין מסוכרר גלוקוז סוכר בדם
+i: הגוף מתקשה להכניס סוכר לתאים. באוכל, בתנועה ובטיפול אפשר לאזן אותו, ואצל חלק מהאנשים להגיע להפוגה.
+what: אינסולין הוא המפתח שפותח תאים לסוכר. בסוכרת סוג 2 המנעול מתקשה, הלבלב מתאמץ, ועם הזמן הסוכר נשאר בדם. הוא פוגע בשקט בעיניים, בכליות, בעצבים ובלב.
+what: טרום סוכרת היא חלון. לפי NCCIH, שינוי מתמשך באוכל ובתנועה יכול להפוך אותה ולמנוע סוכרת, ואצל חלק מהאנשים עם סוכרת סוג 2 אפשרית הפוגה. סוכרת סוג 1 היא מחלה אחרת, ובה אינסולין מציל חיים ואין לו תחליף.
+now: הולכים עשר עד רבע שעה אחרי הארוחה הבאה. שריר עובד לוקח סוכר מהדם.
+now: מתחילים בארוחה בירק ובקטניות, ואת הלחם או האורז אוכלים בסוף.
+now: מחליפים היום משקה מתוק אחד במים או בתה.
+help: תוכנית של אוכל ותנועה | קטניות, ירקות, דגן מלא, אגוזים והליכה קבועה. זה הבסיס, גם למי שלוקח תרופה. | 3 | i-k-plate
+help: תרופות | מטפורמין ואחרות מגינות גם על הלב והכליות. רופא מתאים אותן ומשנה אותן. | 3
+help: סיבים, פסיליום ושיבולת שועל | מאטים ספיגת סוכר. לוקחים בנפרד מתרופות. | 2 | h-psyllium
+help: קינמון | לפי NCCIH, התוצאות סותרות. בתבשיל נהדר, כתרופה לא. | 1
+help: מגנזיום | אולי מועיל למי שחסר לו. לא במחלת כליות. | 1
+help: "ריפוי סוכרת" בצמחים במקום תרופה | מסוכן. חלק מהתוספים נקשרו לפגיעה בכליות. | 0
+trad: הודו | מדהומהה, "שתן דבש". איורוודה תיארה אותה לפני אלפיים שנה והמליצה על הליכה ומרירים.
+trad: מקסיקו | נופל, עלי צבר, בארוחה. מחקרים קטנים מצאו עלייה מתונה יותר של הסוכר.
+live: שינה, מתח ועישון משנים את הסוכר לא פחות מעוגה. בודקים כפות רגליים כל ערב, עיניים פעם בשנה, וכליות ולחץ דם לפי הרופא. לא נכנסים לצום או לדיאטה קיצונית כשלוקחים תרופה בלי תיאום.
+dr: צימאון עז, השתנה מרובה, הקאות, נשימה מהירה או בלבול: מיון
+dr: רעד, זיעה ובלבול אצל מי שלוקח אינסולין: סוכר נמוך. נותנים משהו מתוק מיד, ואם לא מתאוששים, 101
+dr: פצע בכף הרגל שלא נסגר, או טשטוש חדש בראייה
+== en
+n: Type 2 diabetes and prediabetes
+s: diabetes high blood sugar prediabetes insulin a1c glucose
+i: The body struggles to move sugar into cells. Food, movement and treatment can balance it, and some people reach remission.
+what: Insulin is the key that opens cells to sugar. In type 2 diabetes the lock grows stiff, the pancreas strains, and in time sugar stays in the blood. It quietly harms eyes, kidneys, nerves and heart.
+what: Prediabetes is a window. According to NCCIH, sustained change in food and movement can reverse it and prevent diabetes, and remission is possible for some people with type 2. Type 1 is a different disease, where insulin saves lives and nothing replaces it.
+now: Walk for ten to fifteen minutes after your next meal. A working muscle takes sugar from the blood.
+now: Begin the meal with vegetables and legumes, and eat bread or rice last.
+now: Swap one sweet drink today for water or tea.
+help: A food and movement programme | Legumes, vegetables, whole grain, nuts and regular walking. The base, for people on medicine too. | 3 | i-k-plate
+help: Medicines | Metformin and others also protect heart and kidneys. A doctor chooses and changes them. | 3
+help: Fibre, psyllium and oats | They slow sugar absorption. Take apart from medicines. | 2 | h-psyllium
+help: Cinnamon | According to NCCIH, results conflict. Lovely in food, not a medicine. | 1
+help: Magnesium | May help those who lack it. Not in kidney disease. | 1
+help: "Curing" diabetes with herbs instead of medicine | Dangerous. Some supplements were linked with kidney damage. | 0
+trad: India | Madhumeha, "honey urine". Ayurveda described it two thousand years ago and advised walking and bitters.
+trad: Mexico | Nopal, cactus pads, with a meal. Small studies found a gentler rise in sugar.
+live: Sleep, stress and smoking change sugar as much as cake does. Check your feet every evening, eyes once a year, kidneys and blood pressure as your doctor says. No fasting or extreme diet while on medicine without planning it together.
+dr: Severe thirst, much urine, vomiting, fast breathing or confusion: emergency room
+dr: Shaking, sweating and confusion in someone on insulin: low sugar. Give something sweet at once; if they do not recover, call an ambulance
+dr: A foot wound that does not close, or newly blurred sight

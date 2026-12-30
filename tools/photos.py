@@ -1,6 +1,6 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1}  # מקור צר מ־960: 1 = להשתמש במקור
+SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1}  # מקור צר מ־960: 1 = להשתמש במקור
 P='''h-chamomile|Kamomillasaunio (Matricaria recutita).JPG|kallerna|CC BY-SA 3.0
 h-lemonbalm|Lemon balm plant.jpg|Amitchell125|CC BY-SA 4.0
 h-lavender|Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg|Wilfredo Rodríguez|CC0
@@ -42,7 +42,81 @@ g-reflex|Foot Massage at Tara Spa (5918684646).jpg|Tara Angkor Hotel|CC BY 2.0
 g-reiki|Reiki-Treatment.jpg|Andy Beer, Fiorellino|CC BY-SA 3.0
 g-medit|Sacred Lotus in a Pond 2.jpg|Daftation|CC BY-SA 4.0
 g-aroma|Lavandula fields.jpg|Neptuul|CC BY-SA 4.0
-g-music|Healing with Tibetan Singing Bowls on Arambol Beach.jpg|Alexey Komarov|CC BY-SA 4.0
+g-music|Ūd MET DP340079.jpg|The Metropolitan Museum of Art|CC0
+h-rosemary|Rosemary in bloom.JPG|Margalob|CC BY-SA 4.0
+h-basil|Ocimum basilicum 8zz.jpg|David J. Stang|CC BY-SA 4.0
+h-tulsi|Tulsi or Tulasi Holy basil.jpg|Shashidhara halady|CC BY-SA 3.0
+h-oregano|Origanum vulgare - harilik pune.jpg|Ivar Leidus|CC BY-SA 3.0
+h-cinnamon|Cinnamon sticks.jpg|trophygeek|CC BY 2.0
+b-cinnamon|Cinnamomum verum - Köhler–s Medizinal-Pflanzen-182.jpg||
+h-clove|Syzygium aromaticum - Köhler–s Medizinal-Pflanzen-030.jpg||
+h-cardamom|02017 0119 Kardamom, Winter in den Beskiden.jpg|Silar|CC BY-SA 4.0
+h-cumin|Cuminum cyminum - Köhler–s Medizinal-Pflanzen-198.jpg||
+h-nigella|Nsativa001Wien.jpg|AndreHolz|CC BY-SA 3.0
+h-fenugreek|Illustration Trigonella foenum-graecum0 clean.jpg|Otto Wilhelm Thomé|Public domain
+h-coriander|Coriandrum sativum - Köhler–s Medizinal-Pflanzen-193.jpg||
+h-dill|Illustration Anethum graveolens clean.jpg|Otto Wilhelm Thomé|Public domain
+h-parsley|Petroselinum.jpg|Jonathunder|GFDL 1.2
+h-anise|Koehler1887-PimpinellaAnisum.jpg||
+h-caraway|Carum carvi - Köhler–s Medizinal-Pflanzen-172.jpg||
+h-bay|Starr-071024-0195-Laurus nobilis-leaves-Enchanting Floral Gardens of Kula-Maui (24867859296).jpg|Forest and Kim Starr|CC BY 3.0
+h-blackpepper|Piper nigrum - Köhler–s Medizinal-Pflanzen-107.jpg||
+h-garlic|Garlic Bulbs 2.jpg|JJ Harrison|CC BY 3.0
+h-calendula|Calendula officinalis, pot marigold.JPG|Betty Cai|CC BY-SA 4.0
+h-echinacea|Echinacea purpurea Grandview Prairie.jpg|Eric Hunt|CC BY-SA 4.0
+h-elder|Sambucus nigra 004.jpg|Willow|CC BY 2.5
+h-nettle|Fen nettle (Urtica dioica ssp. galeopsifolia) - geograph.org.uk - 5423125.jpg|Evelyn Simak|CC BY-SA 2.0
+h-dandelion|Taraxacum officinale - Köhler–s Medizinal-Pflanzen-135.jpg||
+h-milkthistle|Milk thistle flowerhead.jpg|fir0002|GFDL 1.2
+h-artichoke|Artichoke J1.jpg|Jamain|CC BY-SA 3.0
+h-hawthorn|Hawthorn fruit.JPG|Elstro|CC BY 3.0
+h-hibiscus|Roselle, Hibiscus sabdariffa, 2014 01.JPG|Invertzoo|CC BY-SA 4.0
+h-rosehip|Divlja ruza cvijet 270508.jpg|Roberta F.|CC BY-SA 3.0
+h-rose|Rosa damascena 002.JPG|H. Zell|CC BY-SA 3.0
+h-linden|Tilia-cordata2.JPG|Wikimedia Commons|CC BY-SA 3.0
+h-hops|Inflorescences femelles de houblon (Humulus lupulus) 01.jpg|JackyM59|CC BY-SA 4.0
+h-calipoppy|Kaldari Eschscholzia californica 01.jpg|Kaldari|CC0
+h-skullcap|Scutellaria lateriflora 01.JPG|Rolf Engstrand|CC BY-SA 3.0
+h-yarrow|Achillea millefolium (bright).jpg|SAplants|CC BY-SA 4.0
+h-mullein|Starr 040723-0030 Verbascum thapsus.jpg|Forest & Kim Starr|CC BY 3.0
+h-plantain|Grote weegbree bloeiwijze Plantago major subsp. major.jpg|Rasbak|CC BY-SA 3.0
+h-licorice|Illustration Glycyrrhiza glabra0.jpg|Otto Wilhelm Thomé|Public domain
+h-goji|Lycium barbarum - Wolfberries China 7-05.jpg|Paul Gross, Richard Zhang|Public domain
+h-astragalus|Astragalus membranaceus.jpg|Doronenko|CC BY 2.5
+h-schisandra|Schisandra sinensis.jpg|Doronenko|CC BY 2.5
+h-peony|Lactiflora1b.UME.jpg|Ulf Eliasson|CC BY-SA 3.0
+h-chrysanthemum|Chrysanthemum.JPG|Aruna|CC BY-SA 3.0
+h-greentea|Csinensis.jpg|AxelBoldt|Public domain
+h-gotukola|Centella asiatica.jpg|Mark Marathon|CC BY-SA 3.0
+h-bacopa|Starr 010818-0007 Bacopa monnieri.jpg|Forest & Kim Starr|CC BY 3.0
+h-moringa|DrumstickFlower.jpg|Venkatx5|CC BY-SA 3.0
+h-neem|Neem Tree in Rajasthan, India.jpg|TheSlumPanda|CC BY-SA 4.0
+h-amla|Amla fruit.jpg|Dharaniyakumar|CC BY 4.0
+h-shatavari|Asparagus racemosus.JPG|Neha.Vindhya|CC BY-SA 3.0
+h-aloe|Aloe vera flower inset.png|MidgleyDJ|CC BY-SA 3.0
+h-witchhazel|Hamamelis virginiana FlowersLeaves BotGardBln0906.JPG|Wikimedia Commons|CC BY-SA 3.0
+h-arnica|Arnica montana - Köhler–s Medizinal-Pflanzen-015.jpg||
+h-comfrey|Symphytum officinale 01.jpg|Agnieszka Kwiecień|CC BY 2.5
+h-eucalyptus|Eucalyptus leaves.jpg|tom burke|CC BY 2.0
+h-boswellia|Boswellia serrata (Salai) in Kinnarsani WS, AP W2 IMG 5840.jpg|J.M.Garg|CC BY-SA 4.0
+h-myrrh|Commiphora myrrha - Köhler–s Medizinal-Pflanzen-019.jpg||
+h-vitex|Vitex agnus-castus 1.JPG|Cillas|CC BY-SA 4.0
+h-blackcohosh|Actaea racemosa 002.JPG|H. Zell|CC BY-SA 3.0
+h-raspberryleaf|Fertődi kármin málna.JPG|Kollányi Gábor|CC BY-SA 3.0
+h-redclover|Trifolium pratense - Keila2.jpg|Ivar Leidus|CC BY-SA 4.0
+h-sawpalmetto|Serenoa repens - Turner Brockman - 685949466.jpeg|Turner Brockman|CC BY-SA 4.0
+h-horsetail|Equisetum arvense foliage.jpg|MPF|CC BY-SA 3.0
+h-cranberry|Cranberry bog.jpg|Keith Weller|Public domain
+h-bilberry|203 Vaccinum myrtillus L.jpg|Amédée Masclef|Public domain
+h-oliveleaf|Olive leaves.jpg|Houss 2020|CC BY-SA 4.0
+h-mallow|Mallow January 2008-1.jpg|Alvesgaspar|CC BY-SA 3.0
+h-wormwood|Artemisia absinthium P1210748.jpg|David Monniaux|CC BY-SA 3.0
+h-gentian|Gentiana lutea 090705.jpg|Bernd Haynold|CC BY-SA 2.5
+h-willow|Salix alba leaves.jpg|MPF|CC BY-SA 3.0
+h-andrographis|Andrographis paniculata (Kalpa) in Narshapur forest, AP W2 IMG 0867.jpg|J.M.Garg|CC BY-SA 4.0
+h-eleuthero|Eleutherococcus senticosus.jpg|Stanislav Doronenko|CC BY 2.5
+h-zuta|Micromeria fruticosa.JPG|Gideon Pisanty|CC BY 3.0
+h-sumac|Sommacco.jpg|Dedda71|CC BY-SA 3.0
 g-jewish|שבעת המינים.jpg||CC BY-SA 4.0
 g-natur|Dülmen, Wildpark -- 2018 -- 1417-21.jpg|Dietmar Rabich|CC BY-SA 4.0
 cacao|Cocoa Pods.JPG|Medicaster|Public domain

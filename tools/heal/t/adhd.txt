@@ -1,0 +1,49 @@
+date: 2026-12-31
+icon: focus
+kind: mind
+src: NCCIH: גישות משלימות ל־ADHD, מה המחקר אומר | https://www.nccih.nih.gov/health/providers/digest/adhd-and-complementary-health-approaches-science | NCCIH: ADHD and complementary approaches, what the science says
+src: NCCIH: ADHD | https://nccih.nih.gov/health/adhd | NCCIH: ADHD
+== he
+n: הפרעת קשב וריכוז (ADHD)
+s: ADHD ADD אדהד קשב הפרעת קשב היפראקטיביות אימפולסיביות דחיינות ריטלין קונצרטה חוסר ארגון שוכח ילדים מבוגרים
+i: מוח שמחפש עניין, מתקשה להתחיל, וקופץ מהר. יש בו גם יצירתיות ואנרגיה. אפשר לבנות חיים שמתאימים לו.
+what: ADHD היא הפרעה שמתחילה בילדות, ולעיתים קרובות ממשיכה לבגרות. לא חסר קשב, קשה לכוון אותו: שעות על משהו מרתק, ואף דקה על טופס. אצל נשים וילדות היא נראית לפעמים כחלימה ולא כתזוזה, ולכן מתגלה מאוחר.
+what: האבחון נעשה על ידי רופא או פסיכולוג שהוכשרו לכך, לפי הסיפור לאורך השנים, ולא לפי סרטון ברשת. חוסר שינה, חרדה, ברזל נמוך ובעיות שמיעה יכולים להיראות דומים.
+now: כותבים את הצעד הבא בלבד, קטן כמו "לפתוח את הקובץ".
+now: מכוונים טיימר לעשר דקות, הטלפון בחדר אחר, ומתחילים בלי להתחייב לסיים.
+now: זזים שתי דקות לפני שיושבים: מדרגות, קפיצות, ריקוד.
+now: עובדים ליד אדם נוסף, גם בזום. זה עוזר להרבה אנשים.
+help: טיפול תרופתי | לפי NCCIH, תרופות ממריצות עוזרות ל־70 עד 80 אחוז מהילדים עם ADHD. מתאימים מינון עם רופא ובודקים תיאבון, שינה ודופק. | 3
+help: הדרכת הורים וטיפול התנהגותי | שגרה, הוראות קצרות וחיזוק מיידי. בגיל הרך מתחילים כאן. | 3
+help: CBT למבוגרים | כלים לארגון, לדחיינות ולמחשבות כמו "אני עצלן". | 2 | g-cbt
+help: פעילות גופנית | שיפור קצר טווח בקשב ובמצב הרוח. כדאי לפני לימודים. | 2 | i-k-move
+help: אומגה 3 | התוצאות לא עקביות, ובכל מקרה חלשות מתרופה. | 1
+help: הומאופתיה | לפי NCCIH, אין ראיות שהיא עוזרת. | 0 | g-homeo
+trad: הודו | מתואר כעודף ואטה: תנועה מהירה מדי. מרגיעים בשגרה, באוכל חם ובשמן.
+trad: חינוך יער | ילדים לומדים בתנועה ובחוץ. שהות בטבע נקשרה בכמה מחקרים קטנים לריכוז טוב יותר.
+live: בונים סביבה ולא רק רצון: מקום קבוע למפתחות, יומן אחד, תזכורות, ומשימות שגלויות לעין. שומרים על שינה. ולא שוכחים את החוזקות: סקרנות, הומור, תגובה מהירה ואומץ.
+dr: הקושי פוגע בלימודים, בעבודה, בנהיגה או בקשרים
+dr: בטיפול תרופתי: כאב בחזה, עילפון, שינוי חד במצב הרוח או ירידה בתיאבון שנמשכת
+dr: לילדים לא נותנים תוספים בלי רופא
+== en
+n: Attention disorder (ADHD)
+s: adhd add attention deficit hyperactivity impulsive procrastination ritalin concerta disorganised forgetful adult
+i: A brain that seeks interest, struggles to begin and jumps fast. It also holds creativity and energy. You can build a life that fits it.
+what: ADHD begins in childhood and often continues into adulthood. Attention is not missing, it is hard to steer: hours on something fascinating and not one minute on a form. In women and girls it may look like daydreaming rather than restlessness, so it is found late.
+what: Diagnosis is made by a doctor or psychologist trained for it, from a history over years and not from an online video. Poor sleep, anxiety, low iron and hearing problems can look alike.
+now: Write only the next step, as small as "open the file".
+now: Set a timer for ten minutes, phone in another room, and start without promising to finish.
+now: Move for two minutes before sitting: stairs, jumps, dancing.
+now: Work beside another person, even on video. It helps many people.
+help: Medicine | According to NCCIH, stimulant medicine helps 70 to 80 percent of children with ADHD. A doctor adjusts the dose and checks appetite, sleep and pulse. | 3
+help: Parent training and behavioural therapy | Routine, short instructions and immediate praise. For small children this comes first. | 3
+help: CBT for adults | Tools for organising, for procrastination and for thoughts like "I am lazy". | 2 | g-cbt
+help: Exercise | Short-term gains in attention and mood. Good before studying. | 2 | i-k-move
+help: Omega-3 | Results are inconsistent and in any case weaker than medicine. | 1
+help: Homeopathy | According to NCCIH there is no evidence that it helps. | 0 | g-homeo
+trad: India | Described as too much vata, movement that is too fast. Calmed by routine, warm food and oil.
+trad: Forest education | Children learn in movement and outdoors. Some small studies link time in nature with better focus.
+live: Build surroundings and not only willpower: one place for keys, one calendar, reminders, tasks you can see. Guard sleep. And remember the strengths: curiosity, humour, quick response and courage.
+dr: It harms study, work, driving or relationships
+dr: On medicine: chest pain, fainting, a sharp mood change or lasting loss of appetite
+dr: Do not give children supplements without a doctor
