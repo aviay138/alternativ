@@ -21,7 +21,7 @@ def meta(t,d,url,alt,lang,typ='article',img=True):
 <meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fbfcf8">
+<meta name="theme-color" content="#f4efe3">
 '''
 TX={'he':dict(site='אלטרנטיב',home='בית',feel='תחושות',herbs='צמחי מרפא',points='נקודות לחיצה',life='מעגל החיים',make='מכינים בבית',meals='מתכונים',lab='מעבדה טבעית',all='כל העמודים',open='לפתוח באתר האינטראקטיבי',other='English',used='למה משתמשים בו, ואיך',usedp='למה לוחצים עליה, ואיך',more='עוד בנושא',care='זהירות',
  foot='מידע כללי למבוגרים, לא אבחון ולא תחליף לרופא. התוכן נכתב בעזרת בינה מלאכותית ולא נבדק על ידי איש מקצוע רפואי. לא מפסיקים תרופה בגלל משהו שנכתב כאן.',em='מד"א 101. ער"ן 1201, בכל שעה. חשד להרעלה: 04-7771900.',emh='במצב חירום',about='מה האתר הזה',upd='עודכן',
@@ -100,11 +100,12 @@ def page(lang,path,t,d,body,crumb):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {meta(t+' | '+X['site'],d,U,alt,lang)}<link rel="icon" type="image/svg+xml" href="{up}icon.svg"><link rel="apple-touch-icon" href="{up}icon.png">
 <link rel="stylesheet" href="{up}style.css">
+<script>try{{if(localStorage.getItem('alt-theme')==='dark')document.documentElement.dataset.theme='dark'}}catch{{}}</script>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace('<','\\u003c')}</script>
 </head>
 <body>
 <a class="skip" href="#main">{'דילוג לתוכן' if lang=='he' else 'Skip to content'}</a>
-<header class="bar"><div class="w"><a class="logo" href="{app or './'}" aria-label="{X['site']}"></a><nav aria-label="{X['all']}">{nav}</nav><a class="lang" lang="{'en' if lang=='he' else 'he'}" href="{oth or './'}">{X['other']}</a></div></header>
+<header class="bar"><div class="w"><a class="logo" href="{app or './'}" ><img src="{up}art/mark.webp" width="200" height="200" alt="">{X['site']}</a><nav aria-label="{X['all']}">{nav}</nav><a class="lang" lang="{'en' if lang=='he' else 'he'}" href="{oth or './'}">{X['other']}</a></div></header>
 <main id="main"><div id="page">{body}</div>
 <div class="w" style="padding-bottom:60px"><p><a class="btn full" href="{app or './'}{'#'+R[lang][path]['key'] if path in R[lang] else ''}">{X['open']}</a> <a class="btn" href="{pre}guide/">{X['all']}</a></p></div></main>
 <footer><div class="w sec in" style="padding-block:52px"><div><h3>{X['about']}</h3><p class="small">{X['foot']}</p></div><div><h3>{X['emh']}</h3><p class="small">{X['em']}</p></div><div><h3>{X['all']}</h3><p class="small"><a href="{pre}guide/">{X['all']}</a>, <a href="{pre}what/">{R[lang]['what']['t']}</a>, <a href="{pre}method/">{R[lang]['method']['t']}</a></p><p class="small">{X['upd']} {today}</p></div></div></footer>

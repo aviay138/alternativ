@@ -13,18 +13,19 @@
 <meta property="og:title" content="אלטרנטיב | רפואה אלטרנטיבית, טבעית ומסורתית"><meta property="og:description" content="אלטרנטיב: מדריך לטיפול אלטרנטיבי וטבעי. כותבים מה מרגישים ומקבלים צמחי מרפא, נקודות לחיצה, תנועה ואוכל, עם דרגת ראיות ואזהרות."><meta property="og:url" content="https://aviay138.github.io/alternativ/">
 <meta property="og:image" content="https://aviay138.github.io/alternativ/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fbfcf8">
+<meta name="theme-color" content="#f4efe3">
 <link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "אלטרנטיב", "alternateName": ["Alternativ", "אלטרנטיב רפואה אלטרנטיבית"], "url": "https://aviay138.github.io/alternativ/", "inLanguage": ["he", "en"], "description": "אלטרנטיב: מדריך לטיפול אלטרנטיבי וטבעי. כותבים מה מרגישים ומקבלים צמחי מרפא, נקודות לחיצה, תנועה ואוכל, עם דרגת ראיות ואזהרות."}</script>
-<link rel="stylesheet" href="style.css?v=5885d4c1">
-<script>try{if(localStorage.getItem('alt-lang')==='en')document.documentElement.classList.add('wait')}catch{}</script>
+<link rel="stylesheet" href="style.css?v=0d10291b">
+<script>try{if(localStorage.getItem('alt-theme')==='dark')document.documentElement.dataset.theme='dark';if(localStorage.getItem('alt-lang')==='en')document.documentElement.classList.add('wait')}catch{}</script>
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
 <header class="bar"><div class="w">
- <a class="logo" href="#home" aria-label="אלטרנטיב"></a>
+ <a class="logo" href="#home"><img src="art/mark.webp" width="200" height="200" alt="">אלטרנטיב</a>
  <nav aria-label="ראשי"><a href="#feelings">תחושות</a><a href="#herbs">צמחים</a><a href="#kitchen">מטבח</a><a href="#practice">תרגול</a><a href="#map">קהילות</a><button data-open="menu">כל הנושאים</button></nav>
  <button class="lang" lang="en">English</button>
+ <button class="thm" id="thm" aria-label="מצב לילה" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.500 14.500A8 8 0 0 1 9.500 4.500A8 8 0 1 0 19.500 14.500Z"/></svg></button>
  <button class="btn" data-open="find"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>חיפוש</button>
 </div></header>
 
@@ -34,13 +35,11 @@
   <div class="w"><h1>מה הגוף מבקש?</h1>
    <p class="sub">רפואה אלטרנטיבית, טבעית ומסורתית מכל העולם, עם מה שהמחקר יודע ועם מה שהוא עוד לא.</p>
    <button class="ask" data-open="find"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>כאב ראש, קמומיל, דאודורנט…</button>
-   <div class="row" id="quick"><a class="btn full" href="#feelings">לבחור על הגוף</a></div></div>
+   <div class="row" id="quick"><a class="btn full" href="#feelings">לפי תחושה</a><a class="btn" href="#body">לפי הגוף</a></div></div>
   <div id="bloom" aria-hidden="true"></div><div class="hills"></div>
  </section>
- <section class="sec" id="feelings"><div class="w"><div class="bm"><div class="bmt"><h2>איפה זה מורגש?</h2><p class="soft">לוחצים על המקום בגוף, או כותבים מילה.</p><input type="search" id="ff" autocomplete="off" aria-label="מה מרגישים?" placeholder="למשל: בטן, צוואר, לא נרדם"></div>
-  <div class="bmb"><div class="stage" id="stage"></div><div class="seg" id="side" role="group" aria-label="צד הגוף"><button data-s="front" aria-pressed="true">מלפנים</button><button data-s="back" aria-pressed="false">מאחור</button></div></div>
-  <div class="bmp"><div id="fr" hidden aria-live="polite"></div><div id="bp" aria-live="polite"></div></div></div>
-  <div id="saved" hidden style="margin-top:34px"></div><details class="fold"><summary>כל התחושות ברשימה</summary><div id="areas"></div></details></div></section>
+ <section class="sec" id="feelings"><div class="w"><div class="fh"><div><h2>מה מרגישים?</h2><p class="soft">כותבים מילה, או פותחים אזור.</p></div><input type="search" id="ff" autocomplete="off" aria-label="מה מרגישים?" placeholder="למשל: בטן, צוואר, לא נרדם"></div>
+  <div class="conds" id="fr" hidden aria-live="polite"></div><div id="areas"></div><p id="tobody"><a class="btn" href="#body">לבחור על ציור של הגוף</a></p><div id="saved" hidden style="margin-top:34px"></div></div></section>
  <section class="sec"><div class="w"><h2>מה עוד יש כאן</h2><div class="worlds" id="worlds"></div><details class="fold"><summary>עוד נושאים וכלים</summary><div class="tops" id="tops"></div></details></div></section>
  <section class="ayin"><div class="w g12 sec"><div class="t"><h2>רגע של שקט, באַיִן</h2><p style="font-size:20px;max-width:40ch;margin-top:18px">מדיטציות מודרכות בעברית, בקול אנושי. קצרות וארוכות, לשינה, לערך עצמי, לילד הפנימי ולגוף.</p><a class="btn" href="https://aviay138.github.io/guided-meditation/" target="_blank" rel="noopener">לפתוח את אַיִן</a></div><a class="e" href="https://aviay138.github.io/guided-meditation/" target="_blank" rel="noopener" aria-label="לפתוח את אתר המדיטציה אַיִן"><span>אַיִן</span></a></div></section>
   <section class="sec"><div class="w"><h2>כמה אפשר לסמוך על זה</h2><p class="soft" style="max-width:56ch;margin-top:14px">מסורת ומחקר הם שני סוגי ידע. ליד כל עצה מסומן מאיזה מהם היא באה, וכמה היא חזקה.</p><div class="lv" id="levels"></div></div></section>
@@ -63,10 +62,10 @@
 </nav>
 
 <dialog id="find" aria-label="חיפוש באתר"><div class="w"><div class="dh"><input id="q" type="search" autocomplete="off" aria-label="מה לחפש" placeholder="תחושה, צמח, מתכון, מקום"><button class="btn" data-close>סגירה</button></div><div id="res" class="res" aria-live="polite"></div></div></dialog>
-<dialog id="menu" aria-label="כל האתר"><div class="w"><div class="dh" style="justify-content:space-between"><span class="logo" role="img" aria-label="אלטרנטיב"></span><button class="btn" data-close>סגירה</button></div><nav class="all" id="all"></nav></div></dialog>
+<dialog id="menu" aria-label="כל האתר"><div class="w"><div class="dh" style="justify-content:space-between"><span class="logo"><img src="art/mark.webp" width="200" height="200" alt="">אלטרנטיב</span><button class="btn" data-close>סגירה</button></div><nav class="all" id="all"></nav></div></dialog>
 
-<script src="art.js?v=5885d4c1"></script><script src="lang.js?v=5885d4c1"></script><script src="data.js?v=5885d4c1"></script><script src="deep.js?v=5885d4c1"></script><script src="life.js?v=5885d4c1"></script><script src="mind.js?v=5885d4c1"></script><script src="rambam.js?v=5885d4c1"></script><script src="ages.js?v=5885d4c1"></script><script src="roots.js?v=5885d4c1"></script><script src="more.js?v=5885d4c1"></script><script src="world.js?v=5885d4c1"></script><script src="points.js?v=5885d4c1"></script><script src="body.js?v=5885d4c1"></script>
-<script src="app.js?v=5885d4c1"></script>
+<script src="art.js?v=0d10291b"></script><script src="lang.js?v=0d10291b"></script><script src="data.js?v=0d10291b"></script><script src="deep.js?v=0d10291b"></script><script src="life.js?v=0d10291b"></script><script src="mind.js?v=0d10291b"></script><script src="rambam.js?v=0d10291b"></script><script src="ages.js?v=0d10291b"></script><script src="roots.js?v=0d10291b"></script><script src="more.js?v=0d10291b"></script><script src="world.js?v=0d10291b"></script><script src="points.js?v=0d10291b"></script><script src="body.js?v=0d10291b"></script>
+<script src="app.js?v=0d10291b"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="bloom.js?v=5885d4c1"></script>
+<script src="bloom.js?v=0d10291b"></script>
 </body></html>
