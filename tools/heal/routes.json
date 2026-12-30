@@ -834,6 +834,526 @@
 "סומאק (אוג הבורסקאים)",
 "Sumac"
 ],
+"h-savory": [
+"herbs/savory",
+"צתרה ורודה",
+"Pink savory"
+],
+"h-tayun": [
+"herbs/tayun",
+"טיון דביק",
+"Sticky fleabane"
+],
+"h-katela": [
+"herbs/katela",
+"כתלה חריפה",
+"Varthemia, goldy-locks"
+],
+"h-caper": [
+"herbs/caper",
+"צלף קוצני",
+"Caper"
+],
+"h-carob": [
+"herbs/carob",
+"חרוב",
+"Carob"
+],
+"h-pomegranate": [
+"herbs/pomegranate",
+"רימון",
+"Pomegranate"
+],
+"h-fig": [
+"herbs/fig",
+"תאנה",
+"Fig"
+],
+"h-mastic": [
+"herbs/mastic",
+"אלת המסטיק",
+"Mastic"
+],
+"h-trisage": [
+"herbs/trisage",
+"מרווה משולשת",
+"Greek sage"
+],
+"h-chicory": [
+"herbs/chicory",
+"עולש מצוי",
+"Chicory"
+],
+"h-purslane": [
+"herbs/purslane",
+"רגלת הגינה",
+"Purslane"
+],
+"h-hyssop": [
+"herbs/hyssop",
+"איזוב רפואי",
+"Hyssop"
+],
+"h-borage": [
+"herbs/borage",
+"בוראגו (בורג׳)",
+"Borage"
+],
+"h-marjoram": [
+"herbs/marjoram",
+"מיורן",
+"Marjoram"
+],
+"h-spearmint": [
+"herbs/spearmint",
+"נענע",
+"Spearmint"
+],
+"h-pennyroyal": [
+"herbs/pennyroyal",
+"נענע הכדורים",
+"Pennyroyal"
+],
+"h-catnip": [
+"herbs/catnip",
+"נפית החתולים",
+"Catnip"
+],
+"h-motherwort": [
+"herbs/motherwort",
+"לאונורוס (מאדרוורט)",
+"Motherwort"
+],
+"h-vervain": [
+"herbs/vervain",
+"ורבנה רפואית",
+"Vervain"
+],
+"h-meadowsweet": [
+"herbs/meadowsweet",
+"פיליפנדולה",
+"Meadowsweet"
+],
+"h-agrimony": [
+"herbs/agrimony",
+"אבגר צהוב",
+"Agrimony"
+],
+"h-eyebright": [
+"herbs/eyebright",
+"אופרזיה",
+"Eyebright"
+],
+"h-goldenrod": [
+"herbs/goldenrod",
+"שבט הזהב",
+"Goldenrod"
+],
+"h-burdock": [
+"herbs/burdock",
+"לפה גדולה",
+"Burdock"
+],
+"h-yellowdock": [
+"herbs/yellowdock",
+"חומעה מסולסלת",
+"Yellow dock"
+],
+"h-cleavers": [
+"herbs/cleavers",
+"דבקת זיפנית",
+"Cleavers"
+],
+"h-coltsfoot": [
+"herbs/coltsfoot",
+"טוסילגו (פרסת הסייח)",
+"Coltsfoot"
+],
+"h-elecampane": [
+"herbs/elecampane",
+"הלניום",
+"Elecampane"
+],
+"h-angelica": [
+"herbs/angelica",
+"אנג׳ליקה",
+"Angelica"
+],
+"h-horseradish": [
+"herbs/horseradish",
+"חזרת",
+"Horseradish"
+],
+"h-mustard": [
+"herbs/mustard",
+"חרדל",
+"Mustard"
+],
+"h-onion": [
+"herbs/onion",
+"בצל",
+"Onion"
+],
+"h-juniper": [
+"herbs/juniper",
+"ערער",
+"Juniper"
+],
+"h-pine": [
+"herbs/pine",
+"אורן",
+"Pine"
+],
+"h-birch": [
+"herbs/birch",
+"ליבנה",
+"Birch"
+],
+"h-oak": [
+"herbs/oak",
+"אלון, קליפה",
+"Oak bark"
+],
+"h-slipperyelm": [
+"herbs/slipperyelm",
+"בוקיצה אדומה",
+"Slippery elm"
+],
+"h-flax": [
+"herbs/flax",
+"פשתן, זרעים",
+"Flaxseed"
+],
+"h-pumpkinseed": [
+"herbs/pumpkinseed",
+"זרעי דלעת",
+"Pumpkin seed"
+],
+"h-oat": [
+"herbs/oat",
+"שיבולת שועל",
+"Oats"
+],
+"h-uvaursi": [
+"herbs/uvaursi",
+"דובדבן הדוב",
+"Bearberry"
+],
+"h-blackcurrant": [
+"herbs/blackcurrant",
+"דומדמניות שחורות",
+"Blackcurrant"
+],
+"h-seabuckthorn": [
+"herbs/seabuckthorn",
+"אובליפיחה",
+"Sea buckthorn"
+],
+"h-aronia": [
+"herbs/aronia",
+"ארוניה",
+"Chokeberry"
+],
+"h-grape": [
+"herbs/grape",
+"גפן, עלים וזרעים",
+"Grapevine"
+],
+"h-tartcherry": [
+"herbs/tartcherry",
+"דובדבן חמוץ",
+"Tart cherry"
+],
+"h-pygeum": [
+"herbs/pygeum",
+"פיג׳אום",
+"Pygeum"
+],
+"h-butchersbroom": [
+"herbs/butchersbroom",
+"עצבונית החורש",
+"Butcher's broom"
+],
+"h-melilot": [
+"herbs/melilot",
+"דבשה רפואית",
+"Sweet clover"
+],
+"h-goldenseal": [
+"herbs/goldenseal",
+"חותם הזהב",
+"Goldenseal"
+],
+"h-barberry": [
+"herbs/barberry",
+"ברבריס",
+"Barberry"
+],
+"h-primrose": [
+"herbs/primrose",
+"נר הלילה",
+"Evening primrose"
+],
+"h-stevia": [
+"herbs/stevia",
+"סטיביה",
+"Stevia"
+],
+"h-rooibos": [
+"herbs/rooibos",
+"רויבוש",
+"Rooibos"
+],
+"h-baobab": [
+"herbs/baobab",
+"באובב",
+"Baobab"
+],
+"h-tribulus": [
+"herbs/tribulus",
+"קוטב מצוי",
+"Tribulus"
+],
+"h-haritaki": [
+"herbs/haritaki",
+"האריטאקי",
+"Haritaki"
+],
+"h-arjuna": [
+"herbs/arjuna",
+"ארג׳ונה",
+"Arjuna"
+],
+"h-guggul": [
+"herbs/guggul",
+"גוגול",
+"Guggul"
+],
+"h-gymnema": [
+"herbs/gymnema",
+"גימנמה",
+"Gymnema"
+],
+"h-bittermelon": [
+"herbs/bittermelon",
+"קרלה (מלון מר)",
+"Bitter melon"
+],
+"h-guduchi": [
+"herbs/guduchi",
+"גודוצ׳י (גילוי)",
+"Guduchi, giloy"
+],
+"h-mucuna": [
+"herbs/mucuna",
+"מוקונה",
+"Velvet bean"
+],
+"h-curryleaf": [
+"herbs/curryleaf",
+"עלי קארי",
+"Curry leaf"
+],
+"h-asafoetida": [
+"herbs/asafoetida",
+"חלתית",
+"Asafoetida"
+],
+"h-ajwain": [
+"herbs/ajwain",
+"אג׳וואן",
+"Ajwain"
+],
+"h-longpepper": [
+"herbs/longpepper",
+"פלפל ארוך (פיפלי)",
+"Long pepper"
+],
+"h-sandalwood": [
+"herbs/sandalwood",
+"סנדל לבן",
+"Sandalwood"
+],
+"h-lotus": [
+"herbs/lotus",
+"לוטוס",
+"Sacred lotus"
+],
+"h-vetiver": [
+"herbs/vetiver",
+"וטיבר",
+"Vetiver"
+],
+"h-henna": [
+"herbs/henna",
+"חינה (כופר)",
+"Henna"
+],
+"h-tamarind": [
+"herbs/tamarind",
+"תמרהינדי",
+"Tamarind"
+],
+"h-nard": [
+"herbs/nard",
+"נרד",
+"Spikenard"
+],
+"h-rehmannia": [
+"herbs/rehmannia",
+"רהמניה",
+"Rehmannia"
+],
+"h-baikal": [
+"herbs/baikal",
+"קערורית סינית",
+"Baikal skullcap"
+],
+"h-honeysuckle": [
+"herbs/honeysuckle",
+"יערה יפנית",
+"Japanese honeysuckle"
+],
+"h-forsythia": [
+"herbs/forsythia",
+"פורסיתיה",
+"Forsythia"
+],
+"h-magnolia": [
+"herbs/magnolia",
+"מגנוליה, קליפה",
+"Magnolia bark"
+],
+"h-jujube": [
+"herbs/jujube",
+"שיזף סיני",
+"Jujube, red date"
+],
+"h-notoginseng": [
+"herbs/notoginseng",
+"נוטוג׳ינסנג (סאן צ׳י)",
+"Notoginseng"
+],
+"h-danshen": [
+"herbs/danshen",
+"דן שן",
+"Danshen, red sage"
+],
+"h-mulberry": [
+"herbs/mulberry",
+"תות לבן, עלים",
+"White mulberry leaf"
+],
+"h-kudzu": [
+"herbs/kudzu",
+"קודזו",
+"Kudzu"
+],
+"h-staranise": [
+"herbs/staranise",
+"אניס כוכבי",
+"Star anise"
+],
+"h-lemongrass": [
+"herbs/lemongrass",
+"עשב לימון",
+"Lemongrass"
+],
+"h-nutmeg": [
+"herbs/nutmeg",
+"אגוז מוסקט",
+"Nutmeg"
+],
+"h-teatree": [
+"herbs/teatree",
+"עץ התה",
+"Tea tree"
+],
+"h-guava": [
+"herbs/guava",
+"גויאבה, עלים",
+"Guava leaf"
+],
+"h-papaya": [
+"herbs/papaya",
+"פפאיה",
+"Papaya"
+],
+"h-pineapple": [
+"herbs/pineapple",
+"אננס (ברומלאין)",
+"Pineapple, bromelain"
+],
+"h-bergamot": [
+"herbs/bergamot",
+"ברגמוט",
+"Bergamot orange"
+],
+"h-bitterorange": [
+"herbs/bitterorange",
+"חושחש",
+"Bitter orange"
+],
+"h-jasmine": [
+"herbs/jasmine",
+"יסמין",
+"Jasmine"
+],
+"h-geranium": [
+"herbs/geranium",
+"עתרה ריחנית (גרניום)",
+"Rose geranium"
+],
+"h-myrtle": [
+"herbs/myrtle",
+"הדס",
+"Myrtle"
+],
+"h-date": [
+"herbs/date",
+"תמר",
+"Date"
+],
+"h-etrog": [
+"herbs/etrog",
+"אתרוג",
+"Citron"
+],
+"h-helichrysum": [
+"herbs/helichrysum",
+"אלמוות איטלקי",
+"Immortelle"
+],
+"h-violet": [
+"herbs/violet",
+"סיגל ריחני",
+"Sweet violet"
+],
+"h-cowslip": [
+"herbs/cowslip",
+"בכור אביב (פרימולה)",
+"Cowslip"
+],
+"h-sesame": [
+"herbs/sesame",
+"שומשום",
+"Sesame"
+],
+"h-watercress": [
+"herbs/watercress",
+"גרגר הנחלים",
+"Watercress"
+],
+"h-mistletoe": [
+"herbs/mistletoe",
+"דבקון לבן",
+"European mistletoe"
+],
+"h-selfheal": [
+"herbs/selfheal",
+"פרונלה",
+"Self-heal"
+],
 "p-LI4": [
 "points/li4",
 "LI4 הֶה־גוּ",
@@ -1297,7 +1817,7 @@
 "sq-nose": [
 "points/for-nose",
 "אף סתום",
-"Blocked nose"
+"a blocked nose"
 ],
 "sq-cough": [
 "points/for-cough",

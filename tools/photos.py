@@ -1,6 +1,6 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1}  # מקור צר מ־960: 1 = להשתמש במקור
+SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
 P='''h-chamomile|Kamomillasaunio (Matricaria recutita).JPG|kallerna|CC BY-SA 3.0
 h-lemonbalm|Lemon balm plant.jpg|Amitchell125|CC BY-SA 4.0
 h-lavender|Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg|Wilfredo Rodríguez|CC0
@@ -117,6 +117,110 @@ h-andrographis|Andrographis paniculata (Kalpa) in Narshapur forest, AP W2 IMG 08
 h-eleuthero|Eleutherococcus senticosus.jpg|Stanislav Doronenko|CC BY 2.5
 h-zuta|Micromeria fruticosa.JPG|Gideon Pisanty|CC BY 3.0
 h-sumac|Sommacco.jpg|Dedda71|CC BY-SA 3.0
+h-savory|Satureja thymbra in bloom.jpg|Davidbena|CC BY-SA 4.0
+h-tayun|Dittrichia viscosa InflorescencesCloseup2 27September2009 DehesaBoyaldePuertollano.jpg|Javier martin|Public domain
+h-katela|Chiliadenus iphionoides.JPG|Eitan Ferman|CC BY-SA 3.0
+h-caper|Illustration Capparis spinosa0.jpg|Otto Wilhelm Thomé|Public domain
+h-carob|Ceratonia siliqua Keciboynuzu 1370984 Nevit.jpg|Nevit Dilmen|CC BY-SA 3.0
+h-pomegranate|Pomegranate Juice (2019).jpg|Augustus Binu|CC BY-SA 3.0
+h-fig|Ficus carica L, 1771.jpg|Georg Dionysius Ehret|Public domain
+h-mastic|Pistacia lentiscus.jpg|Lumbar|CC BY-SA 3.0
+h-trisage|SalviaFruticosa1 ST 06.JPG|Ester Inbar|Attribution
+h-chicory|Cichorium intybus - amantedarmanin - 129658822.jpeg|amantedarmanin|CC BY 4.0
+h-purslane|Common Purslane, United States imported from iNaturalist photo 541953905.jpg|Tyler Ekholm|CC BY 4.0
+h-hyssop|Illustration Hyssopus officinalis0.jpg|Otto Wilhelm Thomé|Public domain
+h-borage|Borago officinalis (2025).jpg|Christian Orlandi|CC BY-SA 4.0
+h-marjoram|Origanum majorana 002.JPG|H. Zell|CC BY-SA 3.0
+h-spearmint|Minze.jpg|Simon Eugster|CC BY-SA 3.0
+h-pennyroyal|Gardenology.org-IMG 2751 rbgs11jan.jpg|Raffi Kojian|CC BY-SA 3.0
+h-catnip|Catnip flowers.jpg|D. Gordon E. Robertson|CC BY-SA 3.0
+h-motherwort|Motherwort.jpg|D. Gordon E. Robertson|CC BY-SA 3.0
+h-vervain|Verbena officinalis sabliere-morriere-plailly 60 30062008 1.jpg|Olivier Pichard|CC BY-SA 3.0
+h-meadowsweet|20140715Filipendula ulmaria.jpg|AnRo0002|CC0
+h-agrimony|Illustration Agrimonia eupatoria0.jpg|Otto Wilhelm Thomé|Public domain
+h-eyebright|Augentrost.jpg|Wikimedia Commons|CC BY-SA 3.0
+h-goldenrod|Solidago virgaurea kz12.jpg|Krzysztof Ziarnek|CC BY-SA 4.0
+h-burdock|ArctiumLappa1.jpg|Christian Fischer|CC BY-SA 3.0
+h-yellowdock|Rumex crispus vallee-de-grace-amiens 80 12062007 3.jpg|Olivier Pichard|CC BY-SA 3.0
+h-cleavers|Galium aparine Lincolnshire 2024.jpg|Kieran Roy Powell|CC BY 4.0
+h-coltsfoot|Coltsfoot.jpg|Andreas Trepte|CC BY-SA 2.5
+h-elecampane|InulaHelenium.jpg|Natthager|CC BY-SA 4.0
+h-angelica|Koehler1887-GardenAngelica.jpg||
+h-horseradish|Armoracia rusticana.jpg|Pethan|CC BY-SA 3.0
+h-mustard|Sinapis alba - Köhler–s Medizinal-Pflanzen-265.jpg||
+h-onion|Mixed onions.jpg|Colin|CC BY-SA 3.0
+h-juniper|Jeneverbes.jpg|Rasbak|CC BY-SA 3.0
+h-pine|Skuleskogen pine.jpg|Mickaël Delcey|CC BY-SA 3.0
+h-birch|Betula pendula Finland.jpg|Percita|CC BY-SA 2.0
+h-oak|Quercus robur.jpg|Wikimedia Commons|CC BY-SA 3.0
+h-slipperyelm|Mature Ulmus rubra in graveyard.jpg|Wikimedia Commons|Attribution
+h-flax|Linum usitatissimum - Köhler–s Medizinal-Pflanzen-088.jpg||
+h-pumpkinseed|Pepita de calabaza.jpg|Dmitry Makeev|CC BY-SA 4.0
+h-oat|AvenaSativa3.jpg|Christian Fischer|CC BY-SA 4.0
+h-uvaursi|Arctostaphylos uva-ursi 25924.JPG|Walter Siegmund|CC BY 2.5
+h-blackcurrant|Ribes nigrum a1.JPG|Jerzy Opioła|CC BY-SA 3.0
+h-seabuckthorn|Hippophae rhamnoides-01 (xndr).JPG|Svdmolen|CC BY-SA 3.0
+h-aronia|Aronia melanocarpa cv Rubina P1020524.JPG|Manfred Sause|CC BY-SA 3.0
+h-grape|Cabernet Sauvignon Gaillac.jpg|Wikimedia Commons|CC BY-SA 3.0
+h-tartcherry|Prunus cerasus - Köhler–s Medizinal-Pflanzen-113.jpg||
+h-pygeum|Prunus africana MS 3588.jpg|Marco Schmidt|CC BY-SA 2.5
+h-butchersbroom|Butcher's-broom (Ruscus aculeatus), Hampshire 01.jpg|bobwardell|CC0
+h-melilot|Bombus lapidarius - Melilotus officinalis - Tallinn.jpg|Ivar Leidus|CC BY-SA 4.0
+h-goldenseal|Hydrastis canadensis.jpg|Eric Hunt|CC BY-SA 4.0
+h-barberry|Illustration Berberis vulgaris0.jpg|Otto Wilhelm Thomé|Public domain
+h-primrose|Oenothera biennis, Vic-la-Gardiole 01.jpg|Christian Ferrer|CC BY-SA 4.0
+h-stevia|Stevia rebaudiana flowers.jpg|Ethel Aardvark|CC BY 3.0
+h-rooibos|Rooibos geschnitten.jpg|soultea.de, André Helbig|CC BY-SA 3.0
+h-baobab|Baobab and elephant, Tanzania.jpg|Ferdinand Reus|CC BY-SA 2.0
+h-tribulus|Tribulus terrestris (Family Zygophyllaceae).jpg|Juan Carlos Fonseca Mata|CC BY-SA 4.0
+h-haritaki|Harra (Terminalia chebula) leafless tree at 23 Mile, Duars, WB W IMG 5905.jpg|J.M.Garg|CC BY-SA 3.0
+h-arjuna|Fruit I IMG 9577.jpg|J.M.Garg|CC BY-SA 3.0
+h-guggul|Guggul at natural habitat.jpeg|Geethaka99|CC BY-SA 4.0
+h-gymnema|Gymnema sylvestre R.Br - Flickr - lalithamba.jpg|Lalithamba|CC BY 2.0
+h-bittermelon|Momordica charantia charantia - amantedarmanin - 133139850.jpeg|amantedarmanin|CC BY 4.0
+h-guduchi|Tinospora cordifolia.jpg|Tmd|Public domain
+h-mucuna|Mucuna pruriens flower.jpg|Agong1|CC BY-SA 3.0
+h-curryleaf|Curry Trees.jpg|Rantingsteve|Public domain
+h-asafoetida|Asa foetida Kaempfer.jpg|Engelbert Kaempfer|Public domain
+h-ajwain|Carom Flowers.jpg|Bames24|CC BY-SA 3.0
+h-longpepper|Piper longum print.jpg|Wikimedia Commons|Public domain
+h-sandalwood|Santalum album - Köhler–s Medizinal-Pflanzen-128.jpg||
+h-lotus|Sacred lotus Nelumbo nucifera.jpg|T. Voekler|CC BY-SA 3.0
+h-vetiver|Vetiver grass.jpg|Ratel|CC BY-SA 4.0
+h-henna|Lawsonia inermis (3709419835).jpg|Dinesh Valke|CC BY-SA 2.0
+h-tamarind|Tamarindus indica pods.JPG|B.navez|CC BY 2.5
+h-nard|Nardostachys grandiflora.jpg|Joseph Dalton Hooker|Public domain
+h-rehmannia|Rehmannia.JPG|Shizhao|CC BY 2.5
+h-baikal|Scutellaria baicalensis flowers.jpg|Doronenko|CC BY 3.0
+h-honeysuckle|Honeysuckle-2.jpg|Aftabbanoori|CC BY-SA 3.0
+h-forsythia|Forsythia suspensa1.jpg|KENPEI|CC BY-SA 3.0
+h-magnolia|Magnolia officinalis habit.jpg|Bruce Marlin|CC BY-SA 3.0
+h-jujube|Ziziphus jujuba.jpg|Tokyo Watcher|CC BY-SA 3.0
+h-notoginseng|Panax notoginseng.png|Chinese Academy of Sciences|Public domain
+h-danshen|Salviamiltiorrhiza.jpg|First Light|CC BY 3.0
+h-mulberry|Rosales - Morus alba - 3.jpg|Emőke Dénes|CC BY-SA 4.0
+h-kudzu|Kudzu on trees in Atlanta, Georgia.jpg|Scott Ehardt|Public domain
+h-staranise|Illicium verum 1zz.jpg|David J. Stang|CC BY-SA 4.0
+h-lemongrass|Gardenology.org-IMG 2892 rbgs11jan.jpg|Raffi Kojian|CC BY-SA 3.0
+h-nutmeg|Myristica fragrans - Köhler–s Medizinal-Pflanzen-097.jpg||
+h-teatree|Melaleuca alternifolia flowers.jpg|Geoff Derrin|CC BY-SA 4.0
+h-guava|Psidium guajava fruit.jpg|Wikimedia Commons|CC BY-SA 3.0
+h-papaya|Carica papaya - Köhler–s Medizinal-Pflanzen-029.jpg||
+h-pineapple|Pineapple and cross section.jpg|fir0002|GFDL 1.2
+h-bergamot|Bergamot orange - whole and slice.jpg|Ivar Leidus|CC BY-SA 4.0
+h-bitterorange|Citrus aurantium.jpg|A. Barra|CC BY-SA 4.0
+h-jasmine|Jasminum officinale - Bot. Mag. 31, 1787.jpg|Curtis's Botanical Magazine|Public domain
+h-geranium|(MHNT) Pelargonium graveolens flower and leaves.jpg|Didier Descouens|CC BY-SA 4.0
+h-myrtle|Myrtus communis L. subsp. communis - 52505075873.png|Ligurian Vascular Flora|CC BY 2.0
+h-date|Dates005.jpg|Nepenthes|CC BY-SA 3.0
+h-etrog|Chinesische Zedrat Zitrone.jpg|Johann Werfring|CC BY-SA 3.0
+h-helichrysum|Helichrysum italicum (immortelle).JPG|Zubro|CC BY-SA 3.0
+h-violet|Viola odorata fg01.JPG|Fritz Geller-Grimm|CC BY-SA 2.5
+h-cowslip|Primula veris 230405.jpg|BerndH|CC BY-SA 3.0
+h-sesame|Sesamum indicum - Köhler–s Medizinal-Pflanzen-129.jpg||
+h-watercress|Watercress (2).JPG|Masparasol|CC BY 3.0
+h-mistletoe|Viscum album 2026 G1.jpg|George Chernilevsky|CC BY 4.0
+h-selfheal|Prunella vulgaris - harilik käbihein.jpg|Ivar Leidus|CC BY-SA 3.0
 g-jewish|שבעת המינים.jpg||CC BY-SA 4.0
 g-natur|Dülmen, Wildpark -- 2018 -- 1417-21.jpg|Dietmar Rabich|CC BY-SA 4.0
 cacao|Cocoa Pods.JPG|Medicaster|Public domain

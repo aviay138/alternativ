@@ -1,10 +1,10 @@
 # herbs2.src -> site/herbs2.js + book/he7.src,en7.src . שורה ראשונה: @id|עברית|לטינית|אנגלית|דגלים|צורה ; g שימוש=דרגה ; i פתיח b איך לקחת s סיפור r מחקר w זהירות, הכול "עברית || English"
 import json,re
-N=dict(aloe='aloe-vera',astragalus='astragalus',bilberry='bilberry',blackcohosh='black-cohosh',boswellia='boswellia',vitex='chasteberry',cinnamon='cinnamon',cranberry='cranberry',dandelion='dandelion',echinacea='echinacea',elder='elderberry',fenugreek='fenugreek',garlic='garlic',greentea='green-tea',hawthorn='hawthorn',licorice='licorice-root',milkthistle='milk-thistle',redclover='red-clover',sawpalmetto='saw-palmetto')
+N=dict(aloe='aloe-vera',astragalus='astragalus',bilberry='bilberry',blackcohosh='black-cohosh',boswellia='boswellia',vitex='chasteberry',cinnamon='cinnamon',cranberry='cranberry',dandelion='dandelion',echinacea='echinacea',elder='elderberry',fenugreek='fenugreek',garlic='garlic',greentea='green-tea',hawthorn='hawthorn',licorice='licorice-root',milkthistle='milk-thistle',redclover='red-clover',sawpalmetto='saw-palmetto',primrose='evening-primrose-oil',flax='flaxseed-and-flaxseed-oil',goldenseal='goldenseal',mistletoe='european-mistletoe',pineapple='bromelain',teatree='tea-tree-oil',bitterorange='bitter-orange',pomegranate='pomegranate',mulberry='white-mulberry-leaf',grape='grape-seed-extract')
 COL=dict(daisy='#fff',leaf='#7f9c6b',root='#b98b4e',spike='#8d7fb8',umbel='#e9dfa8')
 def build(pair):
     H={};X={};S={};bh=[];be=[];cur=None
-    for n,l in enumerate(open('herbs2.src',encoding='utf8'),1):
+    for n,l in enumerate(open('herbs2.src',encoding='utf8').read().split('\n')+open('herbs3.src',encoding='utf8').read().split('\n'),1):
         l=l.rstrip('\n')
         if not l:continue
         if l[0]=='@':
