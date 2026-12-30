@@ -14,6 +14,11 @@
 "נקודות לחיצה",
 "Pressure points"
 ],
+"learn": [
+"learn",
+"ללמוד את הנקודות",
+"Learn the points"
+],
 "kitchen": [
 "kitchen",
 "מטבח מרפא",
@@ -894,6 +899,221 @@
 "KI1 יוֹנְג־צ׳וּאַן",
 "KI1 Yongquan"
 ],
+"p-BL2": [
+"points/bl2",
+"BL2 צַאן־ג׳וּ",
+"BL2 Zanzhu"
+],
+"p-GB14": [
+"points/gb14",
+"GB14 יַאנְג־בַּאי",
+"GB14 Yangbai"
+],
+"p-ST2": [
+"points/st2",
+"ST2 סְה־בַּאי",
+"ST2 Sibai"
+],
+"p-ST6": [
+"points/st6",
+"ST6 גִ׳יאָה־צֶ׳ה",
+"ST6 Jiache"
+],
+"p-ST7": [
+"points/st7",
+"ST7 שְׂיָה־גוּאַן",
+"ST7 Xiaguan"
+],
+"p-SI19": [
+"points/si19",
+"SI19 טִינְג־גוֹנְג",
+"SI19 Tinggong"
+],
+"p-SJ17": [
+"points/sj17",
+"SJ17 יִי־פֶנְג",
+"SJ17 Yifeng"
+],
+"p-ANM": [
+"points/anm",
+"אַן־מִיאֶן",
+"Anmian"
+],
+"p-GV20": [
+"points/gv20",
+"GV20 בַּאי־הוּאֵי",
+"GV20 Baihui"
+],
+"p-BL10": [
+"points/bl10",
+"BL10 טִיאֶן־ג׳וּ",
+"BL10 Tianzhu"
+],
+"p-GV14": [
+"points/gv14",
+"GV14 דָה־ג׳וּאֵי",
+"GV14 Dazhui"
+],
+"p-SI11": [
+"points/si11",
+"SI11 טִיאֶן־דְזוֹנְג",
+"SI11 Tianzong"
+],
+"p-LI15": [
+"points/li15",
+"LI15 גִ׳יאֶן־יוּ",
+"LI15 Jianyu"
+],
+"p-LU5": [
+"points/lu5",
+"LU5 צ׳ה־דְזֶה",
+"LU5 Chize"
+],
+"p-LU7": [
+"points/lu7",
+"LU7 לְיֶה־צְ׳וּאֶה",
+"LU7 Lieque"
+],
+"p-LI10": [
+"points/li10",
+"LI10 שׂוֹאוּ־סַאן־לִי",
+"LI10 Shousanli"
+],
+"p-LI11": [
+"points/li11",
+"LI11 צ׳וּ־צְ׳ה",
+"LI11 Quchi"
+],
+"p-SJ5": [
+"points/sj5",
+"SJ5 וַואי־גוּאַן",
+"SJ5 Waiguan"
+],
+"p-SJ3": [
+"points/sj3",
+"SJ3 ג׳וֹנְג־ג׳וּ",
+"SJ3 Zhongzhu"
+],
+"p-YTD": [
+"points/ytd",
+"יָאוֹ־טוֹנְג",
+"Yaotongdian"
+],
+"p-PC8": [
+"points/pc8",
+"PC8 לָאוֹ־גוֹנְג",
+"PC8 Laogong"
+],
+"p-SI3": [
+"points/si3",
+"SI3 הוֹאוּ־שִׂי",
+"SI3 Houxi"
+],
+"p-CV17": [
+"points/cv17",
+"CV17 שַׁאן־ג׳וֹנְג",
+"CV17 Shanzhong"
+],
+"p-KI27": [
+"points/ki27",
+"KI27 שׂוּ־פוּ",
+"KI27 Shufu"
+],
+"p-LU1": [
+"points/lu1",
+"LU1 ג׳וֹנְג־פוּ",
+"LU1 Zhongfu"
+],
+"p-CV12": [
+"points/cv12",
+"CV12 ג׳וֹנְג־וַואן",
+"CV12 Zhongwan"
+],
+"p-CV6": [
+"points/cv6",
+"CV6 צְ׳י־הַאי",
+"CV6 Qihai"
+],
+"p-ST25": [
+"points/st25",
+"ST25 טִיאֶן־שׂוּ",
+"ST25 Tianshu"
+],
+"p-BL13": [
+"points/bl13",
+"BL13 פֵיי־שׂוּ",
+"BL13 Feishu"
+],
+"p-BL23": [
+"points/bl23",
+"BL23 שֶׁן־שׂוּ",
+"BL23 Shenshu"
+],
+"p-XY": [
+"points/xy",
+"עיני הברך",
+"Knee eyes"
+],
+"p-ST34": [
+"points/st34",
+"ST34 לְיַאנְג־צְ׳יוּ",
+"ST34 Liangqiu"
+],
+"p-SP10": [
+"points/sp10",
+"SP10 שׂוּאֶה־הַאי",
+"SP10 Xuehai"
+],
+"p-SP9": [
+"points/sp9",
+"SP9 יִין־לִינְג־צ׳וּאַן",
+"SP9 Yinlingquan"
+],
+"p-GB34": [
+"points/gb34",
+"GB34 יַאנְג־לִינְג־צ׳וּאַן",
+"GB34 Yanglingquan"
+],
+"p-BL40": [
+"points/bl40",
+"BL40 וֵויי־ג׳וֹנְג",
+"BL40 Weizhong"
+],
+"p-ST40": [
+"points/st40",
+"ST40 פֶנְג־לוֹנְג",
+"ST40 Fenglong"
+],
+"p-KI3": [
+"points/ki3",
+"KI3 טַאי־שִׂי",
+"KI3 Taixi"
+],
+"p-KI6": [
+"points/ki6",
+"KI6 ג׳ָאוֹ־הַאי",
+"KI6 Zhaohai"
+],
+"p-SP4": [
+"points/sp4",
+"SP4 גוֹנְג־סוּן",
+"SP4 Gongsun"
+],
+"p-BL60": [
+"points/bl60",
+"BL60 קוּן־לוּן",
+"BL60 Kunlun"
+],
+"p-GB41": [
+"points/gb41",
+"GB41 דְזוּ־לִין־צְ׳י",
+"GB41 Zulinqi"
+],
+"p-ST44": [
+"points/st44",
+"ST44 נֵיי־טִינְג",
+"ST44 Neiting"
+],
 "g-tcm": [
 "ways/tcm",
 "רפואה סינית",
@@ -1043,6 +1263,76 @@
 "ways/music",
 "מוזיקה לנשמה",
 "Music for the soul"
+],
+"sq-headache": [
+"points/for-headache",
+"כאב ראש",
+"Headache"
+],
+"sq-sleep": [
+"points/for-sleep",
+"לפני שינה",
+"Before sleep"
+],
+"sq-energy": [
+"points/for-energy",
+"כשנגמר הכוח",
+"When strength runs out"
+],
+"sq-nausea": [
+"points/for-nausea",
+"בחילה ונסיעות",
+"Nausea and travel"
+],
+"sq-belly": [
+"points/for-belly",
+"בטן נפוחה ועצירות",
+"Bloating and constipation"
+],
+"sq-neck": [
+"points/for-neck",
+"צוואר וכתפיים",
+"Neck and shoulders"
+],
+"sq-nose": [
+"points/for-nose",
+"אף סתום",
+"Blocked nose"
+],
+"sq-cough": [
+"points/for-cough",
+"שיעול",
+"Cough"
+],
+"sq-calm": [
+"points/for-calm",
+"לחץ וחרדה",
+"Stress and anxiety"
+],
+"sq-back": [
+"points/for-back",
+"גב תחתון",
+"Lower back"
+],
+"sq-knee": [
+"points/for-knee",
+"ברכיים",
+"Knees"
+],
+"sq-period": [
+"points/for-period",
+"כאבי מחזור",
+"Period pain"
+],
+"sq-eyes": [
+"points/for-eyes",
+"אחרי יום של מסך",
+"After a day of screens"
+],
+"sq-jaw": [
+"points/for-jaw",
+"לסת תפוסה",
+"Tight jaw"
 ],
 "i-e-0": [
 "kitchen/e-0",

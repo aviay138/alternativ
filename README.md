@@ -9,3 +9,5 @@
 אתר סטטי בלי שלב בנייה. התוכן בעברית נמצא בקבצים `data.js`, `deep.js`, `life.js`, `mind.js`, `rambam.js`, `ages.js`, `roots.js` ו־`more.js`, והתרגום לאנגלית ב־`en.js`.
 
 הגוף הוא מודל MakeHuman ברישיון CC0. הגופנים Bellefair ו־Heebo ברישיון OFL.
+
+לעבודה על האתר: `tools/unsite.py` מחזיר את קבצי המקור לתיקיית `site/`, ו־`tools/publish.py` בונה מהם את כל העמודים. נקודות הלחיצה, הרצפים והשיעורים נכתבים ב־`tools/pts2.src` ונבנים ב־`tools/pts2.py`.
