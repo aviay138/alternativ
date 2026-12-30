@@ -47,7 +47,7 @@ h-rosemary|Rosemary in bloom.JPG|Margalob|CC BY-SA 4.0
 h-basil|Ocimum basilicum 8zz.jpg|David J. Stang|CC BY-SA 4.0
 h-tulsi|Tulsi or Tulasi Holy basil.jpg|Shashidhara halady|CC BY-SA 3.0
 h-oregano|Origanum vulgare - harilik pune.jpg|Ivar Leidus|CC BY-SA 3.0
-h-cinnamon|Cinnamon sticks.jpg|trophygeek|CC BY 2.0
+h-cinnamon|Cinnamon-other.jpg|photo8|CC BY 2.0
 b-cinnamon|Cinnamomum verum - Köhler–s Medizinal-Pflanzen-182.jpg||
 h-clove|Syzygium aromaticum - Köhler–s Medizinal-Pflanzen-030.jpg||
 h-cardamom|02017 0119 Kardamom, Winter in den Beskiden.jpg|Silar|CC BY-SA 4.0
