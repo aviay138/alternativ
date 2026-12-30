@@ -253,3 +253,4 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 @media(max-width:860px){#railb{width:19px;height:104px;overflow:visible}#railb::after{content:"";position:absolute;inset:-10px 0;inset-inline-end:-12px}#railb span{font-size:12.500px;line-height:1}}
 .hc h3,.nx b,.d3 b{overflow-wrap:anywhere;hyphens:auto}.dr .btn{margin-bottom:8px}
 .ro{overflow:hidden}
+.hc .mark{white-space:normal}
