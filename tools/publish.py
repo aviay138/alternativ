@@ -166,9 +166,9 @@ core=['/']+[v(f) for f in al if (f.endswith(('.js','.css')) and '/' not in f and
 rest=[v(f) for f in al if f.startswith(('art/','body/')) and v(f) not in core]+['https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js']
 open(O+'sw.js','w').write('''// נוצר ב־publish.py. ליבה נשמרת מיד; כל הציורים נשמרים כשהאתר מותקן כאפליקציה.
 const N='alt-'''+ver+"',CORE="+json.dumps(core)+",REST="+json.dumps(rest)+''';
-addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>c.addAll(CORE)).then(()=>skipWaiting())));
+addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:"reload"})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==N&&x.startsWith('alt-')).map(x=>caches.delete(x)))).then(()=>clients.claim())));
-addEventListener('message',e=>{if(e.data==='all')e.waitUntil(caches.open(N).then(async c=>{for(const u of REST)if(!await c.match(u))try{const r=await fetch(u);if(r.ok)await c.put(u,r)}catch{}}))});
+addEventListener('message',e=>{if(e.data==='all')e.waitUntil(caches.open(N).then(async c=>{for(const u of REST)if(!await c.match(u))try{const r=await fetch(u,{cache:"reload"});if(r.ok)await c.put(u,r)}catch{}}))});
 addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET')return;const u=new URL(q.url),me=u.origin===location.origin;if(!me&&!REST.includes(q.url))return;
  if(q.mode==='navigate'){e.respondWith(fetch(q).then(r=>{if(r.ok){const k=r.clone();caches.open(N).then(c=>c.put(u.pathname==='/'?'/':q.url.split('#')[0],k)).catch(()=>{})}return r}).catch(async()=>await caches.match(q.url.split('#')[0])||await caches.match('/')));return}
  e.respondWith(caches.match(q).then(h=>h||fetch(q).then(r=>{if(me&&r.ok&&/^\\/(art|body|fonts)\\/|\\?v=/.test(u.pathname+u.search)){const k=r.clone();caches.open(N).then(c=>c.put(q,k))}return r})))});
