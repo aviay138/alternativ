@@ -21,7 +21,7 @@ def meta(t,d,url,alt,lang,typ='article',img=True):
 <meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4efe3" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1b2724" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#fbfcf8">
 '''
 TX={'he':dict(site='אלטרנטיב',home='בית',feel='תחושות',herbs='צמחי מרפא',points='נקודות לחיצה',life='מעגל החיים',make='מכינים בבית',meals='מתכונים',lab='מעבדה טבעית',all='כל העמודים',open='לפתוח באתר האינטראקטיבי',other='English',used='למה משתמשים בו, ואיך',usedp='למה לוחצים עליה, ואיך',more='עוד בנושא',care='זהירות',
  foot='מידע כללי למבוגרים, לא אבחון ולא תחליף לרופא. התוכן נכתב בעזרת בינה מלאכותית ולא נבדק על ידי איש מקצוע רפואי. לא מפסיקים תרופה בגלל משהו שנכתב כאן.',em='מד"א 101. ער"ן 1201, בכל שעה. חשד להרעלה: 04-7771900.',emh='במצב חירום',about='מה האתר הזה',upd='עודכן',
@@ -42,7 +42,7 @@ JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class
  const pg=document.getElementById('page');let t='',d='',b='';
  const take=i=>{const n=document.getElementById(i).cloneNode(true);n.querySelector('h3,.big')?.remove();return n.outerHTML};
  const used=(K,w)=>C.flatMap(c=>c.r.filter(r=>r[0]===K&&r[1]===w).map(r=>`<article><h3><a href="#${c.id}">${c.n}</a></h3><p>${r[2]}</p><p>${L(r[3])}</p>${r[4]?`<p class="small"><a href="${esc(SRC[r[4]][1])}">${SRC[r[4]][0]}</a></p>`:''}</article>`)).join('');
- const H=(n,l,up,un,x)=>`<div class="ph w"><p class="crumb"><a href="#home">${X.home}</a> / <a href="#${up}">${un}</a></p><h1>${n}</h1><p class="lead">${l}</p></div><div class="w" style="padding-bottom:80px">${x}</div>`;
+ const H=(n,l,up,un,x)=>`<div class="ph w"><p class="crumb"><a href="#home">${X.home}</a> / <a href="#${up}">${un}</a></p>${ART(up,"big")}<h1>${n}</h1><p class="lead">${l}</p></div><div class="w" style="padding-bottom:80px">${x}</div>`;
  const more=a=>`<section class="sub"><h2>${X.more}</h2><p class="tag" style="margin-top:16px">${a}</p></section>`;
  if(k==='v'){q.innerHTML=pg.innerHTML;q.querySelector('#b3')?.parentElement.remove();t=q.querySelector('h1').textContent;d=q.querySelector('.lead').textContent;if(id==='map'){d=lang==='he'?'כפרים אקולוגיים, עיירות, חוות, מרכזי יוגה ורחבות ריקוד, לפי מדינה.':'Ecovillages, towns, farms, yoga centres and dance floors, by country.'}if(id==='points'){d=lang==='he'?'13 נקודות של הדיקור, בלחיצת אצבע: איפה כל אחת, למה היא משמשת ומתי לא לוחצים.':'13 acupuncture points, pressed with a finger: where each one is, what it is used for and when not to press.';q.querySelector('.lead').textContent=d}
   if(id==='map'){const g={};for(const p of PLACES)(g[p.c]??=[]).push(p);q.innerHTML=`<div class="ph w"><p class="crumb"><a href="#home">${X.home}</a></p><h1>${t}</h1><p class="lead">${d}</p></div><div class="w" style="padding-bottom:80px">${Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([c,l])=>`<section class="sub"><h2>${c}</h2><div class="gr" style="margin-top:20px">${l.map(p=>`<article id="c-${p.id}"><h3>${p.u?`<a href="${esc(p.u)}">${p.n}</a>`:p.n}</h3><p>${p.d}</p></article>`).join('')}</div></section>`).join('')}</div>`}}
@@ -53,7 +53,7 @@ JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class
  for(const n of q.querySelectorAll('a[href="#safety"],a[href="#remind"],a[href="#track"],a[href="#sheet"]'))n.setAttribute('href','APP'+n.getAttribute('href'));
  for(let i=0;i<3;i++)for(const n of q.querySelectorAll('div,p,section,ul'))if(!n.textContent.trim()&&!n.querySelector('img,svg'))n.remove();
  for(const n of q.querySelectorAll('.sub'))if(n.children.length===1)n.remove();
- return {t,d,u:(k==='h'||k==='p')?used(k,id):'x',b:q.innerHTML,n:q.textContent.trim().split(/\s+/).length}}'''
+ return {t,d,art:ART(id)||ART({h:'herbs',p:'points',u:'make',z:'meals',l:'lab'}[k]||'life'),u:(k==='h'||k==='p')?used(k,id):'x',b:q.innerHTML,n:q.textContent.trim().split(/\s+/).length}}'''
 srv=subprocess.Popen([sys.executable,'-m','http.server','8141'],cwd=S,stdout=-3,stderr=-3);time.sleep(1)
 R={'he':{},'en':{}}
 try:
@@ -74,7 +74,7 @@ try:
 finally: srv.kill()
 PRF=dict(h='herbs',p='points',e='kitchen',d='kitchen',m='kitchen',f='kitchen',l='lab',a='lab',y='practice',t='soul',w='soul',r='soul',k='know',b='rambam',c='map',n='roots',q='roots',v='roots',u='make',z='meals')
 ids={o['key']:p for p,o in R['he'].items()}
-NAV=['feelings','herbs','points','meals','lab','life','roots','map']
+NAV=['feelings','herbs','kitchen','practice','life','map']
 def page(lang,path,t,d,body,crumb):
     up='../'*(path.count('/')+1+(lang=='en')) if path else ('../' if lang=='en' else '')
     pre=up+('en/' if lang=='en' else '');X=TX[lang];app=up+('?lang=en' if lang=='en' else '')
@@ -98,13 +98,13 @@ def page(lang,path,t,d,body,crumb):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-{meta(t+' | '+X['site'],d,U,alt,lang)}<link rel="icon" type="image/png" href="{up}icon.png"><link rel="apple-touch-icon" href="{up}icon.png">
+{meta(t+' | '+X['site'],d,U,alt,lang)}<link rel="icon" type="image/svg+xml" href="{up}icon.svg"><link rel="apple-touch-icon" href="{up}icon.png">
 <link rel="stylesheet" href="{up}style.css">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace('<','\\u003c')}</script>
 </head>
 <body>
 <a class="skip" href="#main">{'דילוג לתוכן' if lang=='he' else 'Skip to content'}</a>
-<header class="bar"><div class="w"><a class="logo" href="{app or './'}">{X['site']}</a><nav aria-label="{X['all']}">{nav}</nav><a class="lang" lang="{'en' if lang=='he' else 'he'}" href="{oth or './'}">{X['other']}</a></div></header>
+<header class="bar"><div class="w"><a class="logo" href="{app or './'}" aria-label="{X['site']}"></a><nav aria-label="{X['all']}">{nav}</nav><a class="lang" lang="{'en' if lang=='he' else 'he'}" href="{oth or './'}">{X['other']}</a></div></header>
 <main id="main"><div id="page">{body}</div>
 <div class="w" style="padding-bottom:60px"><p><a class="btn full" href="{app or './'}{'#'+R[lang][path]['key'] if path in R[lang] else ''}">{X['open']}</a> <a class="btn" href="{pre}guide/">{X['all']}</a></p></div></main>
 <footer><div class="w sec in" style="padding-block:52px"><div><h3>{X['about']}</h3><p class="small">{X['foot']}</p></div><div><h3>{X['emh']}</h3><p class="small">{X['em']}</p></div><div><h3>{X['all']}</h3><p class="small"><a href="{pre}guide/">{X['all']}</a>, <a href="{pre}what/">{R[lang]['what']['t']}</a>, <a href="{pre}method/">{R[lang]['method']['t']}</a></p><p class="small">{X['upd']} {today}</p></div></div></footer>
@@ -121,13 +121,13 @@ for lang in('he','en'):
         cr=[(X['home'],pb)]+([(R[lang][par]['t'],pb+par+'/')] if par else [])+[(o['t'],pb+path+'/')]
         urls.append(page(lang,path,o['tt'],cut(o['d']),o['b'],cr))
     G=[('c',X['feel']),('v',X['worlds']),('h',X['herbs']),('p',X['points']),('s',X['life']),('r',X['make']),('z',X['meals'])]
-    lst=''.join(f'<section class="sub" id="{g}"><h2>{n}</h2><p class="tag" style="margin-top:16px">'+''.join(f'<a href="#{o["key"]}">{o["t"]}</a>' for o in R[lang].values() if o['g']==g)+'</p></section>' for g,n in G)
+    lst=''.join(f'<section class="sub" id="{g}"><h2>{n}</h2><div class="tops" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))">'+''.join(f'<a href="#{o["key"]}" style="align-items:center">{o["art"]}<b style="align-self:center;grid-row:1/3">{o["t"]}</b></a>' for o in R[lang].values() if o['g']==g)+'</div></section>' for g,n in G)
     def hub(h1,ld):return f'<div class="ph w"><h1>{h1}</h1><p class="lead">{ld}</p></div><div class="w" style="padding-bottom:60px">{lst}</div>'
     urls.append(page(lang,'guide',X['gt'],X['gd'],hub(X['all'],X['gd']),[(X['home'],pb),(X['all'],pb+'guide/')]))
     if lang=='en':urls.append(page('en','','Alternative medicine: herbs, acupressure, food and traditions','Alternative, natural and traditional medicine from around the world: herbs, pressure points, food and movement for 25 common complaints, with evidence levels and cautions.',hub('Alternative medicine, with its evidence','What is your body asking for? Herbs, pressure points, food, movement and traditions from around the world, with what research knows and what it does not know yet.'),None))
 # דף הבית
 h=open(O+'index.html').read();T='אלטרנטיב | רפואה אלטרנטיבית, טבעית ומסורתית';D='אלטרנטיב: מדריך לטיפול אלטרנטיבי וטבעי. כותבים מה מרגישים ומקבלים צמחי מרפא, נקודות לחיצה, תנועה ואוכל, עם דרגת ראיות ואזהרות.'
-h=re.sub(r'<title>.*?</title>\n<meta name="claude:search"[^>]*>\n',lambda m:meta(T,D,BASE,[('he',BASE),('en',BASE+'en/'),('x-default',BASE)],'he','website')+(f'<meta name="google-site-verification" content="{e(VERIFY)}">\n' if VERIFY else '')+'<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">\n<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'אלטרנטיב','alternateName':['Alternativ','אלטרנטיב רפואה אלטרנטיבית'],'url':BASE,'inLanguage':['he','en'],'description':D},ensure_ascii=False)+'</script>\n',h,count=1);assert 'canonical' in h
+h=re.sub(r'<title>.*?</title>\n<meta name="claude:search"[^>]*>\n<link rel="icon"[^>]*>\n',lambda m:meta(T,D,BASE,[('he',BASE),('en',BASE+'en/'),('x-default',BASE)],'he','website')+(f'<meta name="google-site-verification" content="{e(VERIFY)}">\n' if VERIFY else '')+'<link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="icon.png">\n<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'אלטרנטיב','alternateName':['Alternativ','אלטרנטיב רפואה אלטרנטיבית'],'url':BASE,'inLanguage':['he','en'],'description':D},ensure_ascii=False)+'</script>\n',h,count=1);assert 'canonical' in h
 x='<a href="#what">מהי רפואה אלטרנטיבית?</a></p>';assert h.count(x)==1
 h=h.replace(x,'<a href="what/">מהי רפואה אלטרנטיבית?</a></p><p class="small"><a href="guide/">כל העמודים</a>, <a href="herbs/">צמחי מרפא</a>, <a href="points/">נקודות לחיצה</a>, <a href="life/">מעגל החיים</a>, <a href="en/">English</a></p>');open(O+'index.html','w').write(h)
 open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls)+'</urlset>\n')
@@ -136,6 +136,16 @@ open(O+'googlec6db567c90957260.html','w').write('google-site-verification: googl
 print(len(urls),'urls');
 for l in R:
     n=sorted((o['n'],p) for p,o in R[l].items());print(l,'thinnest',n[:8],'total',sum(x[0] for x in n))
+# גרסה בכתובת הקבצים, כדי שהדפדפן לא יערבב קבצים ישנים וחדשים
+import hashlib
+ver=hashlib.sha1(b''.join(open(O+f,'rb').read() for f in sorted(os.listdir(O)) if f.endswith(('.js','.css')))).hexdigest()[:8]
+q=open(O+'lang.js').read();assert q.count("'en.js'")==1;open(O+'lang.js','w').write(q.replace("'en.js'",f"'en.js?v={ver}'"))
+for r,_,fs in os.walk(O):
+    if '.git' not in r:
+        for f in fs:
+            if f.endswith('.html'):
+                t=open(os.path.join(r,f)).read();n=re.sub(r'(href|src)="((?:\.\./)*[a-z0-9]+\.(?:css|js))"',lambda m:f'{m[1]}="{m[2]}?v={ver}"',t)
+                if n!=t:open(os.path.join(r,f),'w').write(n)
 # בדיקת קישורים
 bad=set();heb=set()
 for r,_,fs in os.walk(O):
