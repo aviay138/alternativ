@@ -26,17 +26,17 @@ def meta(t,d,url,alt,lang,typ='article',img=True):
 TX={'he':dict(site='אלטרנטיב',home='בית',feel='תחושות',herbs='צמחי מרפא',points='נקודות לחיצה',life='מעגל החיים',make='מכינים בבית',meals='מתכונים',lab='מעבדה טבעית',all='כל העמודים',open='לפתוח באתר האינטראקטיבי',other='English',used='למה משתמשים בו, ואיך',usedp='למה לוחצים עליה, ואיך',more='עוד בנושא',care='זהירות',
  foot='מידע כללי למבוגרים, לא אבחון ולא תחליף לרופא. התוכן נכתב בעזרת בינה מלאכותית ולא נבדק על ידי איש מקצוע רפואי. לא מפסיקים תרופה בגלל משהו שנכתב כאן.',em='מד"א 101. ער"ן 1201, בכל שעה. חשד להרעלה: 04-7771900.',emh='במצב חירום',about='מה האתר הזה',upd='עודכן',
  gt='כל המדריכים של אלטרנטיב: רפואה אלטרנטיבית מא׳ ועד ת׳',gd='כל עמודי האתר במקום אחד: תחושות, צמחי מרפא, נקודות לחיצה, מתכונים, שלבי החיים ומסורות מהעולם.',places='מקומות וקהילות',
- c='{}: טיפול טבעי ואלטרנטיבי, ומתי לרופא',h='{}: למה זה טוב, איך משתמשים ואזהרות',p='{}: איפה הנקודה, ואיך לוחצים',s='{}: מה עוזר, מה לא, ומתי לרופא',r='{}: איך מכינים בבית',z='{}: מתכון צמחי פשוט',worlds='נושאים'),
+ c='{}: טיפול טבעי ואלטרנטיבי, ומתי לרופא',g='{}: מה זה, איך זה עובד ומה המחקר אומר',ways='שיטות טיפול',whereami='איפה אני',h='{}: למה זה טוב, איך משתמשים ואזהרות',p='{}: איפה הנקודה, ואיך לוחצים',s='{}: מה עוזר, מה לא, ומתי לרופא',r='{}: איך מכינים בבית',z='{}: מתכון צמחי פשוט',worlds='נושאים'),
  'en':dict(site='Alternativ',home='Home',feel='Feelings',herbs='Healing herbs',points='Pressure points',life='Circle of life',make='Make at home',meals='Recipes',lab='Natural lab',all='All pages',open='Open in the interactive site',other='עברית',used='What it is used for, and how',usedp='What it is pressed for, and how',more='More on this',care='Caution',
  foot='General information for adults, not a diagnosis and not a replacement for a doctor. Written with the help of AI and not reviewed by a medical professional. Do not stop a medicine because of something written here.',em='In an emergency call your local emergency number. In Israel: ambulance 101, emotional first aid 1201.',emh='In an emergency',about='About this site',upd='Updated',
  gt='All Alternativ guides: alternative medicine from A to Z',gd='Every page in one place: feelings, healing herbs, pressure points, recipes, stages of life and traditions of the world.',places='Places and communities',
- c='{}: natural and alternative remedies, and when to see a doctor',h='{}: benefits, how to use it, and cautions',p='{}: where the point is and how to press it',s='{}: what helps, what does not, and when to see a doctor',r='{}: how to make it at home',z='{}: a simple plant-based recipe',worlds='Topics')}
+ c='{}: natural and alternative remedies, and when to see a doctor',g='{}: what it is, how it works and what research says',ways='Healing methods',whereami='Where am I',h='{}: benefits, how to use it, and cautions',p='{}: where the point is and how to press it',s='{}: what helps, what does not, and when to see a doctor',r='{}: how to make it at home',z='{}: a simple plant-based recipe',worlds='Topics')}
 VT={'what':('מהי רפואה אלטרנטיבית? מה עובד, מה לא ומה ההבדל ממשלימה','What is alternative medicine? What works and what does not'),'herbs':('צמחי מרפא: 30 צמחים, שימושים ואזהרות','Healing herbs: 30 plants, uses and cautions'),'points':('נקודות לחיצה בגוף: 13 נקודות ואיך לוחצים','Acupressure points: 13 points and how to press them'),
 'kitchen':('מטבח מרפא: מזון, מיצים וחליטות','Healing kitchen: foods, juices and infusions'),'lab':('רוקחות טבעית בבית: סבון, דאודורנט ומשחות','Natural apothecary at home: soap, deodorant and balms'),'practice':('תרגול בבית: נשימה, יוגה וצ׳י קונג','Home practice: breathing, yoga and qigong'),
 'soul':('נפש ורוח: סוגי טיפול, רייקי ותרגול עצמי','Mind and spirit: therapies, reiki and self-practice'),'rambam':('בריאות לפי הרמב"ם: הנהגת היום והאוכל','Health according to Maimonides: the day and the table'),'know':('15 דברים שכדאי לדעת על בריאות טבעית','15 things worth knowing about natural health'),
 'healers':('איך בוחרים מטפל אלטרנטיבי: שאלות וסימני אזהרה','How to choose an alternative practitioner: questions and red flags'),'map':('קהילות אלטרנטיביות בעולם ובישראל: המפה המלאה','Alternative communities around the world: the full list'),'life':('מעגל החיים: בריאות טבעית מהיריון ועד זקנה','Circle of life: natural health from pregnancy to old age'),
 'meals':('מתכונים צמחיים בריאים לכל היום','Healthy plant-based recipes for the whole day'),'make':('אוכל טבעי שמכינים בבית: יוגורט, נבטים והחמצה','Natural food made at home: yoghurt, sprouts and ferments'),'cacao':('קקאו טקסי: איך מכינים ואיך עורכים טקס','Ceremonial cacao: how to prepare it and hold a ceremony'),
-'dance':('אקסטטיק דאנס: איפה רוקדים בישראל ובעולם','Ecstatic dance: where to dance around the world'),'roots':('רפואת עמי אמריקה: פרו, האמזונס ומרכז אמריקה','Indigenous medicine: Peru, the Amazon and Central America'),'method':('איך אנחנו עובדים: מקורות ודרגות ראיות','How we work: sources and evidence levels')}
+'dance':('אקסטטיק דאנס: איפה רוקדים בישראל ובעולם','Ecstatic dance: where to dance around the world'),'roots':('רפואת עמי אמריקה: פרו, האמזונס ומרכז אמריקה','Indigenous medicine: Peru, the Amazon and Central America'),'ways':('שיטות טיפול טבעיות ומשלימות: 30 שיטות, מוסברות לעומק','Natural and complementary methods: 30 of them, explained in depth'),'tongue':('אבחון לשון: מה אומרים צבע הלשון, הציפוי והסדקים','Tongue reading: what the color, coating and cracks mean'),'dosha':('איזו דושה אני? שאלון ואטה, פיטה וקאפה','Which dosha am I? Vata, Pitta and Kapha quiz'),'method':('איך אנחנו עובדים: מקורות ודרגות ראיות','How we work: sources and evidence levels')}
 VT={k:v for k,v in VT.items()}
 JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class="soft small">${LEVELS[l].n}</span>`,esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
  const pg=document.getElementById('page');let t='',d='',b='';
@@ -49,23 +49,28 @@ JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class
  if(k==='h'){const h=HERBS[id];t=h.n;d=`${h.t}. ${h.w}`;q.innerHTML=H(h.n,h.t,'herbs',X.herbs,`<div class="gr">${take('h-'+id)}</div>`+(used('h',id)?`<section class="sub"><h2>${X.used}</h2><div class="gr" style="margin-top:20px">${used('h',id)}</div></section>`:'')+more(Object.entries(HERBS).filter(x=>x[0]!==id).map(([i,x])=>`<a href="#h-${i}">${x.n}</a>`).join('')))}
  if(k==='p'){const h=POINTS[id],n=(/\d/.test(id)?id+' ':'')+h.n;t=n;d=`${h.use}. ${h.where}`;q.innerHTML=H(n,h.use,'points',X.points,`<div class="gr">${take('p-'+id)}</div>`+(used('p',id)?`<section class="sub"><h2>${X.usedp}</h2><div class="gr" style="margin-top:20px">${used('p',id)}</div></section>`:'')+more(Object.entries(POINTS).filter(x=>x[0]!==id).map(([i,x])=>`<a href="#p-${i}">${(/\d/.test(i)?i+' ':'')+x.n}</a>`).join('')))}
  if(k==='u'||k==='z'||k==='l'){const A=k==='u'?MAKE:k==='z'?MEALS:LAB,g=x=>k==='l'?[x.id,x.n]:x,o=A.find(x=>g(x)[0]===id),up={u:'make',z:'meals',l:'lab'}[k];t=g(o)[1];d=(k==='z'?o[7]:k==='u'?o[3]:o.t)+'. '+(k==='l'?o.i:o[k==='z'?5:4]).join(', ');d=d.replace('..','.');q.innerHTML=H(t,k==='z'?o[7]:k==='u'?o[3]:o.t,up,X[up],take(k+'-'+id)+more(A.map(g).filter(x=>x[0]!==id).map(x=>`<a href="#${k}-${x[0]}">${x[1]}</a>`).join('')))}
+ if(id==='tongue'){const x=q.querySelector('#tq');x.innerHTML=TONGUE.g.map(([k,n,l])=>`<section class="sub"><h2>${n}</h2>${l.map(y=>`<article class="tres"><h3>${y[1]}</h3><p>${y[2]}</p><p>${y[3]}</p><p>${y[4]}</p><p><b>${y[5]}</b></p></article>`).join('')}</section>`).join('')+`<section class="sub">${TONGUE.flag.map(y=>`<p style="margin-top:10px"><b>${y[1]}.</b> ${y[2]}</p>`).join('')}</section>`;for(const y of q.querySelectorAll('.tn section,#tr'))y.remove();const c=q.querySelector('.chk');c?.closest('.sub').remove()}
+ if(id==='dosha'){q.querySelector('.dq').innerHTML=DOSHA.map(y=>`<article><h3>${y[0]}</h3><p>${['vata','pitta','kapha'].map((z,i)=>`<a href="#g-${z}">${WAYS[z].n}</a>: ${y[i+1]}`).join('<br>')}</p></article>`).join('');q.querySelector('#dr')?.remove()}
+ if(k==='v'&&/^[hg]-/.test(id))for(const n of q.querySelectorAll('details.ex'))n.open=true;
  for(const n of q.querySelectorAll('button,form,input,select,textarea,label,canvas,script,.seg,.who,.hold,.breath,.calc,[hidden],dialog,iframe'))n.remove();
  for(const n of q.querySelectorAll('a[href="#safety"],a[href="#remind"],a[href="#track"],a[href="#sheet"]'))n.setAttribute('href','APP'+n.getAttribute('href'));
  for(let i=0;i<3;i++)for(const n of q.querySelectorAll('div,p,section,ul'))if(!n.textContent.trim()&&!n.querySelector('img,svg'))n.remove();
  for(const n of q.querySelectorAll('.sub'))if(n.children.length===1)n.remove();
- return {t,d,art:ART(id)||ART({h:'herbs',p:'points',u:'make',z:'meals',l:'lab'}[k]||'life'),u:(k==='h'||k==='p')?used(k,id):'x',b:q.innerHTML,n:q.textContent.trim().split(/\s+/).length}}'''
+ {const R=document.getElementById('rail'),S=[];for(const n of q.querySelectorAll('h2,details.ex>summary')){const e=n.matches('summary')?n.parentElement:n;e.id=e.id||'s'+(S.length+1);S.push([e.id,n.textContent.trim()])}
+  q.dataset.r=`<div class="rin"><div class="rh"><b>${X.whereami}</b><button class="btn" id="rx">✕</button></div>${R.querySelector('.ru')?.outerHTML||''}<p class="rt">${t}</p><ol>${S.map(x=>`<li><a href="@${x[0]}">${x[1]}</a></li>`).join('')}</ol>${R.querySelector('.rk')?.outerHTML||''}${R.querySelector('.rn')?.outerHTML||''}</div>`}
+ return {t,d,r:q.dataset.r,art:ART(id.replace(/^[gp]-/,''))||ART({h:'herbs',p:'points',u:'make',z:'meals',l:'lab'}[k==='v'?id[0]:k]||(id.startsWith('g-')?'ways':'life')),u:(k==='h'||k==='p')?used(k,id):'x',b:q.innerHTML,n:q.textContent.trim().split(/\s+/).length}}'''
 srv=subprocess.Popen([sys.executable,'-m','http.server','8141'],cwd=S,stdout=-3,stderr=-3);time.sleep(1)
 R={'he':{},'en':{}}
 try:
   with P() as p:
     b=p.chromium.launch()
     for lang in('he','en'):
-        g=b.new_page(viewport={'width':1280,'height':860});g.route('**/three.min.js',lambda r:r.abort());g.on('pageerror',lambda x:print('ERR',x) if 'THREE' not in str(x) else 0)
+        g=b.new_page(viewport={'width':1280,'height':860});g.route('**/three.min.js',lambda r:r.abort());g.route('https://commons.wikimedia.org/**',lambda r:r.fulfill(body='<svg xmlns="http://www.w3.org/2000/svg" width="4" height="3"/>',content_type='image/svg+xml'));g.on('pageerror',lambda x:print('ERR',x) if 'THREE' not in str(x) else 0)
         g.add_init_script(f"localStorage.setItem('alt-depth','true');localStorage.setItem('alt-lang','{lang}')")
         g.goto('http://localhost:8141/index.html');g.wait_for_timeout(2500)
-        J=g.evaluate("({c:C.map(x=>x.id),h:Object.keys(HERBS),p:Object.keys(POINTS),s:STAGES.map(x=>'life-'+x.id),u:MAKE.map(x=>x[0]),z:MEALS.map(x=>x[0]),l:LAB.map(x=>x.id)})")
-        jobs=[('v',i,i,i,None) for i in VT]+[('v',i,i,i,'c') for i in J['c']]+[('v',i,i.replace('life-','life/'),i,'s') for i in J['s']]
-        for k,up,d in(('h','herbs','herbs'),('p','points','points'),('u','make','make'),('z','meals','meals'),('l','lab','lab')):jobs+=[(k,i,f'{d}/{i.lower()}',up,{'h':'h','p':'p','u':'r','z':'z','l':'r'}[k]) for i in J[k]]
+        J=g.evaluate("({c:C.map(x=>x.id),h:Object.keys(HERBS),w:Object.keys(WAYS),p:Object.keys(POINTS),s:STAGES.map(x=>'life-'+x.id),u:MAKE.map(x=>x[0]),z:MEALS.map(x=>x[0]),l:LAB.map(x=>x.id)})")
+        jobs=[('v',i,i,i,None) for i in VT]+[('v',i,i,i,'c') for i in J['c']]+[('v',i,i.replace('life-','life/'),i,'s') for i in J['s']]+[('v','h-'+i,'herbs/'+i,'h-'+i,'h') for i in J['h']]+[('v','p-'+i,'points/'+i.lower(),'p-'+i,'p') for i in J['p']]+[('v','g-'+i,'ways/'+i,'g-'+i,'g') for i in J['w']]
+        for k,up,d in(('u','make','make'),('z','meals','meals'),('l','lab','lab')):jobs+=[(k,i,f'{d}/{i.lower()}',up,{'h':'h','p':'p','u':'r','z':'z','l':'r'}[k]) for i in J[k]]
         for k,i,path,route,tk in jobs:
             g.evaluate(f"location.hash='{route}'");g.wait_for_timeout(60)
             o=g.evaluate(JS,[k,i,lang,TX[lang]]);o['tt']=VT[i][lang=='en'] if tk is None else TX[lang][tk].format(o['t']);o['key']=i if k=='v' else f'{k}-{i}';o['g']=tk or 'v';
@@ -74,8 +79,8 @@ try:
 finally: srv.kill()
 PRF=dict(h='herbs',p='points',e='kitchen',d='kitchen',m='kitchen',f='kitchen',l='lab',a='lab',y='practice',t='soul',w='soul',r='soul',k='know',b='rambam',c='map',n='roots',q='roots',v='roots',u='make',z='meals')
 ids={o['key']:p for p,o in R['he'].items()}
-NAV=['feelings','herbs','kitchen','practice','life','map']
-def page(lang,path,t,d,body,crumb):
+NAV=['feelings','herbs','ways','kitchen','practice','life','map']
+def page(lang,path,t,d,body,crumb,rail=''):
     up='../'*(path.count('/')+1+(lang=='en')) if path else ('../' if lang=='en' else '')
     pre=up+('en/' if lang=='en' else '');X=TX[lang];app=up+('?lang=en' if lang=='en' else '')
     def lk(m):
@@ -85,6 +90,8 @@ def page(lang,path,t,d,body,crumb):
         if h in ids:return f'href="{pre}{ids[h]}/"'
         if h[1:2]=='-' and h[0] in PRF:return f'href="{pre}{PRF[h[0]]}/#{h}"'
         return f'href="{app}#{h}"'
+    rail=re.sub(r'href="#([^"]*)"',lk,rail).replace('href="@','href="#');rail=re.sub(r'(src|href)="(body|art|fonts)/',lambda m:f'{m[1]}="{up}{m[2]}/',rail).replace('href="APP#','href="'+app+'#')
+    if rail:rail=f'<aside id="rail" aria-label="{X["whereami"]}">{rail}</aside><button id="railb" aria-controls="rail" aria-expanded="false"><i></i><span>{X["whereami"]}</span></button>'
     body=re.sub(r'href="#([^"]*)"',lk,body);body=body.replace('href="APP#','href="'+app+'#')
     body=re.sub(r'(src|href)="(body|art|fonts)/',lambda m:f'{m[1]}="{up}{m[2]}/',body);body=re.sub(r'url\((["\']?)(art|body)/',lambda m:f'url({m[1]}{up}{m[2]}/',body)
     U=BASE+('en/' if lang=='en' else '')+(path+'/' if path else '');q=path+'/' if path else ''
@@ -106,9 +113,11 @@ def page(lang,path,t,d,body,crumb):
 <body>
 <a class="skip" href="#main">{'דילוג לתוכן' if lang=='he' else 'Skip to content'}</a>
 <header class="bar"><div class="w"><a class="logo" href="{app or './'}" ><img src="{up}art/mark.webp" width="200" height="200" alt="">{X['site']}</a><nav aria-label="{X['all']}">{nav}</nav><a class="lang" lang="{'en' if lang=='he' else 'he'}" href="{oth or './'}">{X['other']}</a></div></header>
+{rail}
 <main id="main"><div id="page">{body}</div>
 <div class="w" style="padding-bottom:60px"><p><a class="btn full" href="{app or './'}{'#'+R[lang][path]['key'] if path in R[lang] else ''}">{X['open']}</a> <a class="btn" href="{pre}guide/">{X['all']}</a></p></div></main>
 <footer><div class="w sec in" style="padding-block:52px"><div><h3>{X['about']}</h3><p class="small">{X['foot']}</p></div><div><h3>{X['emh']}</h3><p class="small">{X['em']}</p></div><div><h3>{X['all']}</h3><p class="small"><a href="{pre}guide/">{X['all']}</a>, <a href="{pre}what/">{R[lang]['what']['t']}</a>, <a href="{pre}method/">{R[lang]['method']['t']}</a></p><p class="small">{X['upd']} {today}</p></div></div></footer>
+{f'<script src="{up}rail.js"></script>' if rail else ''}
 </body></html>'''
     f=O+('en/' if lang=='en' else '')+(path+'/' if path else '');os.makedirs(f,exist_ok=True);open(f+'index.html','w').write(h);return U
 def cut(s,n=155):
@@ -118,10 +127,10 @@ urls=[BASE]
 for lang in('he','en'):
     X=TX[lang];pb=BASE+('en/' if lang=='en' else '')
     for path,o in R[lang].items():
-        par={'h':'herbs','p':'points','z':'meals','s':'life'}.get(o['g']) or (path.split('/')[0] if '/' in path else None)
+        par={'g':'ways','h':'herbs','p':'points','z':'meals','s':'life'}.get(o['g']) or (path.split('/')[0] if '/' in path else None)
         cr=[(X['home'],pb)]+([(R[lang][par]['t'],pb+par+'/')] if par else [])+[(o['t'],pb+path+'/')]
-        urls.append(page(lang,path,o['tt'],cut(o['d']),o['b'],cr))
-    G=[('c',X['feel']),('v',X['worlds']),('h',X['herbs']),('p',X['points']),('s',X['life']),('r',X['make']),('z',X['meals'])]
+        urls.append(page(lang,path,o['tt'],cut(o['d']),o['b'],cr,o['r']))
+    G=[('c',X['feel']),('v',X['worlds']),('h',X['herbs']),('g',X['ways']),('p',X['points']),('s',X['life']),('r',X['make']),('z',X['meals'])]
     lst=''.join(f'<section class="sub" id="{g}"><h2>{n}</h2><div class="tops" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))">'+''.join(f'<a href="#{o["key"]}" style="align-items:center">{o["art"]}<b style="align-self:center;grid-row:1/3">{o["t"]}</b></a>' for o in R[lang].values() if o['g']==g)+'</div></section>' for g,n in G)
     def hub(h1,ld):return f'<div class="ph w"><h1>{h1}</h1><p class="lead">{ld}</p></div><div class="w" style="padding-bottom:60px">{lst}</div>'
     urls.append(page(lang,'guide',X['gt'],X['gd'],hub(X['all'],X['gd']),[(X['home'],pb),(X['all'],pb+'guide/')]))

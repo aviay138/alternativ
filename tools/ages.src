@@ -1,0 +1,388 @@
+@pre | לפני היריון | Before pregnancy | חודשים לפני | The months before
+i: הזרע עוד לא באדמה. מה ששני בני הזוג עושים עכשיו נחשב. | The seed is not in the ground yet. What both partners do now counts.
+now: חומצה פולית: 400 מיקרוגרם ביום, לפחות חודש לפני ועד סוף השבוע ה־12. לפעמים צריך יותר, ושואלים רופא. | Folic acid: 400 micrograms a day, from at least a month before until the end of week 12. Some people need more, so ask a doctor.
+now: לעבור עם רופא או רוקח על כל תרופה, תוסף וצמח, של שניכם. | Go over every medicine, supplement and herb with a doctor or pharmacist, for both of you.
+now: להפסיק לעשן, לוותר על אלכוהול, ולבדוק חיסונים ובדיקות גנטיות. | Stop smoking, skip alcohol, and check vaccines and genetic screening.
+help: להכיר את המחזור | Know the cycle | 3 | הימים הפוריים הם כחמישה ימים לפני הביוץ ויום הביוץ עצמו. קיום יחסים כל יומיים־שלושה לאורך החודש מספיק. | The fertile days are about five days before ovulation and the day itself. Sex every two to three days through the month is enough.
+help: גם הזרע בונה את עצמו | Sperm is being built too | 2 | לוקח לו כשלושה חודשים. פחות עישון, אלכוהול וחום חזק (סאונה, מחשב על הברכיים), יותר תנועה וירקות. | It takes about three months. Less smoking, alcohol and strong heat (sauna, laptop on the lap), more movement and vegetables.
+help: תנועה ומשקל | Movement and weight | 2 | פעילות מתונה עוזרת למחזור סדיר. גם מאמץ קיצוני וגם תת־תזונה יכולים לעצור ביוץ. | Moderate activity supports a regular cycle. Extreme training and under-eating can both stop ovulation.
+help: דיקור בטיפולי פוריות | Acupuncture during fertility treatment | 0 | מחקרים גדולים לא הראו שהוא מעלה את סיכויי הלידה. כמנוחה ותמיכה הוא יכול להיות נעים. | Large studies have not shown that it raises the chance of a birth. As rest and support it can feel good.
+food: צלחת ים תיכונית: קטניות, עלים, דגן מלא, אגוזים ושמן זית. ברזל, יוד ו־B12, בעיקר בתזונה טבעונית, בודקים מראש. | A Mediterranean plate: legumes, leaves, whole grains, nuts and olive oil. Check iron, iodine and B12 ahead of time, especially on a vegan diet.
+move: הליכה, שחייה, יוגה, ופעמיים בשבוע כוח. | Walking, swimming, yoga, and strength twice a week.
+soul: לדבר על איך תיראה המשפחה, מי יעזור ומה מפחיד. מתח לא "מונע היריון", וזו לא אשמתכם. | Talk about what the family will look like, who will help and what is frightening. Stress does not "prevent pregnancy", and it is not your fault.
+trad: בסין מחזקים כליות ודם ומחממים את הבטן. באיורוודה מכינים את "האדמה, המים, הזרע והעונה". | Chinese medicine strengthens Kidneys and blood and warms the belly. Ayurveda prepares "the soil, the water, the seed and the season".
+no: ויטקס (שיח אברהם), דונג קוואי וצמחים "הורמונליים" בלי רופא, ובמיוחד לא יחד עם טיפולי פוריות. | Vitex (chaste tree), dong quai and "hormonal" herbs without a doctor, and above all not alongside fertility treatment.
+no: ויטמין A במינון גבוה, כולל שמן כבד דגים. | High-dose vitamin A, including fish liver oil.
+dr: שנה של ניסיונות, או חצי שנה מעל גיל 35 | A year of trying, or six months over age 35
+dr: מחזור לא סדיר, כאבים חזקים, או מחלה כרונית | Irregular cycles, strong pain, or a chronic illness
+src: tera
+links: stress period insomnia
+
+@preg | היריון | Pregnancy | 40 שבועות | 40 weeks
+i: הזרע השריש. כאן כל צמח ותוסף עוברים קודם דרך הרופאה או המיילדת. | The seed has taken root. Here every herb and supplement goes through your doctor or midwife first.
+now: להתחיל מעקב היריון, ולהמשיך חומצה פולית עד סוף השבוע ה־12. | Begin pregnancy check-ups, and continue folic acid until the end of week 12.
+now: לזוז כמעט כל יום, במאמץ שמאפשר לדבר. | Move almost every day, at an effort that still lets you talk.
+now: מהשבוע ה־28 להירדם על הצד ולא על הגב. | From week 28, fall asleep on your side and not on your back.
+help: בחילה | Nausea | 2 | ארגון הבריאות העולמי מציע ג'ינג'ר, קמומיל, ויטמין B6 או דיקור בתחילת ההיריון, לפי העדפה. בתיאום עם מי שמלווה אתכן. | The World Health Organization suggests ginger, chamomile, vitamin B6 or acupuncture in early pregnancy, by preference. Agree it with whoever is caring for you. | whoanc
+help: כאב גב ואגן | Back and pelvic pain | 2 | תרגול, פיזיותרפיה, חגורת תמיכה או דיקור אצל מי שמוסמך להיריון. | Exercise, physiotherapy, a support belt, or acupuncture with someone trained for pregnancy.
+help: עיסוי פרינאום | Perineal massage | 3 | מהשבוע ה־34 בערך, כמה דקות, כמה פעמים בשבוע. בלידה ראשונה הוא מפחית תפרים וחתך. | From about week 34, a few minutes, several times a week. In a first birth it reduces stitches and cuts. | peri
+help: יוגה ונשימה להיריון | Prenatal yoga and breathing | 2 | שיעור שמותאם להיריון. מפחית מתח ועוזר להתכונן ללידה. | A class made for pregnancy. Lowers stress and helps you prepare for birth.
+help: צרבת ועצירות | Heartburn and constipation | 2 | ארוחות קטנות, לא לשכב אחרי אוכל, סיבים, מים והליכה. | Small meals, no lying down after food, fibre, water and walking.
+food: מגוון, ולא "אוכל לשניים". ברזל, יוד, סידן ו־B12 לפי הבדיקות. מבושל היטב, ירקות שטופים, חלב מפוסטר. מעט קפאין: עד כשתי כוסות קפה קטנות. | Variety, not "eating for two". Iron, iodine, calcium and B12 according to tests. Food cooked well, washed vegetables, pasteurised milk. Little caffeine: up to about two small cups of coffee.
+move: הליכה, מים, יוגה להיריון ותרגול רצפת אגן. לא ספורט מגע, צלילה או סיכון לנפילה. | Walking, water, prenatal yoga and pelvic floor practice. No contact sports, diving or risk of falling.
+soul: היריון יכול להיות גם פחד, עצב או בלבול. לספר על זה לאחות או לרופאה: דיכאון בהיריון נפוץ וניתן לטיפול. | Pregnancy can also be fear, sadness or confusion. Tell a nurse or doctor: depression in pregnancy is common and treatable.
+trad: הרמב"ם מדבר על סדר, מזון קל ונפש שקטה. בהרבה תרבויות שרים לבטן, מושחים אותה בשמן ומתכנסות סביב האישה לפני הלידה. אצל המאיה המיילדת מלווה את האישה חודשים לפני, לא רק ביום הלידה. | Maimonides speaks of order, light food and a quiet spirit. In many cultures people sing to the belly, oil it, and women gather around the mother before birth. Among the Maya the midwife accompanies a woman for months before, not only on the day.
+no: אלכוהול, עישון וקנאביס. סאונה וג'קוזי חם. | Alcohol, smoking and cannabis. Sauna and hot tubs.
+no: נקודות הלחיצה LI4, SP6 ו־GB21, עד שהצוות אומר אחרת. | The pressure points LI4, SP6 and GB21, until your team says otherwise.
+no: היפריקום, קאווה, דונג קוואי, שוש בכמות, שמן קיק ועלי פטל לזירוז, ושמנים אתריים בבליעה. | St. John's wort, kava, dong quai, liquorice in quantity, castor oil or raspberry leaf to bring on labour, and swallowing essential oils.
+dr: דימום, ירידת מים, או צירים סדירים לפני השבוע ה־37 | Bleeding, waters breaking, or regular contractions before week 37
+dr: תנועות העובר פחתו: לא מחכים למחר | The baby is moving less: do not wait until tomorrow
+dr: כאב ראש חזק, הפרעה בראייה, נפיחות פתאומית בפנים, או כאב בבטן העליונה | A strong headache, vision trouble, sudden swelling of the face, or pain in the upper belly
+dr: חום, או גרד חזק בכפות הידיים והרגליים | Fever, or strong itching of palms and soles
+src: whoanc peri tera
+links: nausea back heartburn constipation cramps insomnia
+who: preg
+
+@birth | לידה | Birth | שעות עד יום | Hours to a day
+i: הנבט פורץ. גוף יודע הרבה, וצוות טוב שומר על הדרך. | The sprout breaks through. The body knows a lot, and a good team guards the way.
+now: מישהו שנמצא איתך כל הזמן: בן זוג, חברה או דולה. | Someone with you the whole time: a partner, a friend or a doula.
+now: לזוז ולהישאר זקופה: הליכה, כדור, על שש, השענות. | Move and stay upright: walking, a ball, all fours, leaning.
+now: נשיפה ארוכה ורכה עם כל ציר, לסת וידיים רפויות. | A long soft out-breath with every contraction, jaw and hands loose.
+help: ליווי רציף | Continuous support | 3 | נוכחות של אדם אחד לאורך כל הלידה קשורה לפחות התערבויות ולחוויה טובה יותר. | One person present throughout labour is linked to fewer interventions and a better experience. | whobirth
+help: עיסוי וחום | Massage and warmth | 2 | עיסוי גב תחתון וכריות חום יכולים להקל על הכאב בשלב הפתיחה. הראיות באיכות נמוכה. | Lower back massage and warm packs may ease pain while the cervix opens. The evidence is of low quality. | labmas
+help: מים חמימים | Warm water | 2 | מקלחת או אמבט בשלב הראשון, באישור הצוות. | A shower or bath in the first stage, with the team's approval.
+help: לחיצות ודיקור | Acupressure and acupuncture | 2 | ייתכן שהם מקלים, אבל סקירת קוקריין לא בטוחה בזה. רק בידי מי שמלווה את הלידה. | They may help, but a Cochrane review is not certain. Only in the hands of whoever attends the birth. | labacu
+help: היפנוזה ונשימה | Hypnosis and breathing | 2 | מתרגלים לפני הלידה. עשוי להפחית צורך במשככי כאבים. | Practised before the birth. May reduce the need for pain medicine.
+help: אפידורל ומשככי כאבים | Epidural and pain relief | 3 | יעילים, ואינם כישלון. לידה טובה היא לידה שבה הרגשת בטוחה ושותפה. | Effective, and not a failure. A good birth is one where you felt safe and part of it.
+help: עור לעור | Skin to skin | 3 | הנחת התינוק על החזה מיד אחרי הלידה, גם אחרי קיסרי כשאפשר. מחמם, מרגיע ועוזר להנקה. | Placing the baby on the chest right after birth, after a caesarean too when possible. Warms, calms and helps breastfeeding.
+food: שתייה ואוכל קל בתחילת הלידה, אם הצוות לא ביקש אחרת. | Drinks and light food early in labour, unless the team has asked otherwise.
+move: תנוחות עמידה, כריעה נתמכת, על שש ושכיבה על הצד. מחליפים כל חצי שעה. | Standing, supported squat, all fours and side-lying. Change every half hour.
+soul: לכתוב דף אחד של העדפות, ולהשאיר מקום לשינוי. אחרי לידה קשה מותר לבכות, לשאול ולבקש שיחה על מה שקרה. | Write one page of preferences, and leave room for change. After a hard birth you may cry, ask, and request a talk about what happened.
+trad: מיילדות מסורתיות בעולם משתמשות בחום, שמן, שירה וחבל לתלייה. מה שמשותף לכולן הוא שהאישה לא לבד. אצל הגונה בפנמה שרים ליולדת שיר ארוך שמלווה את התינוק החוצה. | Traditional midwives around the world use warmth, oil, song and a rope to hang from. What they share is that the woman is not alone. Among the Guna of Panama a long song is sung to the woman in labour, guiding the baby out.
+no: זירוז ביתי בשמן קיק, בצמחים או בשמנים. | Bringing on labour at home with castor oil, herbs or oils.
+no: לידת בית בלי מיילדת מוסמכת, בלי תוכנית פינוי, או בהיריון בסיכון. | Home birth without a licensed midwife, without a transfer plan, or in a high-risk pregnancy.
+dr: דימום חזק, מים ירוקים או חומים, חום, או ירידה בתנועות: לבית החולים מיד | Heavy bleeding, green or brown waters, fever, or less movement: go to hospital at once
+dr: חבל הטבור נראה או מורגש: על הברכיים, אגן למעלה, ואמבולנס | The cord can be seen or felt: on your knees, hips up, and call an ambulance
+src: whobirth labmas labacu
+links: anxiety back
+who: preg
+
+@after | אחרי הלידה | After birth | השנה הראשונה כהורים | The first year as parents
+i: שני עלים ראשונים. גם אמא נולדה עכשיו, וגם הורה נוסף. | The first two leaves. A mother has just been born too, and so has another parent.
+now: לישון כשאפשר, ולהגיד כן לכל מי שמביא אוכל. | Sleep whenever you can, and say yes to anyone who brings food.
+now: לשים לב לדימום, לחום ולתפרים, ולהגיע לביקורת. | Watch bleeding, fever and stitches, and go to the check-up.
+now: לשאול כל יום: איך אני באמת? ולומר את זה בקול למישהו. | Ask every day: how am I really? And say it aloud to someone.
+help: רצפת האגן | Pelvic floor | 3 | כיווץ והרפיה כמה פעמים ביום, כשנוח. פיזיותרפיה של רצפת האגן אם יש דליפה, כובד או כאב. | Squeeze and release several times a day, when comfortable. Pelvic floor physiotherapy for leaks, heaviness or pain.
+help: תמיכה בהנקה | Breastfeeding support | 3 | יועצת הנקה מוקדם, לפני שכואב. גם תרכובת היא הזנה טובה ואוהבת. | A lactation consultant early, before it hurts. Formula is good and loving feeding too.
+help: גודש בשד | Breast engorgement | 1 | הנקה לפי דרישה, קומפרס קריר בין הנקות, ועיסוי עדין מאוד. | Feeding on demand, a cool compress between feeds, and very gentle massage.
+help: הליכה עם עגלה | Walking with the pram | 2 | אור, תנועה ואנשים. מתחילים מחמש דקות. | Light, movement and people. Start with five minutes.
+help: טיפול בשיחה | Talking therapy | 3 | טיפול CBT וטיפול בין־אישי עובדים בדיכאון אחרי לידה. יש גם תרופות שמתאימות להנקה. | CBT and interpersonal therapy work for postnatal depression. There are also medicines that suit breastfeeding.
+food: אוכל חם ופשוט שמישהו אחר בישל, הרבה שתייה, ברזל אחרי דימום. בהנקה טבעונית: תוסף B12 הוא חובה, גם בשביל התינוק. | Warm, simple food that someone else cooked, plenty to drink, iron after bleeding. When breastfeeding on a vegan diet, a B12 supplement is a must, for the baby too.
+move: נשימה לבטן, הליכה, ואז חזרה הדרגתית. ריצה וקפיצות רק אחרי כשלושה חודשים ובדיקה. | Belly breathing, walking, then a gradual return. Running and jumping only after about three months and a check.
+soul: בכי ומצב רוח מתחלף בשבועיים הראשונים נפוצים מאוד. אם זה נמשך יותר, או מפחיד, זה לא חולשה ויש טיפול. גם בני ובנות זוג נכנסים לדיכאון. | Crying and changing moods are very common in the first two weeks. If it lasts longer, or frightens you, it is not weakness and there is treatment. Partners get depressed too.
+trad: "החודש הזהב": בסין, בהודו, במרוקו ובאמריקה הלטינית היולדת נחה כארבעים יום, אוכלת חם ולא נשארת לבד. במקסיקו ובגואטמלה מיילדת "סוגרת" את האגן בבד רבוזו. | "The golden month": in China, India, Morocco and Latin America the new mother rests for about forty days, eats warm food and is not left alone. In Mexico and Guatemala a midwife "closes" the hips with a rebozo cloth.
+no: היפריקום, אשווגנדה ותמציות בהנקה בלי בדיקה. מרווה ומנטה בכמות עלולות להפחית חלב. | St. John's wort, ashwagandha and extracts while breastfeeding without checking. Sage and mint in quantity may reduce milk.
+no: להירדם עם התינוק על ספה או כורסה. | Falling asleep with the baby on a sofa or armchair.
+dr: פד שנספג בשעה, חום, או הפרשה עם ריח רע | A pad soaked within an hour, fever, or bad-smelling discharge
+dr: כאב ראש חזק, קוצר נשימה, כאב בחזה, או רגל אחת נפוחה וכואבת | A strong headache, shortness of breath, chest pain, or one swollen painful leg
+dr: מחשבות על פגיעה בעצמך או בתינוק, בלבול או כמעט בלי שינה ובלי עייפות: עזרה עכשיו. ער"ן 1201, או 101 | Thoughts of harming yourself or the baby, confusion, or hardly sleeping without feeling tired: get help now. In Israel ERAN 1201 or 101; elsewhere, your local emergency number
+src: whobirth
+links: lowmood fatigue back insomnia
+
+@baby | תינוקות | Babies | 0 עד שנה | 0 to 1 year
+i: צריך מעט מאוד: חום, חלב, שינה בטוחה ומישהו שעונה. כמעט כל צמח ותוסף כאן הם מיותרים או מסוכנים. | Very little is needed: warmth, milk, safe sleep and someone who answers. Almost every herb and supplement here is unnecessary or dangerous.
+now: לישון על הגב, לבד, על משטח קשיח ושטוח, בחדר של ההורים. בלי שמיכה, כרית, מגן ראש או בובות. | Sleep on the back, alone, on a firm flat surface, in the parents' room. No blanket, pillow, bumper or soft toys.
+now: חום של 38 ומעלה עד גיל שלושה חודשים: לרופא או למיון מיד. | A temperature of 38°C or more under three months of age: doctor or emergency room at once.
+now: בלי דבש, תה, מים או שמנים אתריים. חיסונים בזמן. | No honey, tea, water or essential oils. Vaccines on time.
+help: עור לעור ונשיאה | Skin to skin and carrying | 3 | מרגיע דופק ונשימה. במנשא: פנים גלויות, סנטר לא צמוד לחזה, אפשר לנשק את הראש. | Calms pulse and breathing. In a carrier: face visible, chin off the chest, head close enough to kiss.
+help: שינה בטוחה | Safe sleep | 3 | חדר משותף ומיטה נפרדת, לפחות חצי שנה. נרדם בסלקל או במנשא? מעבירים למיטה. | Shared room and separate bed, for at least six months. Asleep in a car seat or carrier? Move to the cot. | safesleep
+help: זמן בטן | Tummy time | 3 | כשהתינוק ער ואתם לידו, כמה דקות בכל פעם. | When the baby is awake and you are beside them, a few minutes at a time.
+help: עיסוי תינוקות | Baby massage | 2 | מגע איטי בידיים חמימות, שמן צמחי פשוט, ולעצור כשהתינוק מסובב ראש. טוב לקשר, המחקר מוגבל. | Slow touch with warm hands, a plain vegetable oil, and stop when the baby turns away. Good for bonding, limited research.
+help: גזים ובכי של ערב | Colic and evening crying | 2 | נשיאה, נדנוד, רעש שקט, אמבט. פרוביוטיקה מסוג L. reuteri נראית מבטיחה אצל יונקים, רק אחרי רופא. | Carrying, rocking, quiet noise, a bath. The probiotic L. reuteri looks promising in breastfed babies, only after a doctor. | colic
+help: אף סתום ושיעול | Blocked nose and cough | 2 | טיפות מי מלח ושאיבה עדינה לפני אוכל. 10 דקות בחדר מקלחת מלא אדים, מחוץ למים ובלי שמנים. המדריך המלא נמצא בעמוד השיעול, כשבוחרים "תינוק". | Saline drops and gentle suction before feeds. 10 minutes in a steamy bathroom, outside the water and without oils. The full guide is on the cough page, when you choose "Baby". | aapcough
+help: לדבר, לשיר, לקרוא | Talk, sing, read | 3 | מהיום הראשון. זה מזון למוח. | From the first day. It is food for the brain.
+food: חלב אם או תרכובת בלבד עד סביב חצי שנה, ואז טעימות עם ברזל: קטניות טחונות, טופו, דייסה מועשרת. מזונות אלרגניים, כמו בוטנים וטחינה, בצורה חלקה ומוקדם, לפי טיפת חלב. ויטמין D וברזל לפי טיפת חלב. | Breast milk or formula only until around six months, then tastes with iron: mashed legumes, tofu, fortified porridge. Allergenic foods such as peanut and tahini in a smooth form and early, following your baby clinic. Vitamin D and iron as the clinic advises.
+move: רצפה, חופש ומעט כיסאות. | Floor, freedom and few seats.
+soul: תינוק שבוכה לא מפנקים, עונים לו. אם אתם על סף שבירה: להניח במיטה על הגב, לצאת מהחדר לחמש דקות ולהתקשר למישהו. אף פעם לא לטלטל. | You do not spoil a crying baby, you answer. If you are at breaking point: lay the baby on their back in the cot, leave the room for five minutes and call someone. Never shake a baby.
+trad: עיסוי שמן יומי בהודו, חיתול רופף בהרבה תרבויות (רק על הגב, ומפסיקים כשמתחילים להתהפך), ושירי ערש בכל שפה. באנדים נושאים תינוק על הגב בבד ארוג, קרוב לחום ולעבודה. | Daily oil massage in India, loose swaddling in many cultures (only on the back, and stop when rolling begins), and lullabies in every language. In the Andes babies are carried on the back in woven cloth, close to warmth and work.
+no: דבש עד גיל שנה, בגלל בוטוליזם. | Honey under one year, because of botulism.
+no: תה צמחים, גם שומר ואניס. כוכב אניס זוהם בעבר בצמח רעיל. | Herbal tea, fennel and anise included. Star anise has been contaminated with a poisonous plant.
+no: שמנים אתריים, גם לא באדים, משחות מנטול, שרשראות ענבר, וג'ל או כדורים לשיניים. | Essential oils, not even in steam, menthol rubs, amber necklaces, and teething gels or tablets.
+no: מניפולציה בצוואר ובגב, ונקודות לחיצה. | Manipulation of neck or back, and pressure points.
+dr: קשיי נשימה, צבע כחול או אפור, רפיון, או קושי להעיר: אמבולנס | Trouble breathing, blue or grey colour, floppiness, or hard to wake: ambulance
+dr: פחות חיתולים רטובים, הקאה ירוקה, מרפס בולט, או פריחה שלא נעלמת בלחיצה | Fewer wet nappies, green vomit, a bulging soft spot, or a rash that does not fade when pressed
+dr: בכי שונה, חד או בלי הפסקה | A different, sharp or endless cry
+src: safesleep colic kids
+links: 
+who: baby
+
+@tod | פעוטות וגן | Toddlers and preschool | 1 עד 5 | 1 to 5
+i: גבעול ירוק וגמיש. לומדים דרך תנועה, חיקוי ומשחק. | A green, bending stem. They learn through movement, imitation and play.
+now: שעת שינה קבועה עם טקס קצר: אמבטיה, סיפור, שיר. | A fixed bedtime with a short ritual: bath, story, song.
+now: שלוש שעות תנועה ומשחק לאורך היום, ומעט מסך: עד שעה ביום מגיל שנתיים, ולפני כן עדיף בלי. | Three hours of movement and play through the day, and little screen: up to an hour a day from age two, and before that preferably none.
+now: תרופות, שמנים אתריים, חומרי ניקוי וסוללות: גבוה ונעול. | Medicines, essential oils, cleaning products and batteries: high up and locked.
+help: דבש לשיעול | Honey for cough | 3 | מגיל שנה בלבד: חצי כפית לפני השינה. | Only from age one: half a teaspoon before bed. | honey
+help: טקס שינה | Bedtime ritual | 3 | אותו סדר כל ערב. עובד יותר מכל צמח. | The same order every evening. Works better than any herb.
+help: להציע שוב ושוב | Offer again and again | 3 | ילד צריך לפעמים עשר טעימות ויותר עד שהוא אוהב ירק. בלי לחץ ובלי פרס. | A child sometimes needs ten or more tastes before liking a vegetable. No pressure and no prize.
+help: עצירות | Constipation | 2 | שזיף, אגס, קיווי, מים, שרפרף לרגליים וזמן רגוע אחרי ארוחה. | Prune, pear, kiwi, water, a footstool and calm time after a meal.
+help: לנשוף בועות | Blowing bubbles | 1 | נשיפה ארוכה בלי להסביר נשימה. טוב לכעס ולפחד. | A long out-breath without explaining breathing. Good for anger and fear.
+food: צלחת צבעונית של המשפחה. להזהר מחנק: ענבים חתוכים לאורך, בלי אגוזים שלמים, פופקורן וגזר קשה עד גיל 5. | The family's colourful plate. Beware of choking: grapes cut lengthwise, no whole nuts, popcorn or hard carrot until age 5.
+move: חוץ, בוץ, טיפוס וריקוד. | Outdoors, mud, climbing and dancing.
+soul: התקף זעם הוא מוח שעוד גדל. להישאר קרוב, לתת שם לרגש, ולהחזיק גבול בשקט. | A tantrum is a brain still growing. Stay close, name the feeling, and hold the boundary calmly.
+trad: בסין מעסים פעוטות (שיאו־אר טווינא) בתנועות קלות על היד והבטן. נעים, אבל המחקר חלש. | In China toddlers get massage (xiao er tuina) with light strokes on hand and belly. Pleasant, but the research is weak.
+no: תוספים ותמציות של מבוגרים. כדורי ברזל מסוכנים במיוחד. | Adult supplements and extracts. Iron pills are especially dangerous.
+no: מנטול, אקליפטוס וקמפור ליד הפנים, ונרות אוזניים. | Menthol, eucalyptus and camphor near the face, and ear candles.
+no: אדים מסיר חם, בגלל כוויות. | Steam from a hot pot, because of burns.
+dr: נשימה מהירה או מאומצת, סימני התייבשות, או ישנוניות חריגה | Fast or laboured breathing, signs of dehydration, or unusual sleepiness
+dr: חום מעל שלושה ימים, או עורף נוקשה | Fever beyond three days, or a stiff neck
+dr: בלע תרופה, סוללה או מגנט: מיד. המרכז להרעלות 04-7771900 | Swallowed medicine, a battery or a magnet: at once. In Israel, Poison Center 04-7771900; elsewhere, your local poison line
+dr: איבד מילים או מיומנות שכבר הייתה לו | Has lost words or skills they already had
+src: honey kids
+links: 
+who: child
+
+@kid | ילדות וילדים | Children | 6 עד 11 | 6 to 11
+i: העץ הצעיר נמתח. שינה, תנועה, חברים ואוכל אמיתי עושים את רוב העבודה. | The young tree stretches. Sleep, movement, friends and real food do most of the work.
+now: תשע עד שתים־עשרה שעות שינה, בלי מסך בחדר. | Nine to twelve hours of sleep, with no screen in the bedroom.
+now: שעה של תנועה ביום, רצוי בחוץ. | An hour of movement a day, preferably outside.
+now: לאכול יחד כמה פעמים בשבוע, ולהקשיב. | Eat together several times a week, and listen.
+help: כאבי בטן חוזרים | Recurring stomach aches | 2 | קודם רופא. אם הכול תקין: דמיון מודרך, היפנוזה או CBT עוזרים לילדים רבים. | Doctor first. If all is well: guided imagery, hypnosis or CBT help many children.
+help: כאבי ראש | Headaches | 2 | מים, ארוחות, שינה ובדיקת ראייה. נשימה והרפיה ככלי קבוע. | Water, meals, sleep and an eye test. Breathing and relaxation as a regular tool.
+help: יוגה ומיינדפולנס | Yoga and mindfulness | 2 | חמש דקות כמשחק: חתול, עץ, קוברה. | Five minutes as a game: cat, tree, cobra.
+help: טבע | Nature | 2 | זמן בחוץ קשור לקשב ולמצב רוח טובים יותר, ומגן על הראייה. | Time outside is linked to better attention and mood, and protects eyesight.
+help: אומגה 3 לקשב | Omega-3 for attention | 2 | השפעה קטנה אם בכלל, וחלשה מטיפול רגיל. לדבר עם רופא. | A small effect if any, and weaker than standard treatment. Talk to a doctor.
+food: ארוחת בוקר, מים במקום מיץ, ירק בכל ארוחה, קטניות ודגן מלא. לבשל יחד. בתזונה טבעונית: B12 ומעקב. | Breakfast, water instead of juice, a vegetable at every meal, legumes and whole grains. Cook together. On a vegan diet: B12 and follow-up.
+move: משחק חופשי, אופניים, שחייה, ריקוד. לא רק חוגים. | Free play, bicycle, swimming, dance. Not only classes.
+soul: "מה היה הכי קשה היום ומה הכי טוב?" ילד שמשתנה פתאום אולי עובר משהו: חרם, פחד או פגיעה. להאמין לו קודם. | "What was the hardest today, and what was the best?" A child who changes suddenly may be going through something: exclusion, fear or harm. Believe them first.
+trad: הרמב"ם המליץ להרגיל לסדר ולתנועה. ביפן הולכים ליער, ובסקנדינביה משחקים בחוץ בכל מזג אוויר. אצל הבריברי בקוסטה ריקה ילדים לומדים מסיפורי הלילה איך חיים עם היער. | Maimonides advised getting used to order and movement. In Japan people go to the forest, and in Scandinavia children play outside in all weather. Among the Bribri of Costa Rica children learn from night stories how to live with the forest.
+no: מלטונין, צמחי הרגעה וכדורי הרזיה בלי רופא. | Melatonin, calming herbs and slimming pills without a doctor.
+no: דיאטות שמוציאות קבוצות מזון בלי אבחון. | Diets that remove food groups without a diagnosis.
+no: תכשיר "טבעי" במקום חיסון או במקום אנטיביוטיקה שנרשמה. | A "natural" product instead of a vaccine or prescribed antibiotic.
+dr: כאב בטן חזק בצד ימין למטה, או הקאה ירוקה | Strong pain in the lower right belly, or green vomit
+dr: צמא חזק, הרבה פיפי וירידה במשקל: בדיקת סוכר היום | Strong thirst, a lot of urine and weight loss: sugar test today
+dr: כאב ראש שמעיר בלילה או עם הקאות בבוקר | A headache that wakes at night or comes with morning vomiting
+dr: מדבר על כך שהוא לא רוצה לחיות | Says they do not want to live
+src: kids adhd
+links: 
+who: child
+
+@teen | נערות ונערים | Teenagers | 12 עד 17 | 12 to 17
+i: ניצן. הגוף, המוח והזהות נבנים מחדש, בבת אחת. העמוד הזה כתוב גם בשבילכם וגם בשביל ההורים. | A bud. Body, brain and identity are rebuilt, all at once. This page is written for you and for your parents.
+now: שמונה עד עשר שעות שינה. השעון הביולוגי באמת זז מאוחר, אז אור בבוקר ופחות מסך בלילה. | Eight to ten hours of sleep. The body clock really does shift later, so light in the morning and less screen at night.
+now: שעה של תנועה ביום, במשהו שאוהבים. | An hour of movement a day, in something you love.
+now: אדם מבוגר אחד שאפשר לספר לו הכול. | One adult you can tell anything.
+help: ספורט למצב רוח | Sport for mood | 3 | בגיל הזה תנועה קבועה מקלה על דיכאון וחרדה. | At this age regular movement eases depression and anxiety.
+help: טיפול בשיחה | Talking therapy | 3 | טיפול CBT הוא מהיעילים בחרדה ובדיכאון. אפשר להתחיל מהיועצת או מרופא המשפחה. | CBT is among the most effective for anxiety and depression. You can start with the school counsellor or family doctor.
+help: פצעי בגרות | Acne | 3 | שטיפה עדינה, קרם עם בנזואיל פראוקסיד מבית מרקחת, וסבלנות של חודשיים. ג'ל עץ התה (5%) חלש ואיטי יותר. | Gentle washing, a benzoyl peroxide cream from the pharmacy, and two months of patience. Tea tree gel (5%) is weaker and slower.
+help: כאבי מחזור | Period pain | 2 | חום, תנועה ומשכך כאבים לפי העלון. כאב שמשבית מהלימודים מצדיק רופאה. | Heat, movement and a painkiller following the leaflet. Pain that keeps you out of school deserves a doctor.
+help: מיינדפולנס ונשימה | Mindfulness and breathing | 2 | שלוש דקות לפני מבחן. ארבע פנימה, שש החוצה. | Three minutes before an exam. Four in, six out.
+food: לאכול מספיק וסדיר: הגוף בונה עצם ושריר. ברזל וסידן, ובטבעונות גם B12. בלי דיאטות ובלי לספור. | Eat enough and regularly: the body is building bone and muscle. Iron and calcium, and on a vegan diet B12 too. No diets and no counting.
+move: כוח, ריצה, ריקוד, קבוצה. מנוחה היא חלק מהאימון. | Strength, running, dance, a team. Rest is part of training.
+soul: השוואה ברשתות מעייפת את כולם. אם משהו כבד מדי: ער"ן 1201, גם בצ'אט. פגיעה ברשת: מוקד 105. אתם לא צריכים להוכיח שזה "מספיק חמור". | Comparison online tires everyone out. If something is too heavy: in Israel ERAN 1201, by chat too, and 105 for harm online; elsewhere, findahelpline.com. You do not have to prove that it is "serious enough".
+trad: בהרבה תרבויות יש טקס מעבר: מסע, לימוד, אחריות אמיתית וקבלה בקהילה. אפשר ליצור אחד משלכם. | Many cultures have a rite of passage: a journey, learning, real responsibility and welcome by the community. You can create your own.
+no: תוספים לשריר, לחיטוב או להרזיה, ומשקאות אנרגיה. חלקם הכילו חומרים אסורים. | Muscle, toning or slimming supplements, and energy drinks. Some have contained banned substances.
+no: היפריקום עם גלולות או עם תרופה לדיכאון. | St. John's wort with the pill or with an antidepressant.
+no: אידוי, אלכוהול וקנאביס: המוח עוד נבנה. | Vaping, alcohol and cannabis: the brain is still being built.
+dr: כאב פתאומי באשך: מיון מיד, זה עניין של שעות | Sudden testicle pain: emergency room at once, it is a matter of hours
+dr: מחשבות על מוות או על פגיעה בעצמכם: לספר למישהו היום. ער"ן 1201, בסכנה 101 | Thoughts of death or of hurting yourself: tell someone today. In Israel ERAN 1201, in danger 101; elsewhere, findahelpline.com or your emergency number
+dr: היחס לאוכל או לגוף נהיה מפחיד, לכם או למי שאוהב אתכם | Your relationship with food or your body has become frightening, to you or to someone who loves you
+dr: עילפון או כאב בחזה במאמץ | Fainting or chest pain during effort
+src: kids sjw
+links: focus anxiety period insomnia stress
+who: teen
+
+@young | צעירות וצעירים | Young adults | 18 עד 39 | 18 to 39
+i: פריחה. ההרגלים של עכשיו הם הגזע של אחר כך. | Blossom. The habits of now are the trunk of later.
+now: לישון שבע שעות ומעלה, גם כשהכול בוער. | Sleep seven hours or more, even when everything is on fire.
+now: פעמיים בשבוע כוח, ועוד 150 דקות של תנועה. | Strength twice a week, plus 150 minutes of movement.
+now: לבחור רופא או רופאת משפחה לפני שצריך. | Choose a family doctor before you need one.
+help: כוח | Strength | 3 | שריר ועצם נבנים בעיקר עד גיל 30, ומשרתים אתכם עד גיל 80. | Muscle and bone are built mostly up to age 30, and serve you until 80.
+help: טיפול בשיחה | Talking therapy | 3 | הרבה קשיים נפשיים מתחילים בגיל הזה. ככל שפונים מוקדם, קל יותר. | Many mental difficulties begin at this age. The earlier you reach out, the easier it is.
+help: בריאות מינית | Sexual health | 3 | קונדום, בדיקות למחלות מין גם בלי תסמינים, וחיסון HPV. | Condoms, STI tests even without symptoms, and the HPV vaccine.
+help: קהילה וחברים | Community and friends | 2 | אנשים קבועים מגנים על הבריאות. ראו את מפת הקהילות. | Constant people protect health. See the community map.
+food: ללמוד חמש ארוחות פשוטות שאתם מבשלים בעצמכם. קטניות, ירק, דגן, שמן זית. | Learn five simple meals you cook yourself. Legumes, vegetables, grain, olive oil.
+move: לשלב תנועה בדרך: אופניים, מדרגות, הליכה בשיחת טלפון. | Weave movement into the way: bicycle, stairs, walking phone calls.
+soul: מה חשוב לי, ולא מה מצופה ממני? לכתוב שלושה ערכים ולבדוק אם השבוע נראה כמוהם. | What matters to me, and not what is expected of me? Write three values and check whether your week looks like them.
+trad: באיורוודה זו עונת הפיטה: אש, עשייה ותחרות, וצריך גם לקרר. בסין שומרים על הכליות: לא לשרוף את המצבר. | In Ayurveda this is the season of pitta: fire, doing and competition, and it needs cooling too. In China the Kidneys are guarded: do not burn out the battery.
+no: היפריקום יחד עם גלולות: ההגנה מהיריון נחלשת. | St. John's wort together with the pill: protection from pregnancy weakens.
+no: טקסים עם חומרים משני תודעה כשנוטלים תרופה נפשית או כשיש היסטוריה של פסיכוזה. | Ceremonies with mind-altering substances when on psychiatric medication or with a history of psychosis.
+no: "דיטוקס", צומות ארוכים וחוקן קפה. | "Detox", long fasts and coffee enemas.
+dr: גוש חדש בשד, באשך או בצוואר | A new lump in breast, testicle or neck
+dr: שומה שמשתנה, או דימום לא מוסבר | A changing mole, or unexplained bleeding
+dr: עצב, חרדה או שתייה שמנהלים את היום | Sadness, anxiety or drinking that runs the day
+src: sjw
+links: stress anxiety back neck insomnia focus
+
+@mid | אמצע החיים | Midlife | 40 עד 64 | 40 to 64
+i: עץ מלא פרי. ההורמונים משתנים, ההורים מזדקנים, והגוף מבקש תחזוקה. | A tree full of fruit. Hormones shift, parents age, and the body asks for upkeep.
+now: לדעת את המספרים: לחץ דם, סוכר, כולסטרול. | Know your numbers: blood pressure, sugar, cholesterol.
+now: להגיע לבדיקות סקר, כמו מעי גס ושד, לפי הגיל. | Go for screening, such as bowel and breast, by age.
+now: כוח פעמיים בשבוע. מגיל 40 בערך השריר מתחיל לרדת בלי זה. | Strength twice a week. From about 40, muscle starts to drop without it.
+help: גלי חום: היפנוזה ו־CBT | Hot flushes: hypnosis and CBT | 2 | מבין שיטות הגוף והנפש, להיפנוזה יש הראיות הטובות ביותר. CBT מפחית כמה הגלים מפריעים. | Among mind and body methods, hypnosis has the best evidence. CBT lowers how much the flushes bother you. | meno
+help: סויה במזון | Soy in food | 2 | טופו, אדממה וטמפה. השפעה קטנה על גלי חום. | Tofu, edamame and tempeh. A small effect on hot flushes. | meno
+help: קוהוש שחור | Black cohosh | 2 | התוצאות סותרות, ודווחו מקרים נדירים של פגיעה חמורה בכבד. לא בלי רופאה. | Results conflict, and rare cases of severe liver injury have been reported. Not without a doctor. | meno
+help: טיפול הורמונלי | Hormone therapy | 3 | היעיל ביותר לגלי חום. מתאים לרבות, לא לכולן. שיחה אישית עם גינקולוגית. | The most effective for hot flushes. Suits many, not all. A personal talk with a gynaecologist.
+help: תזונה ים תיכונית ותנועה | Mediterranean diet and movement | 3 | מגינות על לב, מוח וסוכר יותר מכל תוסף. | Protect heart, brain and sugar more than any supplement.
+food: סיבים, קטניות, שמן זית, סידן, וחלבון בכל ארוחה. פחות מלח ואלכוהול. | Fibre, legumes, olive oil, calcium, and protein in every meal. Less salt and alcohol.
+move: כוח, הליכה מהירה, ושיווי משקל כבר עכשיו. | Strength, brisk walking, and balance already now.
+soul: אמצע הדרך הוא גם שאלה: מה נשאר לא חי? מי שמטפלים גם בילדים וגם בהורים צריכים שמישהו יחזיק גם אותם. | The middle of the road is also a question: what is still unlived? People caring for both children and parents need someone to hold them too.
+trad: בסין המעבר נקרא "האביב השני": פחות יאנג החוצה, יותר הזנה פנימה. | In China the transition is called "the second spring": less yang outward, more nourishment inward.
+no: הורמונים "ביו־זהים" מרקחת פרטית וזריקות טסטוסטרון בלי בדיקה ומעקב. | Privately mixed "bioidentical" hormones and testosterone injections without tests and follow-up.
+dr: דימום אחרי שנה בלי מחזור | Bleeding after a year without periods
+dr: לחץ בחזה, בלסת או בגב, קוצר נשימה או זיעה קרה: אמבולנס. אצל נשים זה לפעמים בלי כאב חד | Pressure in chest, jaw or back, shortness of breath or cold sweat: ambulance. In women it is sometimes without sharp pain
+dr: נחירות עם הפסקות נשימה | Snoring with pauses in breathing
+src: meno
+links: insomnia fatigue back knee stress
+
+@old | גיל שלישי | Older age | 65 ומעלה | 65 and over
+i: עץ רחב עם שורשים עמוקים. המטרה היא תפקוד, קשר ומשמעות, לא "אנטי־אייג'ינג". | A wide tree with deep roots. The aim is function, connection and meaning, not "anti-ageing".
+now: שיווי משקל כל יום: לעמוד ליד השיש על רגל אחת, לקום מכיסא עשר פעמים. | Balance every day: stand near the counter on one leg, rise from a chair ten times.
+now: פעם בשנה לעבור עם רופא או רוקח על כל התרופות והתוספים. | Once a year go over all medicines and supplements with a doctor or pharmacist.
+now: לפגוש או לשמוע מישהו כל יום. | See or hear someone every day.
+help: תרגול נגד נפילות | Exercise against falls | 3 | תרגילי שיווי משקל וכוח מורידים את שיעור הנפילות בכרבע. | Balance and strength exercises cut the rate of falls by about a quarter. | falls
+help: טאי צ׳י | Tai chi | 2 | עשוי להפחית נפילות בכחמישית, ונעים לעשות בקבוצה. | May cut falls by about a fifth, and is pleasant to do in a group. | falls
+help: שמיעה וראייה | Hearing and sight | 2 | מכשיר שמיעה ומשקפיים מחזירים אנשים לשיחה, ואולי גם שומרים על המוח. | A hearing aid and glasses bring people back into conversation, and may also protect the brain.
+help: גינקו לזיכרון | Ginkgo for memory | 0 | מחקר גדול לא מצא שהוא מונע דמנציה, והוא עלול להגביר דימום. | A large study did not find that it prevents dementia, and it can increase bleeding.
+help: מגע ועיסוי | Touch and massage | 1 | עיסוי ידיים או כפות רגליים בשמן. לחץ קל: העור דק. | Hand or foot massage with oil. Light pressure: the skin is thin.
+food: מספיק חלבון ואנרגיה: קטניות, טופו, אגוזים, מרקים סמיכים. לשתות גם בלי צמא. B12 ו־D לפי בדיקה. | Enough protein and energy: legumes, tofu, nuts, thick soups. Drink even without thirst. B12 and D by blood test.
+move: הליכה, כוח קל, מים, טאי צ׳י. בבית: אור בלילה, בלי שטיחים רופפים, ידית במקלחת. | Walking, light strength, water, tai chi. At home: night light, no loose rugs, a handle in the shower.
+soul: לספר את סיפור החיים, ללמד מישהו, להתנדב. עצב מתמשך בגיל הזה הוא לא "נורמלי" ויש לו טיפול. | Tell your life story, teach someone, volunteer. Lasting sadness at this age is not "normal" and there is treatment.
+trad: באיורוודה זו עונת הוואטה: חום, שמן, שגרה ואוכל רך. הרמב"ם הציע למבוגרים דבש במים חמים בבוקר. אצל עמי אמריקה הזקנים הם הספרייה: באים אליהם לשאול. | In Ayurveda this is the season of vata: warmth, oil, routine and soft food. Maimonides suggested honey in hot water in the morning for older people. Among the peoples of the Americas the elders are the library: people come to them to ask.
+no: ולריאן, קאווה או מלטונין יחד עם כדורי שינה: סכנת נפילה. | Valerian, kava or melatonin together with sleeping pills: danger of falling.
+no: שוש בלחץ דם גבוה. גינקו, ג'ינסנג ושום בתוסף עם מדללי דם. | Liquorice with high blood pressure. Ginkgo, ginseng and garlic supplements with blood thinners.
+no: להתחיל שלושה תוספים בבת אחת. אחד בכל פעם, ובחצי מנה. | Starting three supplements at once. One at a time, at half a dose.
+dr: בלבול פתאומי: זה דחוף, לפעמים זיהום או תרופה | Sudden confusion: this is urgent, sometimes an infection or a medicine
+dr: פנים עקומות, חולשה בצד אחד או דיבור מעורבב: 101 מיד | A drooping face, weakness on one side or slurred speech: ambulance at once (101 in Israel)
+dr: נפילה עם מכה בראש, ובמיוחד עם מדללי דם | A fall with a blow to the head, especially on blood thinners
+dr: ירידה במשקל או בתיאבון בלי סיבה | Loss of weight or appetite with no reason
+src: falls
+links: knee constipation insomnia legs back
+who: old
+
+@end | סוף החיים ואבל | End of life and grief | בכל גיל | At any age
+i: העלה חוזר לאדמה, ולידו זרע. כאן לא מרפאים. מקלים, נוכחים ונפרדים. | The leaf returns to the earth, and beside it a seed. Here nothing is cured. We ease, stay present and say goodbye.
+now: לבקש טיפול פליאטיבי מוקדם. הוא לא אומר לוותר, הוא אומר לא לסבול. | Ask for palliative care early. It does not mean giving up, it means not suffering.
+now: לשאול: מה חשוב לך עכשיו? איפה, עם מי, ומה לא? | Ask: what matters to you now? Where, with whom, and what not?
+now: להיות שם. לא צריך את המילים הנכונות. | Be there. You do not need the right words.
+help: טיפול פליאטיבי | Palliative care | 3 | צוות שמטפל בכאב, בקוצר נשימה, בפחד ובמשפחה. אפשר גם בבית, דרך קופת החולים. | A team that cares for pain, breathlessness, fear and the family. In Israel also at home, through the health fund.
+help: מוזיקה ועיסוי | Music and massage | 2 | בסקירה מ־2024 אלה היו השיטות המשלימות עם הפוטנציאל הטוב ביותר, גם לכאב. | In a 2024 review these were the complementary methods with the best potential, for pain too. | pall
+help: מאוורר קטן לפנים | A small fan on the face | 2 | זרם אוויר קריר על הלחי מקל תחושה של קוצר נשימה. | A cool stream of air on the cheek eases the feeling of breathlessness.
+help: טיפול בפה ובעור | Mouth and skin care | 1 | ספוגית לחה, משחת שפתיים, שינוי תנוחה עדין, כרית מתחת לשוקיים. | A damp sponge, lip balm, a gentle change of position, a cushion under the calves.
+help: הנחיות מקדימות | Advance directives | 3 | בישראל כל אדם מגיל 17 יכול לכתוב מראש איזה טיפול ירצה, ולמנות מיופה כוח. הטופס באתר משרד הבריאות. | In Israel anyone from age 17 can write in advance which care they want, and appoint a proxy, on the Ministry of Health site. Other countries have their own forms. | adv
+food: כשהגוף נסגר התיאבון נעלם. זה טבעי. לא מכריחים: טעימה, קרח, ריח של מאכל אהוב. | When the body is closing, appetite goes. It is natural. No forcing: a taste, ice, the smell of a beloved dish.
+move: להחזיק יד. להתנועע עם הנשימה. למי שנשאר: הליכה איטית כל יום. | Hold a hand. Sway with the breath. For those who remain: a slow walk every day.
+soul: ארבעה משפטים שעוזרים להיפרד: סלחו לי. אני סולח. תודה. אני אוהב אתכם. אבל מגיע בגלים ואין לו לוח זמנים. לילדים אומרים את האמת במילים פשוטות: הוא מת, הגוף שלו הפסיק לפעול. | Four sentences that help a farewell: forgive me. I forgive you. Thank you. I love you. Grief comes in waves and has no timetable. Tell children the truth in simple words: he died, his body stopped working.
+trad: שבעה, שלושים ושנה ביהדות: מעגלים שמחזירים לאט לעולם. במקסיקו מניחים אוכל ופרחים למתים, ובטיבט קוראים לאדם גם אחרי מותו. | Seven days, thirty and a year in Judaism: circles that slowly return a person to the world. In Mexico food and flowers are laid for the dead, and in Tibet people read to a person even after death.
+no: להפסיק משככי כאבים מפחד מהתמכרות. בשלב הזה הקלה היא הטיפול. | Stopping painkillers for fear of addiction. At this stage relief is the treatment.
+no: צמחים ותמציות יחד עם מורפיום ותרופות הרגעה בלי הצוות. | Herbs and extracts together with morphine and sedatives without the team.
+no: מי שמוכר ריפוי בכסף גדול לאנשים מיואשים. | Anyone selling a cure for big money to desperate people.
+dr: כאב, קוצר נשימה או אי־שקט שלא נרגעים: לצוות הפליאטיבי, גם בלילה | Pain, breathlessness or restlessness that will not settle: call the palliative team, at night too
+dr: ימים אחרונים: שינה ארוכה, הפסקות בנשימה וידיים קרות הם חלק מהדרך, ולרוב לא כואבים | Last days: long sleep, pauses in breathing and cold hands are part of the way, and usually not painful
+dr: באבל: אם אחרי חודשים ארוכים אי אפשר לתפקד, או שעולות מחשבות למות, לא נשארים לבד. ער"ן 1201 | In grief: if after many months you cannot function, or thoughts of dying come, do not stay alone. In Israel ERAN 1201; elsewhere, findahelpline.com
+src: pall adv
+links: lowmood insomnia
+
+@women | נשים | Women | לאורך כל החיים | All through life
+i: המחזור הוא סימן חיים, כמו דופק. כאב שמשבית אינו "רגיל", ומגיע לו בירור. | The cycle is a vital sign, like a pulse. Pain that stops you is not "normal", and it deserves to be looked into.
+now: לרשום מחזור שלושה חודשים: ימים, כמות, כאב ומצב רוח. | Track your cycle for three months: days, amount, pain and mood.
+now: בדיקת צוואר הרחם, שד וברזל לפי הגיל. | Cervical, breast and iron checks by age.
+now: רצפת אגן: לכווץ וגם להרפות. | Pelvic floor: squeeze, and also let go.
+help: חמוציות נגד דלקות שתן חוזרות | Cranberry against recurring UTIs | 3 | סקירת קוקריין: מפחיתות הישנות אצל נשים עם דלקות חוזרות. לא מטפלות בדלקת קיימת, ולא הוכח שהן עוזרות בהיריון. | Cochrane review: fewer repeats in women with recurring infections. It does not treat an existing infection, and has not been shown to help in pregnancy. | cran
+help: תסמונת קדם־וסתית | PMS | 2 | תנועה, שינה ו־CBT. ויטקס נבדק במחקרים קטנים, ולא מתאים עם גלולות או בהיריון. | Movement, sleep and CBT. Vitex was tested in small studies, and does not suit the pill or pregnancy.
+help: רצפת אגן | Pelvic floor | 3 | תרגול מודרך של שלושה חודשים מפחית דליפת שתן. | Three months of guided practice reduces leaking of urine.
+help: אנדומטריוזיס | Endometriosis | 2 | חום, תנועה עדינה ופיזיותרפיה מקלים. האבחון והטיפול הם אצל גינקולוגית. | Heat, gentle movement and physiotherapy bring relief. Diagnosis and treatment are with a gynaecologist.
+help: שום, יוגורט או עץ התה בנרתיק | Garlic, yoghurt or tea tree in the vagina | 0 | עלולים לשרוף ולגרות. הנרתיק מנקה את עצמו. פטרייה מטפלים בתכשיר מבית מרקחת. | They can burn and irritate. The vagina cleans itself. Treat thrush with a pharmacy product.
+food: ברזל (קטניות עם לימון), סידן, אומגה 3 מפשתן ואגוזים. | Iron (legumes with lemon), calcium, omega-3 from flax and walnuts.
+move: כוח לעצמות, והתאמה לימי המחזור לפי תחושה ולא לפי כללים. | Strength for bones, adapted to cycle days by feel and not by rules.
+soul: גבולות הם בריאות. אם מישהו פוגע בך או מפחיד אותך: 118, וקו הסיוע לנפגעות תקיפה מינית 1202. | Boundaries are health. If someone hurts or frightens you: in Israel 118, and 1202 for sexual assault; elsewhere, your local helpline.
+trad: בסין הדם הוא השורש של בריאות האישה. במזרח התיכון מרווה ומרמיה, ובאירופה עלי פטל. | In China blood is the root of women's health. In the Middle East it is sage, and in Europe raspberry leaf.
+no: שטיפות פנימיות, "אידוי נרתיקי" וביצי אבן. | Douching, "vaginal steaming" and stone eggs.
+no: גלולות משולבות אם יש מיגרנה עם הילה, בלי לדבר עם רופאה. | Combined pills if you have migraine with aura, without talking to a doctor.
+dr: דימום שמחליף הגנה כל שעה, או דימום אחרי גיל המעבר | Bleeding that soaks protection every hour, or bleeding after menopause
+dr: כאב חד בצד אחד, במיוחד אם ייתכן היריון | Sharp pain on one side, especially if pregnancy is possible
+dr: צריבה בשתן עם חום או כאב מותן | Burning urine with fever or flank pain
+dr: גוש, שקע או הפרשה חדשה בשד | A new lump, dent or discharge in the breast
+src: cran
+links: period migraine fatigue constipation lowmood
+
+@men | גברים | Men | לאורך כל החיים | All through life
+i: גברים מגיעים לרופא מאוחר יותר, ומשלמים על זה. לבדוק מוקדם זה כוח. | Men get to the doctor later, and pay for it. Checking early is strength.
+now: לחץ דם פעם בשנה, ורופא משפחה אחד קבוע. | Blood pressure once a year, and one steady family doctor.
+now: להכיר את האשכים במקלחת, פעם בחודש, מגיל צעיר. | Get to know your testicles in the shower, once a month, from a young age.
+now: חבר אחד שמדברים איתו על מה שבאמת קורה. | One friend you talk to about what is really going on.
+help: דקל ננסי לערמונית | Saw palmetto for the prostate | 0 | סקירת קוקריין מ־2023: הבדל קטן עד אפסי לעומת פלצבו. | Cochrane review from 2023: little to no difference compared with placebo. | saw
+help: ערמונית והשתנה בלילה | Prostate and night-time urination | 2 | פחות שתייה, קפה ואלכוהול בערב, להתרוקן פעמיים, ובדיקה אצל רופא. | Less drink, coffee and alcohol in the evening, empty twice, and a check with a doctor.
+help: זקפה | Erections | 3 | פעילות אירובית משפרת. קושי חדש הוא לפעמים סימן מוקדם מהלב, אז בודקים לחץ דם, סוכר וכולסטרול. | Aerobic exercise improves them. New difficulty is sometimes an early sign from the heart, so check blood pressure, sugar and cholesterol.
+help: רצפת אגן | Pelvic floor | 2 | גם לגברים: עוזרת לדליפה, לזקפה ואחרי ניתוח ערמונית. | For men too: helps with leaks, erections and after prostate surgery.
+help: כעס, עבודה ושתיקה | Anger, work and silence | 3 | דיכאון אצל גברים נראה לפעמים כמו רוגז, סיכונים או שתייה. טיפול בשיחה ותנועה עובדים. | Depression in men sometimes looks like irritability, risks or drinking. Talking therapy and movement work.
+food: פחות בשר מעובד ומלח, יותר קטניות, עגבניות מבושלות, אגוזים ושמן זית. | Less processed meat and salt, more legumes, cooked tomatoes, nuts and olive oil.
+move: כוח, לב־ריאה, וגמישות של ירך וגב שרבים מדלגים עליה. | Strength, cardio, and the hip and back flexibility that many skip.
+soul: מעגל גברים, מוזיקה יחד, הליכה עם חבר. לשאול פעמיים: "ומה באמת?" | A men's circle, music together, a walk with a friend. Ask twice: "and really?"
+trad: הרמב"ם הזהיר מהגזמה בכל דבר, גם במין ובמאמץ. באיורוודה ובסין שומרים על "התמצית" בעזרת שינה ומידה. | Maimonides warned against excess in everything, sex and exertion included. Ayurveda and China guard the "essence" with sleep and measure.
+no: "ויאגרה טבעית" מהאינטרנט: נמצאו בה תרופות חבויות, מסוכנות עם ניטרטים ללב. | "Natural Viagra" from the internet: hidden drugs have been found in it, dangerous with heart nitrates.
+no: טסטוסטרון ותוספי שריר בלי בדיקות. הם גם פוגעים בפוריות. | Testosterone and muscle supplements without tests. They also harm fertility.
+dr: כאב פתאומי באשך, או זקפה כואבת מעל ארבע שעות: מיון | Sudden testicle pain, or a painful erection beyond four hours: emergency room
+dr: גוש באשך, דם בשתן, או חוסר יכולת להשתין | A lump in the testicle, blood in urine, or being unable to urinate
+dr: לחץ בחזה או קוצר נשימה: אמבולנס | Chest pressure or shortness of breath: ambulance
+src: saw
+links: back stress insomnia lowmood
+
+%SRC
+whoanc | ארגון הבריאות העולמי: בחילה בהיריון | WHO: nausea in pregnancy | https://bigg-rec.bvsalud.org/en/recommendations/65aec23ee7dcddeea27901409912d21bc275cf9c
+whobirth | ארגון הבריאות העולמי: חוויית לידה חיובית | WHO: a positive childbirth experience | https://www.who.int/publications-detail/9789241550215
+peri | קוקריין: עיסוי פרינאום | Cochrane: perineal massage | https://www.cochrane.org/CD005123/antenatal-perineal-massage-for-reducing-perineal-trauma
+labmas | קוקריין: עיסוי וחום בלידה | Cochrane: massage and warmth in labour | https://www.cochrane.org/evidence/CD009290_massage-reflexology-and-other-manual-methods-pain-management-labour
+labacu | קוקריין: דיקור ולחיצות בלידה | Cochrane: acupuncture and acupressure in labour | https://pubmed.ncbi.nlm.nih.gov/32032444/
+tera | המרכז הטרטולוגי: תרופות וצמחים בהיריון ובהנקה | Israeli Teratology Service: medicines in pregnancy and breastfeeding | https://www.gov.il/en/service/israeli-teratology-information-service-pregnancy-and-nursing
+safesleep | האקדמיה האמריקאית לרפואת ילדים: שינה בטוחה | American Academy of Pediatrics: safe sleep | https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx
+colic | סקירה: רפואה משלימה וקוליק | Review: complementary medicine and colic | https://pmc.ncbi.nlm.nih.gov/articles/PMC6844054
+kids | NCCIH: תוספים לילדים ולנוער | NCCIH: supplements for children and teens | https://nccih.nih.gov/health/tips/things-to-know-about-safety-of-dietary-supplements-for-children-and-teens
+meno | NCCIH: תסמיני גיל המעבר | NCCIH: menopause symptoms | https://www.nccih.nih.gov/health/menopausal-symptoms-in-depth
+cran | קוקריין 2023: חמוציות ודלקת בדרכי השתן | Cochrane 2023: cranberry and urinary infections | https://www.cochrane.org/evidence/cd001321_cranberries-preventing-urinary-tract-infections
+saw | קוקריין 2023: דקל ננסי | Cochrane 2023: saw palmetto | https://www.cochrane.org/evidence/CD001423
+falls | קוקריין: תרגול למניעת נפילות | Cochrane: exercise to prevent falls | https://www.cochrane.org/evidence/CD012424
+pall | סקירה 2024: מוזיקה, ריח ועיסוי בטיפול פליאטיבי | Review 2024: music, scent and massage in palliative care | https://boris-portal.unibe.ch/handle/20.500.12422/179764
+adv | משרד הבריאות: הנחיות רפואיות מקדימות | Israel Ministry of Health: advance directives | https://www.gov.il/he/service/dying-patient-request
+
+%WHO
+adult | מבוגר | Adult | - | -
+preg | היריון | Pregnant | בהיריון ובהנקה כל צמח, תוסף ותמצית עוברים קודם דרך רופאה, מיילדת או רוקח. מה שמתנגש מסומן באדום. נשימה, מנוחה, חום עדין ותנועה הם ההתחלה. | In pregnancy and breastfeeding every herb, supplement and extract goes through a doctor, midwife or pharmacist first. Clashes are marked in red. Breathing, rest, gentle warmth and movement come first.
+baby | תינוק | Baby | העצות בעמוד הזה נכתבו למבוגרים, ולכן הן מוסתרות כאן. לתינוק לא נותנים צמחים, דבש, שמנים אתריים או לחיצות. חום של 38 ומעלה עד גיל שלושה חודשים: לרופא או למיון מיד. | The advice on this page was written for adults, so it is hidden here. Babies get no herbs, honey, essential oils or acupressure. A temperature of 38°C or more under three months: doctor or emergency room at once.
+child | ילד | Child | העצות למבוגרים מוסתרות. לילדים מתחילים ממנוחה, נוזלים, חום ואהבה. צמחים ותוספים רק אחרי רופא ילדים. | The adult advice is hidden. With children start from rest, fluids, warmth and love. Herbs and supplements only after a paediatrician.
+teen | נוער | Teen | רוב מה שכאן מתאים גם לכם: שינה, תנועה, נשימה וחום. צמחים, תמציות ותוספים רק אחרי רופא או רוקח. | Most of what is here suits you too: sleep, movement, breathing and warmth. Herbs, extracts and supplements only after a doctor or pharmacist.
+old | 65+ | 65+ | אותם כלים, לאט יותר. בודקים התנגשות עם תרופות, קמים לאט, ופונים לרופא מוקדם יותר: בגיל הזה תסמין קטן יכול להיות סימן גדול. | The same tools, more slowly. Check for clashes with medicines, rise slowly, and see a doctor sooner: at this age a small symptom can be a big sign.
+
+%BABY
+cough | להחזיק זקוף, מי מלח לאף, חלב לעיתים קרובות. בלי דבש ובלי סירופ. נשימה מהירה, שקעים בצלעות או שיעול עד הקאה: היום לרופא. | Hold upright, saline for the nose, milk often. No honey and no syrup. Fast breathing, ribs drawing in, or coughing until vomiting: doctor today.
+cold | טיפות מי מלח ושאיבה עדינה לפני אוכל, הרבה חיבוק וחלב. | Saline drops and gentle suction before feeds, lots of holding and milk.
+throat | תינוק שמסרב לאכול או מרייר יותר מהרגיל צריך רופא היום. | A baby who refuses to feed or drools more than usual needs a doctor today.
+constipation | יונקים יכולים כמה ימים בלי יציאה, אם היא רכה. להניע רגליים כמו אופניים. צואה קשה, דם או בטן נפוחה: לרופא. | Breastfed babies can go several days without a stool, if it is soft. Move the legs like a bicycle. Hard stool, blood or a swollen belly: doctor.
+bloating | גרפס, נשיאה, בטן על האמה. להימנע ממי גריפ ומתה. | Burping, carrying, belly along your forearm. Avoid gripe water and tea.
+heartburn | פליטות נפוצות ולרוב עוברות עד גיל שנה. להחזיק זקוף אחרי אוכל, ועדיין לישון על הגב ובשטוח. פליטה בקשת או לא עולה במשקל: לרופא. | Spitting up is common and usually passes by one year. Hold upright after feeds, and still sleep flat on the back. Vomiting in an arc or not gaining weight: doctor.
+nausea | הקאות חוזרות מייבשות תינוק מהר. פחות חיתולים רטובים או הקאה ירוקה: מיון. | Repeated vomiting dries a baby out fast. Fewer wet nappies or green vomit: emergency room.
+skin | אמבט קצר ופושר וקרם בלי בושם. בלי שמן זית ובלי שמנים אתריים. | A short lukewarm bath and fragrance-free cream. No olive oil and no essential oils.
+allergy | פריחה, נפיחות או הקאה אחרי מזון חדש: רופא. קושי לנשום: אמבולנס. | Rash, swelling or vomiting after a new food: doctor. Trouble breathing: ambulance.
+insomnia | יקיצות בלילה הן טבעיות. אור ביום, חושך בלילה, ושינה בטוחה תמיד. בלי תרופה ובלי צמח. | Waking at night is natural. Light by day, dark by night, and safe sleep always. No medicine and no herb.
+eyes | הפרשה מהעין: לנגב במים מורתחים שהתקררו, מבפנים החוצה, ולהראות לרופא. | Discharge from the eye: wipe with boiled, cooled water from the inside out, and show a doctor.
+
+%CHILD
+cough | מגיל שנה: דבש לפני השינה. נוזלים ואוויר לח. בלי סירופ לשיעול בלי רופא. | From age one: honey before bed. Fluids and moist air. No cough syrup without a doctor.
+cold | מי מלח לאף, מרק, מנוחה. בלי משחות מנטול על הפנים. | Saline for the nose, soup, rest. No menthol rubs on the face.
+throat | משקה פושר, ארטיק, ודבש מגיל שנה. מגיל שיודעים לגרגר: מי מלח. חום עם כאב גרון: לבדוק סטרפטוקוק. | A lukewarm drink, an ice lolly, and honey from age one. Once they can gargle: salt water. Fever with a sore throat: check for strep.
+headache | מים, אוכל, חדר שקט ומנוחה. אם זה חוזר, בדיקת ראייה ורופא. | Water, food, a quiet room and rest. If it returns, an eye test and a doctor.
+migraine | חדר חשוך ושינה עובדים היטב אצל ילדים. אבחנה אצל רופא. | A dark room and sleep work well in children. Diagnosis with a doctor.
+nausea | לגימות קטנות כל כמה דקות. תמיסת מלחים מבית מרקחת בהקאות ובשלשול. | Small sips every few minutes. Pharmacy rehydration solution for vomiting and diarrhoea.
+bloating | לאכול לאט, פחות מיץ ומוגזים, ותנועה. | Eat slowly, less juice and fizzy drinks, and movement.
+ibs | קודם רופא. אם הכול תקין: בקבוק חמים, נשימה לבטן ודמיון מודרך. | Doctor first. If all is well: a warm bottle, belly breathing and guided imagery.
+constipation | שזיפים, אגס, מים, שרפרף וזמן קבוע אחרי ארוחה. אם נמשך או כואב, רופא: יש טיפול בטוח לילדים. | Prunes, pear, water, a footstool and a fixed time after a meal. If it lasts or hurts, doctor: there is safe treatment for children.
+skin | קרם סמיך פעמיים ביום, אמבט קצר, כותנה וציפורניים קצרות. | Thick cream twice a day, a short bath, cotton and short nails.
+allergy | מי מלח לאף, מקלחת בערב וחלון סגור בימי רוח. | Saline for the nose, an evening shower and closed windows on windy days.
+insomnia | אותה שעה, אותו סדר, אותו סיפור. בלי מסך שעה לפני, ובלי מלטונין בלי רופא. | Same hour, same order, same story. No screen for an hour before, and no melatonin without a doctor.
+anxiety | לשבת קרוב, לנשוף יחד על נר דמיוני, ולתת לפחד שם וצורה. חרדה שמונעת בית ספר או חברים: טיפול CBT לילדים. | Sit close, blow together on an imaginary candle, and give the fear a name and a shape. Anxiety that blocks school or friends: CBT for children.
+stress | משחק, חוץ, חיבוק ופחות חוגים. | Play, outdoors, hugs and fewer classes.
+lowmood | ילד עצוב או רוגז רוב הימים במשך שבועיים צריך רופא או פסיכולוג ילדים. אם הוא מדבר על מוות, לא משאירים אותו לבד. | A child who is sad or irritable most days for two weeks needs a doctor or child psychologist. If they talk about death, do not leave them alone.
+focus | שינה, תנועה לפני שיעורים, משימות קצרות וסדר גלוי על הקיר. אם זה קיים בבית ובכיתה, אבחון. | Sleep, movement before homework, short tasks and a visible plan on the wall. If it shows at home and in class, get assessed.
+fatigue | שינה, ארוחת בוקר ובדיקת ברזל אם זה נמשך. | Sleep, breakfast and an iron test if it lasts.
+eyes | לצאת החוצה כל יום ולהרחיק את המסך. בדיקת ראייה פעם בשנה־שנתיים. | Go outside every day and move the screen away. An eye test every year or two.
+cramps | כאבי גדילה בערב: עיסוי, חום ומתיחה. צליעה, חום או כאב ברגל אחת בלבד: רופא. | Growing pains in the evening: massage, warmth and stretching. A limp, fever or pain in only one leg: doctor.
+legs | כאבי גדילה בערב: עיסוי, חום ומתיחה. צליעה, חום או כאב ברגל אחת בלבד: רופא. | Growing pains in the evening: massage, warmth and stretching. A limp, fever or pain in only one leg: doctor.
