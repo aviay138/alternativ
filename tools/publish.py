@@ -65,7 +65,7 @@ try:
   with P() as p:
     b=p.chromium.launch()
     for lang in('he','en'):
-        g=b.new_page(viewport={'width':1280,'height':860});g.route('**/three.min.js',lambda r:r.abort());g.route('https://commons.wikimedia.org/**',lambda r:r.fulfill(body='<svg xmlns="http://www.w3.org/2000/svg" width="4" height="3"/>',content_type='image/svg+xml'));g.on('pageerror',lambda x:print('ERR',x) if 'THREE' not in str(x) else 0)
+        g=b.new_page(viewport={'width':1280,'height':860});g.route('**/three.min.js',lambda r:r.abort());g.route('https://upload.wikimedia.org/**',lambda r:r.fulfill(body='<svg xmlns="http://www.w3.org/2000/svg" width="4" height="3"/>',content_type='image/svg+xml'));g.on('pageerror',lambda x:print('ERR',x) if 'THREE' not in str(x) else 0)
         g.add_init_script(f"localStorage.setItem('alt-depth','true');localStorage.setItem('alt-lang','{lang}')")
         g.goto('http://localhost:8141/index.html');g.wait_for_timeout(2500)
         J=g.evaluate("({c:C.map(x=>x.id),h:Object.keys(HERBS),w:Object.keys(WAYS),p:Object.keys(POINTS),s:STAGES.map(x=>'life-'+x.id),u:MAKE.map(x=>x[0]),z:MEALS.map(x=>x[0]),l:LAB.map(x=>x.id)})")

@@ -1,5 +1,6 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
-import json
+import json,hashlib
+SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1}  # מקור צר מ־960: 1 = להשתמש במקור
 P='''h-chamomile|Kamomillasaunio (Matricaria recutita).JPG|kallerna|CC BY-SA 3.0
 h-lemonbalm|Lemon balm plant.jpg|Amitchell125|CC BY-SA 4.0
 h-lavender|Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg|Wilfredo Rodríguez|CC0
@@ -76,5 +77,5 @@ D={}
 for l in P.split('\n'):
     k,f,a,c=l.split('|')
     if k=='g-kapha':continue
-    D[k]=[f]+([a,c] if c else [])
-open('/home/claude/site/photos.js','w').write("// תצלומים וציורים בוטניים מוויקישיתוף: [קובץ, צלם, רישיון]. ציור בוטני (b-) הוא מאטלס קהלר, 1887, נחלת הכלל. נבנה מ־i18n/photos.py\nconst PH="+json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('],"','],\n"')+";\n");print(len(D))
+    m=hashlib.md5(f.replace(' ','_').encode()).hexdigest();D[k]=[f,a,c,m[0]+'/'+m[:2]]+([1] if k in SMALL else [])
+open('/home/claude/site/photos.js','w').write("// תצלומים וציורים בוטניים מוויקישיתוף: [קובץ, צלם, רישיון, תיקייה, 1 אם המקור קטן]. ציור בוטני (b-) הוא מאטלס קהלר, 1887, נחלת הכלל. נבנה מ־i18n/photos.py\nconst PH="+json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('],"','],\n"')+";\n");print(len(D))
