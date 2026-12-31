@@ -91,6 +91,7 @@ def page(lang,path,t,d,body,crumb,rail=''):
         if h=='home':return f'href="{pre or "./"}"'
         if h=='feelings':return f'href="{pre}guide/#c"'
         if h in ids:return f'href="{pre}{ids[h]}/"'
+        if '/' in h and h.split('/')[0] in ids:return f'href="{pre}{ids[h.split("/")[0]]}/#{h}"'
         if h[:2]=='x-':return f'href="{pre}heal/{h[2:]}/"'
         if h[1:2]=='-' and h[0] in PRF:return f'href="{pre}{PRF[h[0]]}/#{h}"'
         return f'href="{app}#{h}"'
