@@ -2049,6 +2049,671 @@
 "להיות מטפל, ולבחור מטפל",
 "Being and choosing a practitioner"
 ],
+"kit-fruit": [
+"kitchen/all-fruit",
+"פירות",
+"Fruit"
+],
+"kit-veg": [
+"kitchen/all-veg",
+"ירקות",
+"Vegetables"
+],
+"kit-leaf": [
+"kitchen/all-leaf",
+"עלים ועשבי תיבול",
+"Leaves and fresh herbs"
+],
+"kit-grain": [
+"kitchen/all-grain",
+"דגנים",
+"Grains"
+],
+"kit-nut": [
+"kitchen/all-nut",
+"אגוזים וזרעים",
+"Nuts and seeds"
+],
+"kit-legume": [
+"kitchen/all-legume",
+"קטניות",
+"Legumes"
+],
+"kit-fungi": [
+"kitchen/all-fungi",
+"פטריות ואצות",
+"Mushrooms and seaweed"
+],
+"kit-oil": [
+"kitchen/all-oil",
+"שמנים וחומץ",
+"Oils and vinegar"
+],
+"kit-soy": [
+"kitchen/all-soy",
+"סויה ומותססים",
+"Soy and ferments"
+],
+"kit-base": [
+"kitchen/all-base",
+"בסיס למזווה",
+"Pantry basics"
+],
+"kit-tool": [
+"kitchen/all-tool",
+"כלים למטבח",
+"Kitchen tools"
+],
+"kit-spice": [
+"kitchen/all-spice",
+"תבלינים",
+"Spices"
+],
+"o-tomato": [
+"kitchen/tomato",
+"עגבנייה",
+"Tomato"
+],
+"o-cucumber": [
+"kitchen/cucumber",
+"מלפפון",
+"Cucumber"
+],
+"o-pepper": [
+"kitchen/pepper",
+"פלפל מתוק",
+"Sweet pepper"
+],
+"o-eggplant": [
+"kitchen/eggplant",
+"חציל",
+"Aubergine"
+],
+"o-zucchini": [
+"kitchen/zucchini",
+"קישוא",
+"Courgette"
+],
+"o-pumpkin": [
+"kitchen/pumpkin",
+"דלעת",
+"Pumpkin"
+],
+"o-potato": [
+"kitchen/potato",
+"תפוח אדמה",
+"Potato"
+],
+"o-sweetpotato": [
+"kitchen/sweetpotato",
+"בטטה",
+"Sweet potato"
+],
+"o-cauliflower": [
+"kitchen/cauliflower",
+"כרובית",
+"Cauliflower"
+],
+"o-broccoli": [
+"kitchen/broccoli",
+"ברוקולי",
+"Broccoli"
+],
+"o-cabbage": [
+"kitchen/cabbage",
+"כרוב",
+"Cabbage"
+],
+"o-kohlrabi": [
+"kitchen/kohlrabi",
+"קולורבי",
+"Kohlrabi"
+],
+"o-radish": [
+"kitchen/radish",
+"צנון וצנונית",
+"Radish"
+],
+"o-celery": [
+"kitchen/celery",
+"סלרי",
+"Celery"
+],
+"o-sunchoke": [
+"kitchen/sunchoke",
+"ארטישוק ירושלמי",
+"Jerusalem artichoke"
+],
+"o-asparagus": [
+"kitchen/asparagus",
+"אספרגוס",
+"Asparagus"
+],
+"o-okra": [
+"kitchen/okra",
+"במיה",
+"Okra"
+],
+"o-corn": [
+"kitchen/corn",
+"תירס",
+"Sweetcorn"
+],
+"o-greenbeans": [
+"kitchen/greenbeans",
+"שעועית ירוקה",
+"Green beans"
+],
+"o-leek": [
+"kitchen/leek",
+"כרישה",
+"Leek"
+],
+"o-brussels": [
+"kitchen/brussels",
+"כרוב ניצנים",
+"Brussels sprouts"
+],
+"o-spinach": [
+"kitchen/spinach",
+"תרד",
+"Spinach"
+],
+"o-kale": [
+"kitchen/kale",
+"קייל",
+"Kale"
+],
+"o-chard": [
+"kitchen/chard",
+"מנגולד",
+"Chard"
+],
+"o-lettuce": [
+"kitchen/lettuce",
+"חסה",
+"Lettuce"
+],
+"o-arugula": [
+"kitchen/arugula",
+"רוקט",
+"Rocket"
+],
+"o-sproutsf": [
+"kitchen/sproutsf",
+"נבטים",
+"Sprouts"
+],
+"o-apple": [
+"kitchen/apple",
+"תפוח",
+"Apple"
+],
+"o-pear": [
+"kitchen/pear",
+"אגס",
+"Pear"
+],
+"o-orange": [
+"kitchen/orange",
+"תפוז",
+"Orange"
+],
+"o-clementine": [
+"kitchen/clementine",
+"קלמנטינה",
+"Clementine"
+],
+"o-grapefruit": [
+"kitchen/grapefruit",
+"אשכולית",
+"Grapefruit"
+],
+"o-strawberry": [
+"kitchen/strawberry",
+"תות שדה",
+"Strawberry"
+],
+"o-blueberry": [
+"kitchen/blueberry",
+"אוכמניות",
+"Blueberry"
+],
+"o-raspberry": [
+"kitchen/raspberry",
+"פטל",
+"Raspberry"
+],
+"o-peach": [
+"kitchen/peach",
+"אפרסק",
+"Peach"
+],
+"o-apricot": [
+"kitchen/apricot",
+"משמש",
+"Apricot"
+],
+"o-persimmon": [
+"kitchen/persimmon",
+"אפרסמון",
+"Persimmon"
+],
+"o-mango": [
+"kitchen/mango",
+"מנגו",
+"Mango"
+],
+"o-watermelon": [
+"kitchen/watermelon",
+"אבטיח",
+"Watermelon"
+],
+"o-melon": [
+"kitchen/melon",
+"מלון",
+"Melon"
+],
+"o-avocado": [
+"kitchen/avocado",
+"אבוקדו",
+"Avocado"
+],
+"o-passionfruit": [
+"kitchen/passionfruit",
+"פסיפלורה",
+"Passion fruit"
+],
+"o-dragonfruit": [
+"kitchen/dragonfruit",
+"פיטאיה",
+"Dragon fruit"
+],
+"o-loquat": [
+"kitchen/loquat",
+"שסק",
+"Loquat"
+],
+"o-lychee": [
+"kitchen/lychee",
+"ליצ׳י",
+"Lychee"
+],
+"o-coconut": [
+"kitchen/coconut",
+"קוקוס",
+"Coconut"
+],
+"o-olive": [
+"kitchen/olive",
+"זיתים",
+"Olives"
+],
+"o-raisin": [
+"kitchen/raisin",
+"צימוקים",
+"Raisins"
+],
+"o-lentil": [
+"kitchen/lentil",
+"עדשים",
+"Lentils"
+],
+"o-chickpea": [
+"kitchen/chickpea",
+"חומוס",
+"Chickpeas"
+],
+"o-blackbean": [
+"kitchen/blackbean",
+"שעועית שחורה",
+"Black beans"
+],
+"o-whitebean": [
+"kitchen/whitebean",
+"שעועית לבנה",
+"White beans"
+],
+"o-fava": [
+"kitchen/fava",
+"פול",
+"Fava beans"
+],
+"o-pea": [
+"kitchen/pea",
+"אפונה",
+"Peas"
+],
+"o-mung": [
+"kitchen/mung",
+"שעועית מש",
+"Mung beans"
+],
+"o-soybean": [
+"kitchen/soybean",
+"סויה ואדממה",
+"Soybeans and edamame"
+],
+"o-lupin": [
+"kitchen/lupin",
+"תורמוס",
+"Lupin beans"
+],
+"o-cowpea": [
+"kitchen/cowpea",
+"לוביה",
+"Black-eyed peas"
+],
+"o-brownrice": [
+"kitchen/brownrice",
+"אורז מלא",
+"Brown rice"
+],
+"o-bulgur": [
+"kitchen/bulgur",
+"בורגול",
+"Bulgur"
+],
+"o-freekeh": [
+"kitchen/freekeh",
+"פריקה",
+"Freekeh"
+],
+"o-barley": [
+"kitchen/barley",
+"שעורה וגריסים",
+"Barley"
+],
+"o-quinoa": [
+"kitchen/quinoa",
+"קינואה",
+"Quinoa"
+],
+"o-buckwheat": [
+"kitchen/buckwheat",
+"כוסמת",
+"Buckwheat"
+],
+"o-teff": [
+"kitchen/teff",
+"טף",
+"Teff"
+],
+"o-millet": [
+"kitchen/millet",
+"דוחן",
+"Millet"
+],
+"o-spelt": [
+"kitchen/spelt",
+"כוסמין",
+"Spelt"
+],
+"o-rye": [
+"kitchen/rye",
+"שיפון",
+"Rye"
+],
+"o-amaranth": [
+"kitchen/amaranth",
+"אמרנט",
+"Amaranth"
+],
+"o-almond": [
+"kitchen/almond",
+"שקדים",
+"Almonds"
+],
+"o-cashew": [
+"kitchen/cashew",
+"קשיו",
+"Cashews"
+],
+"o-pistachio": [
+"kitchen/pistachio",
+"פיסטוק",
+"Pistachios"
+],
+"o-hazelnut": [
+"kitchen/hazelnut",
+"אגוזי לוז",
+"Hazelnuts"
+],
+"o-pecan": [
+"kitchen/pecan",
+"פקאן",
+"Pecans"
+],
+"o-brazilnut": [
+"kitchen/brazilnut",
+"אגוז ברזיל",
+"Brazil nuts"
+],
+"o-macadamia": [
+"kitchen/macadamia",
+"מקדמיה",
+"Macadamias"
+],
+"o-peanut": [
+"kitchen/peanut",
+"בוטנים",
+"Peanuts"
+],
+"o-pinenut": [
+"kitchen/pinenut",
+"צנוברים",
+"Pine nuts"
+],
+"o-chestnutf": [
+"kitchen/chestnutf",
+"ערמונים",
+"Sweet chestnuts"
+],
+"o-sunflower": [
+"kitchen/sunflower",
+"גרעיני חמנייה",
+"Sunflower seeds"
+],
+"o-chia": [
+"kitchen/chia",
+"צ׳יה",
+"Chia"
+],
+"o-hemp": [
+"kitchen/hemp",
+"זרעי המפ",
+"Hemp seeds"
+],
+"o-poppy": [
+"kitchen/poppy",
+"פרג",
+"Poppy seeds"
+],
+"o-champignon": [
+"kitchen/champignon",
+"שמפיניון ופורטובלו",
+"Button and portobello mushrooms"
+],
+"o-oyster": [
+"kitchen/oyster",
+"פטריית יער (אויסטר)",
+"Oyster mushroom"
+],
+"o-nori": [
+"kitchen/nori",
+"נורי",
+"Nori"
+],
+"o-wakame": [
+"kitchen/wakame",
+"וואקאמה",
+"Wakame"
+],
+"o-kombu": [
+"kitchen/kombu",
+"קומבו",
+"Kombu"
+],
+"o-oliveoil": [
+"kitchen/oliveoil",
+"שמן זית",
+"Olive oil"
+],
+"o-tahini": [
+"kitchen/tahini",
+"טחינה",
+"Tahini"
+],
+"o-coconutoil": [
+"kitchen/coconutoil",
+"שמן קוקוס",
+"Coconut oil"
+],
+"o-flaxoil": [
+"kitchen/flaxoil",
+"שמן פשתן",
+"Flaxseed oil"
+],
+"o-sesameoil": [
+"kitchen/sesameoil",
+"שמן שומשום קלוי",
+"Toasted sesame oil"
+],
+"o-vinegar": [
+"kitchen/vinegar",
+"חומץ תפוחים",
+"Apple cider vinegar"
+],
+"o-tofu": [
+"kitchen/tofu",
+"טופו",
+"Tofu"
+],
+"o-tempeh": [
+"kitchen/tempeh",
+"טמפה",
+"Tempeh"
+],
+"o-miso": [
+"kitchen/miso",
+"מיסו",
+"Miso"
+],
+"o-soysauce": [
+"kitchen/soysauce",
+"רוטב סויה וטמרי",
+"Soy sauce and tamari"
+],
+"o-sauerkraut": [
+"kitchen/sauerkraut",
+"כרוב כבוש",
+"Sauerkraut"
+],
+"o-kimchi": [
+"kitchen/kimchi",
+"קימצ׳י",
+"Kimchi"
+],
+"o-sourdough": [
+"kitchen/sourdough",
+"לחם מחמצת",
+"Sourdough bread"
+],
+"o-kombucha": [
+"kitchen/kombucha",
+"קומבוצ׳ה",
+"Kombucha"
+],
+"o-soyyogurt": [
+"kitchen/soyyogurt",
+"יוגורט סויה",
+"Soy yoghurt"
+],
+"o-yeast": [
+"kitchen/yeast",
+"שמרי בירה",
+"Nutritional yeast"
+],
+"o-silan": [
+"kitchen/silan",
+"סילאן",
+"Date syrup"
+],
+"o-maple": [
+"kitchen/maple",
+"מייפל",
+"Maple syrup"
+],
+"o-salt": [
+"kitchen/salt",
+"מלח",
+"Salt"
+],
+"o-cocoa": [
+"kitchen/cocoa",
+"קקאו",
+"Cacao"
+],
+"o-plantmilk": [
+"kitchen/plantmilk",
+"משקאות צמחיים",
+"Plant milks"
+],
+"o-seitan": [
+"kitchen/seitan",
+"סייטן",
+"Seitan"
+],
+"o-water": [
+"kitchen/water",
+"מים",
+"Water"
+],
+"o-ironpan": [
+"kitchen/ironpan",
+"מחבת ברזל יצוק",
+"Cast iron pan"
+],
+"o-pressure": [
+"kitchen/pressure",
+"סיר לחץ",
+"Pressure cooker"
+],
+"o-jars": [
+"kitchen/jars",
+"צנצנות זכוכית",
+"Glass jars"
+],
+"o-mortar": [
+"kitchen/mortar",
+"מכתש ועלי",
+"Mortar and pestle"
+],
+"o-knife": [
+"kitchen/knife",
+"סכין שף",
+"Chef's knife"
+],
+"o-board": [
+"kitchen/board",
+"קרש חיתוך",
+"Cutting board"
+],
+"o-blender": [
+"kitchen/blender",
+"בלנדר",
+"Blender"
+],
+"o-steamer": [
+"kitchen/steamer",
+"סלסלת אידוי",
+"Steamer basket"
+],
+"o-teapot": [
+"kitchen/teapot",
+"קנקן ומסננת תה",
+"Teapot and strainer"
+],
 "i-e-0": [
 "kitchen/e-0",
 "קיווי",

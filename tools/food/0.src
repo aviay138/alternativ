@@ -1,0 +1,18 @@
+@kiwi|fruit|0|wi|Kiwifruit
+@prune|fruit|1|all|Prune
+@tartcherryf|fruit|2|su|Prunus cerasus
+@pomegranatef|fruit|3|au|Pomegranate
+@citrus|fruit|4|wi|Lemon
+@banana|fruit|5|all|Banana
+@beet|veg|6|wi|Beetroot
+@greens|leaf|7|wi|Collard (plant)
+@carrot|veg|8|wi|Carrot
+@garlicf|veg|9|sp|Garlic
+@fennelf|veg|10|wi|Fennel
+@oats|grain|11|all|Oat
+@flaxf|nut|12|all|Flax
+@walnut|nut|13|au|Walnut
+@legumes|legume|14|all|Legume
+@shiitake|fungi|15|all|Shiitake
+@lionsmane|fungi|16|au|Hericium erinaceus
+@reishif|fungi|17|all|Lingzhi (mushroom)

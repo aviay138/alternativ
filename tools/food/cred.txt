@@ -1,0 +1,138 @@
+kiwi|Crowhurst et al.|CC BY-SA 3.0|1200
+prune|Emőke Dénes|CC BY-SA 4.0|2048
+tartcherryf|Nicubunu|CC BY-SA 3.0|1200
+pomegranatef|Ivar Leidus|CC BY-SA 4.0|5000
+citrus|Elena Chochkova|CC BY-SA 4.0|1280
+banana|TimothyPilgrim|CC BY-SA 3.0|387
+beet|BriannaWalther|CC BY-SA 3.0|2298
+greens|Evan-Amos|Public domain|3960
+carrot|Evan-Amos|Public domain|6700
+garlicf|Ivar Leidus|CC BY-SA 4.0|8256
+fennelf|Mauro Cateb|CC BY-SA 4.0|2655
+oats|Christian Fischer|CC BY-SA 4.0|1500
+flaxf|Sanjay Acharya|CC BY-SA 3.0|3504
+walnut|Ivar Leidus|CC BY-SA 4.0|6000
+legumes|Keith Weller, USDA|Public domain|640
+shiitake|frankenstoen|CC BY 2.0|2000
+lionsmane|Alison Northup|CC BY 4.0|2000
+reishif|Eric Steinert|CC BY-SA 3.0|600
+tomato|Softeis|CC BY-SA 3.0|1800
+cucumber|Stephen Ausmus, USDA ARS|Public domain|1881
+pepper|Kham Tran|CC BY-SA 3.0|1800
+eggplant|Joydeep|CC BY-SA 3.0|2397
+zucchini|Evan-Amos|Public domain|3450
+pumpkin|Infrogmation of New Orleans|CC BY-SA 3.0|2816
+potato|Scott Bauer, USDA ARS|Public domain|2864
+sweetpotato|Llez|CC BY-SA 3.0|2146
+cauliflower|Coyau|CC BY-SA 3.0|4320
+broccoli|Fir0002|GFDL 1.2|1600
+cabbage|Fir0002|GFDL 1.2|2428
+kohlrabi||CC0|5616
+radish|Jengod|Public domain|1536
+celery|Lombroso|Public domain|2272
+sunchoke|Christian Guthier|CC BY 2.0|3648
+asparagus|Evan-Amos|CC BY-SA 3.0|1560
+okra|Earth100|CC BY-SA 3.0|4000
+corn|Asbestos|CC BY-SA 2.0|1000
+greenbeans|Wikimedia Commons|GFDL 1.2|1600
+leek|Amada44|CC BY-SA 4.0|2361
+brussels|Eric Hunt|CC BY 2.5|1880
+spinach|Nillerdk|CC BY 3.0|2439
+kale|Rasbak|CC BY-SA 3.0|1223
+chard|Neelix|Public domain|2112
+lettuce|Rainer Zenz|CC BY-SA 3.0|2136
+sproutsf|Wikimedia Commons|CC BY-SA 3.0|2048
+apple|Fir0002|GFDL 1.2|2800
+pear|Keith Weller, USDA|Public domain|640
+orange|Ivar Leidus|CC BY-SA 4.0|6000
+clementine|carol|CC BY-SA 3.0|1600
+grapefruit|Ivar Leidus|CC BY-SA 4.0|5550
+strawberry|Ivar Leidus|CC BY-SA 4.0|8256
+blueberry|Oven Fresh|Public domain|640
+raspberry|Ivar Leidus|CC BY-SA 4.0|6000
+peach|Jack Dykinga, USDA|Public domain|2784
+apricot|Fir0002|GFDL 1.2|1910
+persimmon|Frank Schulenburg|CC BY-SA 4.0|5472
+mango|Ivar Leidus|CC BY-SA 4.0|8256
+watermelon|Fred Hsu|CC BY-SA 3.0|2828
+melon|Rasbak|CC BY-SA 3.0|795
+avocado|B.navez|CC BY-SA 3.0|2592
+passionfruit||Public domain|700
+dragonfruit|SMasters|CC BY-SA 3.0|1647
+loquat|Aftabbanoori|CC BY-SA 3.0|1920
+lychee|B.navez|CC BY-SA 3.0|2130
+coconut|Ivar Leidus|CC BY-SA 4.0|8256
+olive|Nickfraser|CC BY-SA 3.0|494
+raisin|Paweł Kuźniar|CC BY-SA 3.0|3223
+lentil|Justinc|CC BY-SA 2.0|3840
+chickpea|Prathyush Thomas|GFDL 1.2|2400
+blackbean|Father.Jack|CC BY 2.0|2592
+whitebean|Rasbak|CC BY-SA 3.0|2474
+fava|Fumikas Sagisavas|CC0|3000
+pea|Rasbak|CC BY-SA 3.0|1278
+mung|Ivar Leidus|CC BY-SA 4.0|6000
+soybean|Tammy Green|CC BY-SA 2.0|2048
+lupin|Jean-Claude Echardour|CC BY 2.0|3216
+cowpea|Jud McCranie|CC BY-SA 4.0|5592
+brownrice|Wikimedia Commons|CC BY-SA 2.0 DE|726
+bulgur|Wikimedia Commons|CC BY-SA 3.0|1257
+freekeh|Wribln|CC BY-SA 4.0|2120
+barley|Cliff|CC BY 2.0|1600
+quinoa|Pom²|CC BY-SA 3.0|3872
+buckwheat|V.Boldychev|CC BY-SA 4.0|4896
+teff|Edsel Little|CC BY-SA 2.0|7952
+millet|T.K. Naliaka|CC BY-SA 4.0|981
+spelt|Cookooree|CC BY-SA 3.0|3648
+rye|Glane23|CC BY-SA 3.0|2188
+amaranth|Wikimedia Commons|CC BY-SA 2.0 DE|524
+almond|Ivar Leidus|CC BY-SA 4.0|6000
+cashew|Bdieu|CC BY 3.0|3072
+pistachio|THOR|CC BY 2.0|1709
+hazelnut|Ivar Leidus|CC BY-SA 4.0|4800
+pecan|Bruce Marlin|CC BY 3.0|925
+brazilnut|Lior Golgher, USDA, mauroguanandi, RoRo|CC BY-SA 4.0|1900
+macadamia|MorePix|CC BY-SA 3.0|1067
+peanut|Ivar Leidus|CC BY-SA 4.0|6000
+pinenut|Wikimedia Commons|CC BY-SA 2.0 DE|425
+chestnutf|Fir0002|GFDL 1.2|1600
+sunflower|Kaldari|Public domain|1800
+chia|Keegan Fields|CC BY-SA 4.0|5616
+hemp|Mx. Granger|CC0|3072
+poppy|Odedr|Public domain|1280
+champignon|chris_73|CC BY-SA 3.0|800
+oyster|Wikimedia Commons|CC BY 3.0|2272
+nori|Alice Wiegand|CC BY-SA 3.0|1024
+wakame|Douglas Perkins|CC0|4000
+kombu|Alice Wiegand|CC BY-SA 3.0|700
+oliveoil|Poyraz 72|CC BY-SA 4.0|2000
+tahini|Gilabrand|CC BY-SA 3.0|2663
+coconutoil|Phu Thinh Co|CC BY-SA 2.0|604
+flaxoil|Handwerker|CC BY-SA 3.0|4072
+sesameoil|Itineranttrader|Public domain|857
+vinegar|Veganbaking.net|CC BY-SA 2.0|2000
+tofu|DryPot|CC BY-SA 3.0|3316
+tempeh|Veganbaking.net|CC BY-SA 2.0|5184
+miso|publicdomainq.net|CC0|5616
+soysauce|국립국어원|CC BY-SA 2.0 KR|1062
+sauerkraut|Annakareninerussie|CC BY-SA 4.0|1440
+kimchi|국립국어원|CC BY-SA 2.0 KR|600
+sourdough|Agelaia|CC BY 4.0|4032
+kombucha|Mgarten|CC BY-SA 3.0|784
+soyyogurt|User123456789|Public domain|1024
+yeast|Wikimedia Commons|CC BY-SA 3.0|1000
+silan|Hakeem.gadi|CC BY-SA 3.0|2048
+maple|Miguel Andrade|Public domain|564
+salt|James St. John|CC BY 2.0|2697
+cocoa|blair|CC BY-SA 2.0|1944
+plantmilk|Shisma|CC BY 4.0|3024
+seitan|Amy Stephenson|CC BY-SA 2.0|2592
+water|Mia Gaitanidis|CC BY-SA 4.0|726
+ironpan|Evan-Amos|Public domain|3900
+pressure|Wikimedia Commons|CC BY-SA 3.0|1806
+jars|Wikimedia Commons|Public domain|5238
+mortar|Evan-Amos|Public domain|2900
+knife|ProjectManhattan|CC BY-SA 3.0|2121
+board|Donovan Govan|CC BY-SA 3.0|2087
+blender|Infrogmation of New Orleans|CC BY-SA 4.0|3222
+steamer|D-Kuru|CC BY-SA 4.0|2547
+teapot|Mendhak|CC BY-SA 2.0|900
