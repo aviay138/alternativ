@@ -21,7 +21,7 @@ def build(pair,known):
         if l[:2]=='* ':q=S(l[2:]);c['s'][-1][2].append([pair(q[0],q[1]) if len(q)==3 else q[0],q[-1]]);continue
         k,_,r=l.partition(':');q=S(r.strip())
         if k in('go','src'):c[k]=r.split()
-        elif k=='l':c['l']=int(r)
+        elif k=='l':c['l']='m' if r.strip()=='m' else int(r)
         else:c[k]=pair(*q) if len(q)==2 else q[0]
     P={}
     for l in L('pts.src'):

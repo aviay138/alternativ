@@ -135,7 +135,7 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 .pin{animation:pn .45s calc(var(--i)*14ms) cubic-bezier(.3,1.7,.5,1) both}@keyframes pn{from{transform:scale(0)}}
 .hills{width:118%;margin-left:-18%;animation:hl 46s ease-in-out infinite alternate}@keyframes hl{to{transform:translateX(12%)}}
 .yo path:last-of-type,.yo circle{animation:yo 5s ease-in-out infinite alternate;transform-origin:50% 92%}@keyframes yo{to{transform:scale(1.02,1.05)}}
-@supports(animation-timeline:view()){.herb svg{animation:gw linear both;animation-timeline:view();animation-range:entry 10% cover 34%;transform-origin:50% 100%}@keyframes gw{from{transform:scaleY(.25)}}.sec>.w>h2,.sub>h2{animation:h2 linear both;animation-timeline:view();animation-range:entry 0% cover 22%}@keyframes h2{from{transform:translateX(46px)}}}
+@supports(animation-timeline:view()){.herb svg{animation:gw linear both;animation-timeline:view();animation-range:entry 10% cover 34%;transform-origin:50% 100%}@keyframes gw{from{transform:scaleY(.25)}}.sec>.w>h2,.sub>h2{animation:h2 linear both;animation-timeline:view();animation-range:entry 0% cover 22%}@keyframes h2{from{transform:translateX(-24px)}}}
 
 /* שפה, וכיוון משמאל לימין */
 .wait body{visibility:hidden}
@@ -144,7 +144,7 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 [dir=ltr] .conds .ic{transform:scaleX(-1)}
 [dir=ltr] .hero h1{max-width:9ch}[dir=ltr] h1{font-size:clamp(46px,7.4vw,104px)}
 [dir=ltr] .ph::after{animation-name:br2}@keyframes br2{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
-[dir=ltr] .sec>.w>h2,[dir=ltr] .sub>h2{animation-name:h2l}@keyframes h2l{from{transform:translateX(-46px)}}
+[dir=ltr] .sec>.w>h2,[dir=ltr] .sub>h2{animation-name:h2l}@keyframes h2l{from{transform:translateX(24px)}}
 
 /* מעגל החיים */
 .lifeb{background:var(--paper);border-block:1px solid var(--line)}.lifeb #lifet{margin-top:26px}
@@ -333,3 +333,11 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 .links button[data-go]{display:block;width:100%;text-align:start;background:none;border:0;padding:0;min-height:44px;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 @media(max-width:640px){.wh .art{width:72px;height:72px}.wm p{font-size:17px}.wm p.why{font-size:19px}}
 .wm p.why{font-family:Heebo,Arial,sans-serif;font-weight:500;max-width:none}.wm p.small{margin-top:12px}
+
+/* שיטות טיפול לפי משפחות */
+.fam{scroll-margin-top:84px;border-top:1px solid var(--line);padding-top:30px;margin-top:44px!important}.fh1{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0 34px;align-items:center;text-decoration:none;margin-top:18px}.fh1[hidden],.fk a[hidden]{display:none}.fh1 .pho{margin:0}.fh1>.art,.fh1>.vi{width:170px;height:170px;margin:0}.fh1>span>b{font-weight:500;font-size:21px;line-height:1.25}.fh1>span>span:not(.mark){display:block;margin:6px 0 10px;max-width:60ch}
+.fk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 26px;margin-top:20px}.fk a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;min-height:80px;padding:8px 0;border-top:1px solid var(--line);text-decoration:none}.fk .art,.fk .vi,.fk .pho,.fk .pho img{width:64px;height:64px;margin:0}.fk b{display:block;font-weight:500;font-size:18px;line-height:1.25}.fk .mark{font-size:14px;margin-top:3px}.fk a:hover b,.fh1:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.jmp button{background:none;border:0;padding:0;min-height:44px;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.tg section{margin-top:44px}.tg h3{font:400 32px/1.1 Bellefair,serif;margin-bottom:0}.tg .tops{margin-top:14px}
+.cut>:nth-child(n+25),.cut.c12>:nth-child(n+13){display:none!important}.cutp{margin-top:30px}
+@media(max-width:640px){.fh1{grid-template-columns:112px minmax(0,1fr);gap:0 16px;align-items:start}.fh1 .pho img,.fh1>.art,.fh1>.vi{width:112px;height:112px;object-fit:cover}}

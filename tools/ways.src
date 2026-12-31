@@ -268,7 +268,7 @@ go: lab lavender massage
 src: bfr
 @reiki
 n: רייקי | Reiki
-l: 1
+l: m
 i: ידיים מונחות בעדינות, מתוך כוונה. שעה של שקט שבה מישהו נמצא איתכם ולא דורש כלום. | Hands resting gently, with intention. An hour of quiet in which someone is with you and asks for nothing.
 # מה קורה במפגש | What happens in a session
 - שוכבים בבגדים. הידיים מונחות על הראש, החזה, הבטן והרגליים, כמה דקות בכל מקום. | You lie down clothed. Hands rest on head, chest, belly and legs, a few minutes in each place.
@@ -356,7 +356,7 @@ i: בתוכנו יש חלק שמבקר, חלק שבורח וחלק פגוע. ל�
 go: soul transp psysyn
 @psysyn
 n: פסיכוסינתזה | Psychosynthesis
-l: 1
+l: m
 i: יש לי מחשבה, ואני לא המחשבה. סביב המשפט הזה בנה הפסיכיאטר האיטלקי רוברטו אסג׳ולי שיטה שלמה. | I have a thought, and I am not the thought. Around this sentence the Italian psychiatrist Roberto Assagioli built a whole method.
 # מפת הביצה | The egg map
 - למטה מה שנדחק, באמצע מה שמודע, ולמעלה מה שמושך אותנו: יצירה, אהבה, משמעות. במרכז ה"אני" שמתבונן. | Below is what was pushed away, in the middle what is aware, and above what draws us: creation, love, meaning. In the centre is the "I" that observes.
@@ -365,7 +365,7 @@ i: יש לי מחשבה, ואני לא המחשבה. סביב המשפט הזה 
 go: transp ifs medit
 @transp
 n: פסיכותרפיה טרנספרסונלית | Transpersonal psychotherapy
-l: 1
+l: m
 i: טיפול שמפנה מקום גם לשאלות של רוח: מי אני מעבר לסיפור שלי, ומה מבקש להיוולד. | Therapy that makes room for questions of spirit: who I am beyond my story, and what asks to be born.
 # מאיפה זה בא | Where it comes from
 - משנות השישים, עם אברהם מאסלו וסטניסלב גרוף. מחבר פסיכולוגיה עם מדיטציה, דמיון, נשימה ומסורות רוח. | From the 1960s, with Abraham Maslow and Stanislav Grof. It joins psychology with meditation, imagery, breath and spiritual traditions.
@@ -386,7 +386,7 @@ go: music dance soul
 src: pain
 @holo
 n: נשימה הולוטרופית | Holotropic breathwork
-l: 1
+l: m
 i: נשימה מהירה ועמוקה עם מוזיקה חזקה, במשך שעתיים־שלוש, כדי להגיע למצב תודעה אחר. | Fast, deep breathing with strong music for two to three hours, to reach another state of mind.
 # מה קורה בגוף | What happens in the body
 - פחמן דו־חמצני יורד, כלי הדם במוח מתכווצים, ומופיעים נימול, כיווץ ידיים, תמונות ורגש חזק. | Carbon dioxide drops, brain vessels narrow, and tingling, hand cramps, images and strong feeling appear.

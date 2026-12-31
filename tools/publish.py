@@ -4,6 +4,8 @@ from playwright.sync_api import sync_playwright as P
 BASE='https://alternativ.avihaydigital.com/'
 VERIFY=open('/home/claude/verify.txt').read().strip() if os.path.exists('/home/claude/verify.txt') else ''
 S='/home/claude/site/';O='/home/claude/pub/';today=datetime.date.today().isoformat();e=lambda s:html.escape(s,quote=True)
+GCJS="/* GoatCounter: anonymous visit counts, no cookies. Dashboard: https://alternativ.goatcounter.com */\n(function(){if(!/(github\\.io|avihaydigital\\.com)$/.test(location.hostname)||window.__gcAlt)return;window.__gcAlt=1;var g=document.createElement('script');g.async=true;g.src='//gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://alternativ.goatcounter.com/count');document.head.appendChild(g)})();"
+GCSN='<script>'+GCJS+'</script>'
 PWA='<link rel="manifest" href="/app.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="נוה"><script>addEventListener("beforeinstallprompt",e=>{e.preventDefault();window.altIns=e;window.altInsUp?.()});if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").then(()=>navigator.serviceWorker.ready).then(r=>{if(matchMedia("(display-mode:standalone)").matches||navigator.standalone)r.active.postMessage("all")}).catch(()=>{}))</script>\n'
 keep={'app','.git','CNAME','tools','og.jpg','icon.png','.nojekyll','README.md'}
 for f in os.listdir(O):
@@ -54,6 +56,7 @@ JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class
  if(id==='tongue'){const x=q.querySelector('#tq');x.innerHTML=TONGUE.g.map(([k,n,l])=>`<section class="sub"><h2>${n}</h2>${l.map(y=>`<article class="tres"><h3>${y[1]}</h3><p>${y[2]}</p><p>${y[3]}</p><p>${y[4]}</p><p><b>${y[5]}</b></p></article>`).join('')}</section>`).join('')+`<section class="sub">${TONGUE.flag.map(y=>`<p style="margin-top:10px"><b>${y[1]}.</b> ${y[2]}</p>`).join('')}</section>`;for(const y of q.querySelectorAll('.tn section,#tr'))y.remove();const c=q.querySelector('.chk');c?.closest('.sub').remove()}
  if(id==='dosha'){q.querySelector('.dq').innerHTML=DOSHA.map(y=>`<article><h3>${y[0]}</h3><p>${['vata','pitta','kapha'].map((z,i)=>`<a href="#g-${z}">${WAYS[z].n}</a>: ${y[i+1]}`).join('<br>')}</p></article>`).join('');q.querySelector('#dr')?.remove()}
  if(k==='v'&&/^[hg]-/.test(id))for(const n of q.querySelectorAll('details.ex'))n.open=true;
+ for(const n of q.querySelectorAll('.cut'))n.classList.remove('cut');
  for(const n of q.querySelectorAll('button,form,input,select,textarea,label,canvas,script,.seg,.who,.hold,.breath,.calc,[hidden],dialog,iframe'))n.remove();
  for(const n of q.querySelectorAll('a[href="#safety"],a[href="#remind"],a[href="#track"],a[href="#sheet"],a[href^="#ls-"]'))n.setAttribute('href','APP'+n.getAttribute('href'));
  for(let i=0;i<3;i++)for(const n of q.querySelectorAll('div,p,section,ul'))if(!n.textContent.trim()&&!n.querySelector('img,svg'))n.remove();
@@ -122,7 +125,7 @@ def page(lang,path,t,d,body,crumb,rail=''):
 <main id="main"><div id="page">{body}</div>
 <div class="w" style="padding-bottom:60px"><p><a class="btn full" href="{app or './'}{'#'+R[lang][path]['key'] if path in R[lang] else ''}">{X['open']}</a> <a class="btn" href="{pre}guide/">{X['all']}</a></p></div></main>
 <footer><div class="w sec in" style="padding-block:52px"><div><h3>{X['about']}</h3><p class="small">{X['foot']}</p></div><div><h3>{X['emh']}</h3><p class="small">{X['em']}</p></div><div><h3>{X['all']}</h3><p class="small"><a href="{pre}guide/">{X['all']}</a>, <a href="{pre}what/">{R[lang]['what']['t']}</a>, <a href="{pre}method/">{R[lang]['method']['t']}</a></p><p class="small">{X['upd']} {today}</p></div></div></footer>
-{f'<script src="{up}rail.js"></script>' if rail else ''}
+{f'<script src="{up}rail.js"></script>' if rail else GCSN}
 </body></html>'''
     f=O+('en/' if lang=='en' else '')+(path+'/' if path else '');os.makedirs(f,exist_ok=True);open(f+'index.html','w').write(h);return U
 def cut(s,n=155):

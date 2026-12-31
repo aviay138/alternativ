@@ -32,7 +32,7 @@ def build(pair):
                 if len(a)!=2 or len(b)!=2:err.append((n,'|'));continue
                 if v[0]!='@' and v not in V:err.append((n,'ציור',v))
                 if HE.search(b[0]+b[1]):err.append((n,'עברית באנגלית'))
-                c['b'][-1][2].append([v,lv if lv in'pn' else int(lv),'' if lk=='-' else lk,pair(a[0],b[0]) if HE.search(a[0]) else a[0],pair(a[1],b[1])])
+                c['b'][-1][2].append([v,lv if lv in'pnm' else int(lv),'' if lk=='-' else lk,pair(a[0],b[0]) if HE.search(a[0]) else a[0],pair(a[1],b[1])])
             elif l[0]=='d':c['d'].append(two(r,n))
             elif l[0]=='g':c['g']=r.split()
             elif l[0]=='s':c['s']=['dp_'+x for x in r.split()];assert all(x in S for x in r.split()),n

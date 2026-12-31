@@ -96,7 +96,7 @@ p מספרים על מחלות, תרופות, היריון ומה לא נעים.
 *needles 2 g-tcm| טווינא | סיני, מהיר ומגוון: גלגול, דחיפה, מתיחה. גם לילדים, בעדינות. || Tuina | Chinese, quick and varied: rolling, pushing, stretching. For children too, gently.
 *balance 2 -| עיסוי תאילנדי | "יוגה לעצלנים": מותחים אתכם. לא בפריצת דיסק חדה או בעצם דלילה. || Thai massage | "Lazy yoga": you are stretched. Not with an acute disc or thin bones.
 *water 2 -| ניקוז לימפטי | תנועות קלילות לנפיחות אחרי ניתוח או הקרנות, בידי מי שהוכשר. לא באי ספיקת לב או זיהום. || Lymph drainage | Feather-light strokes for swelling after surgery or radiation, by someone trained. Not in heart failure or infection.
-*relax 1 -| קרניוסקרל | מגע קל מאוד בראש ובגב. מרגיע מאוד. ההסבר על קצב נוזל המוח לא הוכח. || Craniosacral | Very light touch on head and back. Deeply calming. The theory of a brain fluid rhythm is unproven.
+*relax m -| קרניוסקרל | מגע קל מאוד בראש ובגב. מרגיע מאוד. ההסבר על קצב נוזל המוח לא הוכח. || Craniosacral | Very light touch on head and back. Deeply calming. The theory of a brain fluid rhythm is unproven.
 *hotbag 2 -| אבנים חמות | חום ולחץ. נעים. לא על עור בלי תחושה. || Hot stones | Warmth and pressure. Pleasant. Not on numb skin.
 *bottles 2 -| כוסות רוח | שואבות עור ומשאירות עיגולים לשבוע. אולי מקלות כאב, בראיות חלשות. לא עם מדללי דם. כוסות "רטובות" עם דם: סכנת זיהום. || Cupping | Pulls the skin and leaves circles for a week. May ease pain, on weak evidence. Not with blood thinners. "Wet" cupping with blood: infection risk.
 *candle 1 g-acup| מוקסה | חום של צמח לענה סיני ליד נקודה. עוזרת אולי להפוך עובר במצג עכוז, רק באישור. עשן וכוויות. || Moxibustion | Heat of Chinese mugwort near a point. May help turn a breech baby, only with approval. Smoke and burns.
@@ -157,16 +157,16 @@ p בישראל כל אחד יכול לקרוא לעצמו מטפל או פסיכ
 *tree 2 -| אקותרפיה ויער | לשבת, ללכת, לגעת. עשרים דקות בירוק מורידות מתח. || Ecotherapy and forest | Sit, walk, touch. Twenty minutes in green lower stress.
 *dance 2 g-arts| אמנות, מוזיקה, תנועה ודרמה | כשאין מילים. || Art, music, movement and drama | When there are no words.
 *bellym 2 g-se| פסיכותרפיה גופנית | מקשיבים לתחושה בגוף לצד השיחה. מחקר גדל. || Body psychotherapy | Listening to bodily sensation beside the talk. Growing research.
-= כלים מסורתיים ופחות בדוקים | Traditional, less tested
-*ear 1 -| התמקדות (פוקוסינג) | שואלים את הגוף "מה יש שם?", מחכים, ונותנים לתחושה שם. עדין ובטוח. || Focusing | Ask the body "what is there?", wait, and give the feeling a name. Gentle and safe.
-*talk 1 -| NLP | שינוי מילים, עוגנים ומסגור. כלים נחמדים לשיחה. במחקר ההבטחות הגדולות לא נמצאו. || NLP | Changing words, anchors and framing. Nice conversation tools. Research did not bear out the big promises.
-*compass 1 -| אימון (קואצ׳ינג) | מטרה, צעד, מעקב. לאנשים שהולכים קדימה, לא לטיפול בפצע. || Coaching | Goal, step, follow-up. For people moving forward, not for treating a wound.
-*people3 1 -| קונסטלציה משפחתית | אנשים מייצגים בני משפחה בחלל. חוויה חזקה. בוחרים מנחה שלא כופה פירוש ולא מאשים. || Family constellations | People stand for relatives in a space. A strong experience. Choose a guide who forces no meaning and lays no blame.
-*newmoon 1 -| חלומות ויונג | כותבים מיד, שואלים איפה הרגש הזה בחיים, ולא "מה זה מסמל". || Dreams and Jung | Write at once, ask where this feeling lives in your life, not "what does it symbolise".
-*notes 1 -| ביוגרפיה ומעגלי חיים | מציירים את החיים בשבעים ומחפשים דפוס. || Biography work | Draw life in seven-year steps and look for a pattern.
-*face 1 anxiety| הקשות (EFT) | מקישים על נקודות ואומרים מה מרגישים. מקל חרדה אצל חלק, כנראה בגלל החשיפה והנשימה. || Tapping (EFT) | Tap points while saying what you feel. Eases anxiety in some, probably through exposure and breath.
-*window 1 -| טארוט וקלפים השלכתיים | תמונה שעוזרת לדבר. לא מנבאת, ולא מחליטה במקומכם. || Tarot and projective cards | A picture that helps you talk. It does not predict or decide for you.
-*warmth 1 g-reiki| הילינג ורייקי | מנוחה ונוכחות. במחקרים טובים לא נמצא יתרון על מגע מדומה. || Healing and Reiki | Rest and presence. Good trials found no advantage over sham touch.
+= כלים שנבדקו פחות | Less tested
+*ear m -| התמקדות (פוקוסינג) | שואלים את הגוף "מה יש שם?", מחכים, ונותנים לתחושה שם. עדין ובטוח. || Focusing | Ask the body "what is there?", wait, and give the feeling a name. Gentle and safe.
+*talk m -| NLP | שינוי מילים, עוגנים ומסגור. כלים נחמדים לשיחה. במחקר ההבטחות הגדולות לא נמצאו. || NLP | Changing words, anchors and framing. Nice conversation tools. Research did not bear out the big promises.
+*compass m -| אימון (קואצ׳ינג) | מטרה, צעד, מעקב. לאנשים שהולכים קדימה, לא לטיפול בפצע. || Coaching | Goal, step, follow-up. For people moving forward, not for treating a wound.
+*people3 m -| קונסטלציה משפחתית | אנשים מייצגים בני משפחה בחלל. חוויה חזקה. בוחרים מנחה שלא כופה פירוש ולא מאשים. || Family constellations | People stand for relatives in a space. A strong experience. Choose a guide who forces no meaning and lays no blame.
+*newmoon m -| חלומות ויונג | כותבים מיד, שואלים איפה הרגש הזה בחיים, ולא "מה זה מסמל". || Dreams and Jung | Write at once, ask where this feeling lives in your life, not "what does it symbolise".
+*notes m -| ביוגרפיה ומעגלי חיים | מציירים את החיים בשבעים ומחפשים דפוס. || Biography work | Draw life in seven-year steps and look for a pattern.
+*face m anxiety| הקשות (EFT) | מקישים על נקודות ואומרים מה מרגישים. מקל חרדה אצל חלק, כנראה בגלל החשיפה והנשימה. || Tapping (EFT) | Tap points while saying what you feel. Eases anxiety in some, probably through exposure and breath.
+*window m -| טארוט וקלפים השלכתיים | תמונה שעוזרת לדבר. לא מנבאת, ולא מחליטה במקומכם. || Tarot and projective cards | A picture that helps you talk. It does not predict or decide for you.
+*warmth m g-reiki| הילינג ורייקי | מנוחה ונוכחות. במחקרים טובים לא נמצא יתרון על מגע מדומה. || Healing and Reiki | Rest and presence. Good trials found no advantage over sham touch.
 *bubbles 0 -| ריברסינג ונשימה הולוטרופית | נשימה מהירה וארוכה. עלולה לגרום עילפון ופרכוס. לא בהיריון, לב, אפילפסיה, או עבר של פסיכוזה, ולעולם לא לבד או במים. || Rebirthing and holotropic breath | Fast long breathing. May cause fainting and seizures. Not in pregnancy, heart disease, epilepsy or past psychosis, and never alone or in water.
 *warn 0 -| "קפיצה קוונטית" וריפוי בתדרים | משתמשים במילים מהפיזיקה, בלי קשר אליה. || "Quantum leaps" and frequency healing | They borrow words from physics with no link to it.
 d מחשבות לא לחיות: עכשיו לאדם. ער"ן 1201, 101 או מיון || Thoughts of not wanting to live: reach a person now. In Israel ERAN 1201, 101, or an emergency room
