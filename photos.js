@@ -11,7 +11,7 @@ const PH={"q-spirulina":["Spirulina tablets.jpg","Perdita","Public domain","b/b2
 "q-propolis":["Propolis2.JPG","Maša Sinreih, Valentina Vivod","CC BY-SA 3.0","b/b5"],
 "q-kimchi":["Various kimchi.jpg","국립국어원","CC BY-SA 2.0 KR","f/f8",1],
 "q-turkey":["Trametes versicolor G4 (1).JPG","Jerzy Opioła","CC BY-SA 3.0","a/a3"],
-"q-reishi":["Ganoderma lucidum (30275509333).jpg","Björn S.","CC BY-SA 2.0","3/38"],
+"q-reishi":["Ganoderma lucidum 01.jpg","Eric Steinert","CC BY-SA 3.0","8/81",1],
 "q-lions":["Lion's-mane mushroom imported from iNaturalist photo 29576097 on 21 March 2024.jpg","Alison Northup","CC BY 4.0","f/f1"],
 "q-cordyceps":["2010-08-06 Cordyceps militaris 1.jpg","Andreas Kunze","CC BY-SA 3.0","5/53"],
 "q-chaga":["Inonotus obliquus.jpg","Tocekas","CC BY-SA 3.0","8/80",1],

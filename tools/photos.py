@@ -1,6 +1,6 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
+SMALL={'q-reishi':1,'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
 P='''q-spirulina|Spirulina tablets.jpg|Perdita|Public domain
 q-chlorella|Chlorella vulgaris NIES2170.jpg|NEON|CC BY-SA 3.0
 q-wheatgrass|Wheatgrass.jpg|Anthon01|CC BY-SA 3.0
@@ -13,7 +13,7 @@ q-blackgarlic|Black garlic.jpg|Foodista|CC BY 2.0
 q-propolis|Propolis2.JPG|Maša Sinreih, Valentina Vivod|CC BY-SA 3.0
 q-kimchi|Various kimchi.jpg|국립국어원|CC BY-SA 2.0 KR
 q-turkey|Trametes versicolor G4 (1).JPG|Jerzy Opioła|CC BY-SA 3.0
-q-reishi|Ganoderma lucidum (30275509333).jpg|Björn S.|CC BY-SA 2.0
+q-reishi|Ganoderma lucidum 01.jpg|Eric Steinert|CC BY-SA 3.0
 q-lions|Lion's-mane mushroom imported from iNaturalist photo 29576097 on 21 March 2024.jpg|Alison Northup|CC BY 4.0
 q-cordyceps|2010-08-06 Cordyceps militaris 1.jpg|Andreas Kunze|CC BY-SA 3.0
 q-chaga|Inonotus obliquus.jpg|Tocekas|CC BY-SA 3.0
