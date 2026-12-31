@@ -79,6 +79,7 @@ try:
         g.evaluate("location.hash='ways'");g.wait_for_timeout(200);jobs+=[('v',i,'ways/'+i.replace('fam-','world-'),i,'f') for i in g.evaluate("[...document.querySelectorAll('#wg a')].map(a=>a.getAttribute('href').slice(1)).filter(h=>h.startsWith('fam-'))")]
         for k,i,path,route,tk in jobs:
             g.evaluate(f"location.hash='{route}'");g.wait_for_timeout(60)
+            if tk=='h':g.wait_for_function("!document.querySelector('#hd[data-w]')")
             o=g.evaluate(JS,[k,i,lang,TX[lang]]);o['tt']=VT[i][lang=='en'] if tk is None else TX[lang][tk].format(o['t']);o['key']=i if k=='v' else f'{k}-{i}';o['g']=tk or 'v';
             if k in 'hp' and not o['u']:continue  # עמוד דל: נשאר רק ברשימה
             R[lang][path]=o
