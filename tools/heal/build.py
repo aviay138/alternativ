@@ -6,13 +6,19 @@ H=os.path.dirname(os.path.abspath(__file__));O=os.path.dirname(os.path.dirname(H
 AREAS=dict(head=('ראש ומוח','Head and brain'),face=('עיניים, אוזניים ואף','Eyes, ears and nose'),throat=('פה, שיניים וגרון','Mouth, teeth and throat'),neck=('צוואר, כתפיים וידיים','Neck, shoulders and hands'),chest=('לב, דם וריאות','Heart, blood and lungs'),belly=('בטן ועיכול','Belly and digestion'),back=('גב ועמוד שדרה','Back and spine'),pelvis=('אגן, שתן ופוריות','Pelvis, urine and fertility'),knee=('מפרקים, שרירים ועצמות','Joints, muscles and bones'),legs=('רגליים וכפות רגליים','Legs and feet'),skin=('עור, שיער וציפורניים','Skin, hair and nails'),mind=('נפש','Mind'),whole=('כל הגוף','Whole body'))
 CA=dict(headache='head',migraine='head',eyes='face',cold='face',allergy='face',cough='chest',throat='throat',neck='neck',muscles='knee',nausea='belly',bloating='belly',ibs='belly',constipation='belly',heartburn='belly',back='back',period='pelvis',knee='knee',legs='legs',cramps='legs',skin='skin',insomnia='mind',stress='mind',anxiety='mind',lowmood='mind',fatigue='whole',focus='mind')
 LV={'3':('מבוסס יחסית','Fairly established'),'2':('מבטיח, לא סגור','Promising, not settled'),'1':('ידע מסורתי','Traditional knowledge'),'p':('מחקר טרם פורסם','Unpublished research'),'0':('עדיף לוותר','Better to skip')}
+sys.path.insert(0,os.path.dirname(os.path.dirname(H))+'/tools/world')
+from parse import U as WPU
 UI=dict(home=('בית','Home'),all=('כל הבעיות','All problems'),now=('מה עושים עכשיו','What to do now'),help=('מה עוזר, וכמה זה בטוח','What helps, and how sure we are'),what=('מה זה','What it is'),trad=('מה עושים בעולם','How the world treats it'),live=('ביום־יום','Day to day'),dr=('מתי לרופא','When to see a doctor'),src=('מקורות','Sources'),near=('עוד באזור הזה','More in this area'),
+ china=WPU['china'],india=WPU['india'],world=WPU['world'],
  made=('נכתב בעזרת בינה מלאכותית, מתוך המקורות שלמעלה. לא נבדק על ידי איש מקצוע רפואי. עודכן: ','Written with the help of AI from the sources above. Not reviewed by a medical professional. Updated: '),
  ti=('{}: מה עוזר באמת, טבעי ורפואי, ומתי לרופא','{}: what really helps, natural and medical, and when to see a doctor'),
  lt=('כל הבעיות, לפי אזור בגוף','Every problem, by area of the body'),ld=('בוחרים אזור ומוצאים מה עוזר, מה לא, ומתי הולכים לרופא. נושאים חדשים נוספים כל הזמן.','Choose an area and find what helps, what does not, and when to see a doctor. New topics are added all the time.'))
 ICONS={f[:-5] for f in os.listdir(O+'/art/i')}
 RT=json.load(open(H+'/routes.json',encoding='utf8'))   # מפתח באתר -> [נתיב, כותרת עברית, כותרת אנגלית]; נכתב ב־publish.py
 HEB=re.compile('[א-ת]');err=[]
+sys.path.insert(0,O+'/tools/world')
+import parse as WP
+WM=WP.load()   # הרפואה הסינית ואיורוודה, tools/world/*.src
 Q={}
 for l in open(H+'/QUEUE.txt',encoding='utf8'):
     m=re.match(r'\[(\w+)\] (.*)',l)
@@ -57,6 +63,7 @@ def parse(f):
     if d.get('icon') not in ICONS:bad(f'icon לא קיים: {d.get("icon")}')
     d['area']=d.get('area') or Q.get(i)
     if d['area'] not in AREAS:bad('אין אזור: להוסיף לתור או area:')
+    if i not in WM:bad('חסר גוש ברפואה הסינית: tools/world/*.src, @'+i)
     if len(d['src'])<2:bad('צריך לפחות שני מקורות https')
     for L in('he','en'):
         S=d[L]
@@ -87,6 +94,13 @@ def href(k,L):
     return ('/en/' if L else '/')+RT[k][0]+'/'
 def lk(k,t,L,c=''):return f'<a href="{href(k,L)}" data-h="{k}"{c}>{t}</a>'
 mark=lambda l,L:f'<span class="mark bad"><i></i>{LV[l][L]}</span>' if l=='0' else f'<span class="mark {"pre" if l=="p" else ""}"><span>'+''.join(f'<i class="{"on" if l!="p" and i<=int(l) else ""}"></i>' for i in(1,2,3))+f'</span>{LV[l][L]}</span>'
+def wsec(i,L):
+    c=WM[i];U=lambda k:e(WP.U[k][L]);t=lambda k:e(c[k][L]);pt=lambda x:re.sub(r'\b([A-Z]{2}\d+|YTD|ANM|XY|YT|TY)\b',lambda m:lk('p-'+m[1],m[1],L) if 'p-'+m[1] in RT else m[1],e(x))
+    src=lambda l:'<p class="tag">'+''.join(f'<a href="{e(x[2])}" target="_blank" rel="noopener">{e(x[L])}</a>' for x in l)+'</p>'
+    china=f'<div class="wm"><p class="why">{t("zs")}</p><h3>{U("zw")}</h3><p>{t("zw")}</p><h3>{U("zp")}</h3><p class="soft small">{U("zp1")}</p>'+''.join(f'<div class="pat"><b>{e(a)}</b><span>{e(b)}</span><span class="soft">{pt(g)}</span></div>' for a,b,g in c['zp'][L])+f'<h3>{U("zt")}</h3><p>{pt(c["zt"][L])}</p><p class="warn">{U("sf")}</p><h3>{U("zf")}</h3><p>{pt(c["zf"][L])}</p><h3>{U("zr")}</h3><p>{t("zr")}</p>{src([WP.S[x] for x in c["src"]]+[WP.NT])}</div>'
+    india=f'<div class="wm"><p>{t("iw")}</p><p class="soft small">{U("si")}</p>{src([WP.NA])}</div>'
+    return china,india,[(q[L],q[2+L]) for q in c['ow']]
+OLD=re.compile('סין|הודו|China|India')
 SH=[open(H+f'/shell-{x}.html',encoding='utf8').read() for x in('he','en')]
 def write(path,L,t,d,body,rail,crumb):
     s=SH[L].replace('heal/__shell',path)
@@ -102,10 +116,11 @@ for L in(0,1):
         S=d[('he','en')[L]];u=lambda k:UI[k][L];n=S['n'];ps=lambda a:''.join(f'<p>{e(x)}</p>' for x in a)
         ner=[x for x in IT[d['area']] if x[0]!='x-'+d['id']];k=next((j for j,x in enumerate(IT[d['area']]) if x[0]=='x-'+d['id']),0);ner=(ner[k:]+ner[:k])[:6]
         nx=''.join(lk(x[0],f'{art(x[1])}<b>{e(x[2+L])}</b>',L) for x in ner)
+        WC,WI,WO=wsec(d['id'],L)
         secs=[('now',f'<ol class="hnow">'+''.join(f'<li>{e(x)}</li>' for x in S['now'])+'</ol>'),
          ('help','<ul class="gd1">'+''.join(f'<li><div><b>{lk(x[3],e(x[0]),L) if len(x)>3 else e(x[0])}</b><p>{e(x[1])}</p></div>{mark(x[2],L)}</li>' for x in S['help'])+'</ul>'),
-         ('dr','<ul class="ul">'+''.join(f'<li>{e(x)}</li>' for x in S['dr'])+'</ul>'),('what',ps(S['what'])),('live',ps([S['live']])),
-         ('trad','<dl class="htr">'+''.join(f'<dt>{e(a)}</dt><dd>{e(b)}</dd>' for a,b in S['trad'])+'</dl>'),
+         ('dr','<ul class="ul">'+''.join(f'<li>{e(x)}</li>' for x in S['dr'])+'</ul>'),('what',ps(S['what'])),('china',WC),('india',WI),('live',ps([S['live']])),
+         ('world','<dl class="htr">'+''.join(f'<dt>{e(a)}</dt><dd>{e(b)}</dd>' for a,b in WO+[x for x in S['trad'] if not OLD.search(x[0])])+'</dl>'),
          ('src','<p class="tag">'+''.join(f'<a href="{e(x[1])}" target="_blank" rel="noopener">{e(x[0] if not L else x[2])}</a>' for x in d['src'])+f'</p><p class="small soft">{u("made")}{d["date"]}</p>')]
         body=f'<div class="ph w"><div><p class="crumb"><a href="{("/","/en/")[L]}" data-h="home">{u("home")}</a> / <a href="{("/","/en/")[L]}heal/" data-h="heal">{u("all")}</a> / {AREAS[d["area"]][L]}</p>{art(d["icon"],"big")}<h1>{e(n)}</h1><p class="lead">{e(S["i"])}</p></div></div><div class="w heal" style="padding-bottom:clamp(60px,8vw,110px)">'+''.join(f'<section class="sub{" care" if k=="dr" else ""}" id="{k}"><h2>{u(k)}</h2>{b}</section>' for k,b in secs)+(f'<section class="sub"><h2>{u("near")}</h2><div class="nx">{nx}</div></section>' if nx else '')+'</div>'
         write('heal/'+d['id'],L,u('ti').format(n),cut(S['i']+' '+S['now'][0]),body,rail(e(n),[(k,u(k)) for k,_ in secs],''.join(lk(x[0],f'{art(x[1])}<span>{e(x[2+L])}</span>',L) for x in ner[:4]),L),n)

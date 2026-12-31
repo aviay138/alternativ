@@ -1,5 +1,6 @@
 // תרגום לאנגלית: המשפט בעברית בדיוק כמו באתר, ואחריו האנגלית. מה שחסר כאן מוצג בעברית.
 const TR_EN={
+"בכל בעיה: הסבר מורחב על הרפואה הסינית, עם הדפוסים, הטיפול והמחקר, וגם על איורוודה ועוד מסורות.":"For every problem: an in-depth explanation of Chinese medicine, with its patterns, treatment and research, plus Ayurveda and other traditions.",
 "צמחים":"Herbs",
 "תוספים ומזון":"Supplements and food",
 "לחיצה":"Acupressure",

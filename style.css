@@ -325,3 +325,11 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 
 /* מדריכים לעומק */
 .guide.on .pro,.guide article[hidden]{display:none}.guide .gr h3::first-letter{text-transform:uppercase}.guide .gr .vi{width:84px;height:84px}.guide .drs{display:grid;gap:12px;max-width:68ch;padding-inline-start:20px;font-size:18px;line-height:1.6}.guide .drs li:first-child{font-weight:600}.guide .sub:first-child{margin-top:0}
+.guide .gr h3::first-letter{text-transform:uppercase}.guide .gr .vi{width:84px;height:84px}.guide .drs{display:grid;gap:12px;max-width:68ch;padding-inline-start:20px;font-size:18px;line-height:1.6}.guide .drs li:first-child{font-weight:600}.guide .sub:first-child{margin-top:0}
+
+/* הרפואה הסינית, הודו והעולם */
+.wms{background:var(--paper);border-block:1px solid var(--line)}.wms>.w>section+section{margin-top:64px}.wms section{scroll-margin-top:84px}.wh{display:flex;align-items:center;gap:20px}.wh .art{width:96px;height:96px;flex:none}
+.wm{max-width:860px}.wm p{font-size:18px;line-height:1.75}.wm p.why{font-size:20px;margin-top:18px}.wm p.small{font-size:15px;line-height:1.55}.wm h3{font:400 29px/1.15 Bellefair,serif;margin:32px 0 8px}.wm .warn{font-size:16px;margin:18px 0 0!important}.wm .tag{margin-top:14px}.wm .pat{margin-top:0}
+.links button[data-go]{display:block;width:100%;text-align:start;background:none;border:0;padding:0;min-height:44px;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media(max-width:640px){.wh .art{width:72px;height:72px}.wm p{font-size:17px}.wm p.why{font-size:19px}}
+.wm p.why{font-family:Heebo,Arial,sans-serif;font-weight:500;max-width:none}.wm p.small{margin-top:12px}
