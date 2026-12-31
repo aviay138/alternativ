@@ -61,6 +61,7 @@ o3="// מכינים בבית, קקאו, ריקוד, ומה קורה אם לא ע
 open('../site/more.js','w',encoding='utf8').write(o3)
 import deeper;KN=set(re.findall(r'["\'\s{,](\w+)"?: *\[',open('../site/data.js',encoding='utf8').read()+open('../site/deep.js',encoding='utf8').read()+o+o2+o3));deeper.build(pair,KN)
 import herbs2;herbs2.build(pair)
+import depth;depth.build(pair)
 app=open('../site/app.js',encoding='utf8').read();miss=set()
 for m in re.finditer(r'T\(("(?:[^"\\]|\\.)*")\)',app):
     s=json.loads(m[1]);

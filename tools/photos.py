@@ -1,7 +1,39 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
-P='''h-chamomile|Kamomillasaunio (Matricaria recutita).JPG|kallerna|CC BY-SA 3.0
+SMALL={'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
+P='''q-spirulina|Spirulina tablets.jpg|Perdita|Public domain
+q-chlorella|Chlorella vulgaris NIES2170.jpg|NEON|CC BY-SA 3.0
+q-wheatgrass|Wheatgrass.jpg|Anthon01|CC BY-SA 3.0
+q-kelp|Kelp In Freycinet Tasmania.jpg|Bjørn Christian Tørrissen|CC BY-SA 3.0
+q-maca|Lepidium meyenii.jpg|Vahe Martirosyan|CC BY 2.0
+q-guarana|Guarana.jpg|Wesley2048|Public domain
+q-garcinia|കുടപ്പുളി.JPG|Vssun|CC BY-SA 3.0
+q-vinegar|Apple Cider Vinegar (4108653248).jpg|Veganbaking.net|CC BY-SA 2.0
+q-blackgarlic|Black garlic.jpg|Foodista|CC BY 2.0
+q-propolis|Propolis2.JPG|Maša Sinreih, Valentina Vivod|CC BY-SA 3.0
+q-kimchi|Various kimchi.jpg|국립국어원|CC BY-SA 2.0 KR
+q-turkey|Trametes versicolor G4 (1).JPG|Jerzy Opioła|CC BY-SA 3.0
+q-reishi|Ganoderma lucidum (30275509333).jpg|Björn S.|CC BY-SA 2.0
+q-lions|Lion's-mane mushroom imported from iNaturalist photo 29576097 on 21 March 2024.jpg|Alison Northup|CC BY 4.0
+q-cordyceps|2010-08-06 Cordyceps militaris 1.jpg|Andreas Kunze|CC BY-SA 3.0
+q-chaga|Inonotus obliquus.jpg|Tocekas|CC BY-SA 3.0
+q-shiitake|Shiitakegrowing.jpg|frankenstoen|CC BY 2.0
+q-maitake|Grifola frondosa (29715305790).jpg|Lukas|CC BY-SA 2.0
+q-tremella|Tremella fuciformis 337510.jpg|Ron Pastorino|CC BY-SA 3.0
+q-agaricus|Agaricus subrufescens.jpg||CC BY-SA 3.0
+j-greens|Kiwi Smoothie.jpg|rawpixel.com|CC0
+j-gut|Various kimchi.jpg|국립국어원|CC BY-SA 2.0 KR
+j-eating|Oliven V1.jpg|Poyraz 72|CC BY-SA 4.0
+j-brain|Walnuts - whole and open with halved kernel.jpg|Ivar Leidus|CC BY-SA 4.0
+j-vitamins|B vitamin supplement tablets.jpg|Ragesoss|CC BY-SA 3.0
+j-mushrooms|Trametes versicolor G4 (1).JPG|Jerzy Opioła|CC BY-SA 3.0
+j-beauty|Mélange du Beurre de karité et huiles essentielles dans une boite pour massage 02.jpg|Adoscam|CC BY-SA 4.0
+j-winter|Ginger rhizome.jpg|Mk2010|CC BY-SA 4.0
+j-hair|Rosemary in bloom.JPG|Margalob|CC BY-SA 4.0
+j-calm|Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg|Wilfredo Rodríguez|CC0
+j-immune|Echinacea purpurea Grandview Prairie.jpg|Eric Hunt|CC BY-SA 4.0
+j-intimacy|Rosa damascena 002.JPG|H. Zell|CC BY-SA 3.0
+h-chamomile|Kamomillasaunio (Matricaria recutita).JPG|kallerna|CC BY-SA 3.0
 h-lemonbalm|Lemon balm plant.jpg|Amitchell125|CC BY-SA 4.0
 h-lavender|Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg|Wilfredo Rodríguez|CC0
 h-passion|Passiflora incarnata flower and bud.jpg|E.nielsen|CC BY-SA 3.0

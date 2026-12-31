@@ -322,3 +322,6 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 .zs select{display:block;width:100%;min-height:48px;margin-top:6px;padding:8px 12px;border:1px solid var(--sea);background:var(--paper);font-size:18px}
 @media(max-width:860px){.ptl{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.sq article,.lc{grid-template-columns:minmax(0,1fr);gap:18px}.sq .shot,.lc .shot{margin-inline:-20px;max-width:none}.lo{grid-template-columns:1fr 1fr}.hks>div{grid-template-columns:minmax(0,1fr);gap:0}.hook{font-size:25px}.sq article.pressing{margin-inline:-20px;padding-inline:20px}}
 @media(max-width:860px){.lc.q>div:last-child{order:-1}}
+
+/* מדריכים לעומק */
+.guide .gr h3::first-letter{text-transform:uppercase}.guide .gr .vi{width:84px;height:84px}.guide .drs{display:grid;gap:12px;max-width:68ch;padding-inline-start:20px;font-size:18px;line-height:1.6}.guide .drs li:first-child{font-weight:600}.guide .sub:first-child{margin-top:0}

@@ -1,4 +1,9 @@
 {
+"guides": [
+"guides",
+"מדריכים לעומק",
+"In-depth guides"
+],
 "what": [
 "what",
 "מהי רפואה אלטרנטיבית?",
@@ -1853,6 +1858,81 @@
 "points/for-jaw",
 "לסת תפוסה",
 "Tight jaw"
+],
+"j-winter": [
+"guides/winter",
+"חורף בריא",
+"A healthy winter"
+],
+"j-greens": [
+"guides/greens",
+"הסלט של הבוקר וירוקים",
+"Morning greens"
+],
+"j-gut": [
+"guides/gut",
+"פרוביוטיקה, עיכול ומעי",
+"Probiotics, digestion and gut"
+],
+"j-hair": [
+"guides/hair",
+"שיער ועור",
+"Hair and skin"
+],
+"j-eating": [
+"guides/eating",
+"תזונה ומשקל",
+"Eating and weight"
+],
+"j-calm": [
+"guides/calm",
+"הרגעה ושינה",
+"Calm and sleep"
+],
+"j-brain": [
+"guides/brain",
+"תפקוד המוח",
+"The working brain"
+],
+"j-sport": [
+"guides/sport",
+"כושר וספורט",
+"Fitness and sport"
+],
+"j-immune": [
+"guides/immune",
+"המערכת החיסונית",
+"The immune system"
+],
+"j-vitamins": [
+"guides/vitamins",
+"ויטמינים ומינרלים",
+"Vitamins and minerals"
+],
+"j-mushrooms": [
+"guides/mushrooms",
+"פטריות מרפא",
+"Medicinal mushrooms"
+],
+"j-goals": [
+"guides/goals",
+"מטרות בריאותיות",
+"Health goals"
+],
+"j-beauty": [
+"guides/beauty",
+"קוסמטיקה טבעית",
+"Natural cosmetics"
+],
+"j-intimacy": [
+"guides/intimacy",
+"בריאות מינית",
+"Sexual health"
+],
+"j-devices": [
+"guides/devices",
+"אביזרים לבית",
+"Health devices at home"
 ],
 "i-e-0": [
 "kitchen/e-0",
