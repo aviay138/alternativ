@@ -324,4 +324,4 @@ footer{border-top:1px solid var(--line);background:var(--paper)}footer .in{displ
 @media(max-width:860px){.lc.q>div:last-child{order:-1}}
 
 /* מדריכים לעומק */
-.guide .gr h3::first-letter{text-transform:uppercase}.guide .gr .vi{width:84px;height:84px}.guide .drs{display:grid;gap:12px;max-width:68ch;padding-inline-start:20px;font-size:18px;line-height:1.6}.guide .drs li:first-child{font-weight:600}.guide .sub:first-child{margin-top:0}
+.guide.on .pro,.guide article[hidden]{display:none}.guide .gr h3::first-letter{text-transform:uppercase}.guide .gr .vi{width:84px;height:84px}.guide .drs{display:grid;gap:12px;max-width:68ch;padding-inline-start:20px;font-size:18px;line-height:1.6}.guide .drs li:first-child{font-weight:600}.guide .sub:first-child{margin-top:0}

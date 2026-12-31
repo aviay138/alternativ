@@ -1,6 +1,6 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'q-reishi':1,'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
+SMALL={'bf-centaury':1,'bf-elm':1,'q-reishi':1,'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
 P='''q-spirulina|Spirulina tablets.jpg|Perdita|Public domain
 q-chlorella|Chlorella vulgaris NIES2170.jpg|NEON|CC BY-SA 3.0
 q-wheatgrass|Wheatgrass.jpg|Anthon01|CC BY-SA 3.0
@@ -308,7 +308,35 @@ b-fennel|Foeniculum vulgare - Köhler–s Medizinal-Pflanzen-148.jpg||
 b-senna|Senna alexandrina - Köhler–s Medizinal-Pflanzen-264.jpg||
 b-turmeric|Curcuma longa - Köhler–s Medizinal-Pflanzen-199.jpg||
 b-capsaicin|Capsicum annuum - Köhler–s Medizinal-Pflanzen-027.jpg||
-b-saffron|Crocus sativus - Köhler–s Medizinal-Pflanzen-194.jpg||'''
+b-saffron|Crocus sativus - Köhler–s Medizinal-Pflanzen-194.jpg||
+bf-rockrose|Sonnenröschen.jpg|Tigerente|CC BY-SA 3.0
+bf-mimulus|Mimulus guttatus 5639.JPG|Walter Siegmund|CC BY-SA 3.0
+bf-cherryplum|Wildpflaume Althof-2.jpg|An-d|CC BY-SA 3.0
+bf-aspen|PopulusTremula001.JPG|Šarūnas Šimkus|CC BY-SA 3.0
+bf-redchestnut|Aesculus × carnea Ozarow Maz 2.jpg|Svetit|CC BY-SA 4.0
+bf-cerato|Ceratostigma willmottianum kz1.jpg|Krzysztof Ziarnek|CC BY-SA 4.0
+bf-scleranthus|Scleranthus annuus eF.jpg|Fornax|Public domain
+bf-gentian|Gentiana amarella L ag1.jpg|Wikimedia Commons|Public domain
+bf-gorse|Ulex europaeus Mynydd Carningli flowers.jpg|Kieran Roy Powell|CC BY 4.0
+bf-hornbeam|Carpinus betulus - Hunsrück 001.jpg|Willow|CC BY 2.5
+bf-wildoat|Bromus ramosus IP0706072.JPG|Leo Michels|CC0
+bf-clematis|Clematis-vitalba-Waldrebe(Samenstand).jpg|Michael Gasperl|CC BY-SA 3.0
+bf-honeysuckle|Lonicera caprifolium002.jpg|Meneerke bloem|CC BY-SA 3.0
+bf-whitechestnut|Illustration Aesculus hippocastanum0 clean.jpg|Kilom691|Public domain
+bf-waterviolet|Illustration Hottonia palustris0.jpg|Wikimedia Commons|Public domain
+bf-impatiens|Impatiens glandulifera 0004.JPG|H. Zell|CC BY-SA 3.0
+bf-heather|CallunaVulgaris.jpg|Aqwis|CC BY-SA 3.0
+bf-centaury|Centaurium erythraea 220603.jpg|BerndH|CC BY-SA 3.0
+bf-walnut|Noyer centenaire en automne.JPG|Thesupermat|CC BY-SA 3.0
+bf-holly|Ilex-aquifolium (Europaeische Stechpalme-1).jpg|Jürgen Howaldt|CC BY-SA 2.0 de
+bf-larch|L'A de Bran, (1798 m) Val d'Anniviers. Europese larix (Larix decidua) 01.JPG|Dominicus Johannes Bergsma|CC BY-SA 4.0
+bf-elm|Ulmus-minor-atinia-brighton-south-east-entrance-to-preston-park.jpg|Alex Z|CC0
+bf-sweetchestnut|Chestnuts.jpg|Fir0002|GFDL 1.2
+bf-starofbeth|Ornithogalum umbellatum close-up2.jpg|Meneerke bloem|CC BY-SA 3.0
+bf-crabapple|Malus sylvestris 005.JPG|H. Zell|CC BY-SA 3.0
+bf-beech|Fagus-sylvatica-cansiglio-forest-italy.jpg|GooseCanada|CC BY-SA 4.0
+bf-belladonna|Atropa belladonna (16627871072).jpg|Joan Simon|CC BY-SA 2.0
+bf-pulsatilla|Pasque Flower (Pulsatilla vulgaris) (17022184800).jpg|Bernard DUPONT|CC BY-SA 2.0'''
 D={}
 for l in P.split('\n'):
     k,f,a,c=l.split('|')

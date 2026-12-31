@@ -1934,6 +1934,121 @@
 "אביזרים לבית",
 "Health devices at home"
 ],
+"j-naturo": [
+"guides/naturo",
+"נטורופתיה: העקרונות והכלים",
+"Naturopathy: principles and tools"
+],
+"j-body": [
+"guides/body",
+"מערכות הגוף",
+"Body systems"
+],
+"j-foods": [
+"guides/foods",
+"יסודות התזונה",
+"Nutrition basics"
+],
+"j-combos": [
+"guides/combos",
+"שילובי מזון",
+"Food combinations"
+],
+"j-diets": [
+"guides/diets",
+"שיטות תזונה",
+"Ways of eating"
+],
+"j-dietfor": [
+"guides/dietfor",
+"מה אוכלים במצבים שונים",
+"Eating for a condition"
+],
+"j-redflags": [
+"guides/redflags",
+"סימנים אדומים",
+"Red flags"
+],
+"j-plants": [
+"guides/plants",
+"מה פועל בצמח: חומרים ופעולות",
+"What works in a plant: compounds and actions"
+],
+"j-prep": [
+"guides/prep",
+"איך מכינים צמחים",
+"How to prepare herbs"
+],
+"j-blends": [
+"guides/blends",
+"שילובי צמחים",
+"Herb blends"
+],
+"j-meds": [
+"guides/meds",
+"תרופות וצמחים יחד",
+"Medicines and herbs together"
+],
+"j-labs": [
+"guides/labs",
+"בדיקות דם בשפה פשוטה",
+"Blood tests in plain words"
+],
+"j-signs": [
+"guides/signs",
+"שיטות אבחון ומה הן שוות",
+"Ways of reading the body"
+],
+"j-bach": [
+"guides/bach",
+"פרחי באך: כל 38 הפרחים",
+"Bach flowers: all 38"
+],
+"j-footmap": [
+"guides/footmap",
+"מפת כף הרגל",
+"The foot map"
+],
+"j-touch": [
+"guides/touch",
+"שיטות מגע",
+"Touch therapies"
+],
+"j-oils": [
+"guides/oils",
+"שמנים אתריים: מדריך שימוש",
+"Essential oils: how to use"
+],
+"j-psyche": [
+"guides/psyche",
+"כלים לנפש ולגוף",
+"Mind-body tools"
+],
+"j-chinese": [
+"guides/chinese",
+"רפואה סינית: תסמונות, טעמים ופורמולות",
+"Chinese medicine: patterns, flavours and formulas"
+],
+"j-remedies": [
+"guides/remedies",
+"תכשירים הומאופתיים נפוצים",
+"Common homeopathic remedies"
+],
+"j-water": [
+"guides/water",
+"מים, חום, קור ואדמה",
+"Water, heat, cold and earth"
+],
+"j-toxins": [
+"guides/toxins",
+"חומרים באוכל ובבית",
+"Substances in food and home"
+],
+"j-clinic": [
+"guides/clinic",
+"להיות מטפל, ולבחור מטפל",
+"Being and choosing a practitioner"
+],
 "i-e-0": [
 "kitchen/e-0",
 "קיווי",
