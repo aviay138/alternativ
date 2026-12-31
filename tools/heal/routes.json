@@ -2963,5 +2963,50 @@
 "rambam/b-9",
 "לגור במקום שיש בו רופא",
 "Live where there is a doctor"
+],
+"fam-tcm": [
+"ways/world-tcm",
+"רפואה סינית",
+"Chinese medicine"
+],
+"fam-ayur": [
+"ways/world-ayur",
+"איורוודה ויוגה",
+"Ayurveda and yoga"
+],
+"fam-natur": [
+"ways/world-natur",
+"נטורופתיה וצמחים",
+"Naturopathy and herbs"
+],
+"fam-diets": [
+"ways/world-diets",
+"תזונה",
+"Nutrition"
+],
+"fam-aroma": [
+"ways/world-aroma",
+"ריח, פרחים ותכשירים",
+"Scent, flowers and remedies"
+],
+"fam-massage": [
+"ways/world-massage",
+"מגע ותנועה",
+"Touch and movement"
+],
+"fam-cbt": [
+"ways/world-cbt",
+"טיפול בשיחה",
+"Talking therapy"
+],
+"fam-psyche": [
+"ways/world-psyche",
+"גוף ונפש",
+"Body and mind"
+],
+"fam-arts": [
+"ways/world-arts",
+"יצירה, סמלים ומשפחה",
+"Creating, symbols and family"
 ]
 }

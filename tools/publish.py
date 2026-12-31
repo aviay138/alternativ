@@ -26,11 +26,11 @@ def meta(t,d,url,alt,lang,typ='article',img=True):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4efe3">
 {PWA}'''
-TX={'he':dict(probs='כל הבעיות',site='נוה',home='בית',feel='תחושות',herbs='צמחי מרפא',points='נקודות לחיצה',life='מעגל החיים',make='מכינים בבית',meals='מתכונים',lab='מעבדה טבעית',all='כל העמודים',open='לפתוח באתר האינטראקטיבי',other='English',used='למה משתמשים בו, ואיך',usedp='למה לוחצים עליה, ואיך',more='עוד בנושא',care='זהירות',
+TX={'he':dict(f='{}: כל השיטות והנושאים',probs='כל הבעיות',site='נוה',home='בית',feel='תחושות',herbs='צמחי מרפא',points='נקודות לחיצה',life='מעגל החיים',make='מכינים בבית',meals='מתכונים',lab='מעבדה טבעית',all='כל העמודים',open='לפתוח באתר האינטראקטיבי',other='English',used='למה משתמשים בו, ואיך',usedp='למה לוחצים עליה, ואיך',more='עוד בנושא',care='זהירות',
  foot='מידע כללי למבוגרים, לא אבחון ולא תחליף לרופא. התוכן נכתב בעזרת בינה מלאכותית ולא נבדק על ידי איש מקצוע רפואי. לא מפסיקים תרופה בגלל משהו שנכתב כאן.',em='מד"א 101. ער"ן 1201, בכל שעה. חשד להרעלה: 04-7771900.',emh='במצב חירום',about='מה האתר הזה',upd='עודכן',
  gt='כל המדריכים של נוה: רפואה אלטרנטיבית מא׳ ועד ת׳',gd='כל עמודי האתר במקום אחד: תחושות, צמחי מרפא, נקודות לחיצה, מתכונים, שלבי החיים ומסורות מהעולם.',places='מקומות וקהילות',
  c='{}: טיפול טבעי ואלטרנטיבי, ומתי לרופא',g='{}: מה זה, איך זה עובד ומה המחקר אומר',ways='שיטות טיפול',whereami='איפה אני',h='{}: למה זה טוב, איך משתמשים ואזהרות',p='{}: איפה הנקודה, ואיך לוחצים',s='{}: מה עוזר, מה לא, ומתי לרופא',r='{}: איך מכינים בבית',z='{}: מתכון צמחי פשוט',x='{}: מה זה, מה מיוחד בו ומה אפשר ללמוד',j='{}: מדריך לעומק, מה עוזר ומה מיותר',guides='מדריכים לעומק',q='רצף לחיצות: {}',deep='עוד הסברים לעומק',worlds='נושאים'),
- 'en':dict(probs='All problems',site='Naveh',home='Home',feel='Feelings',herbs='Healing herbs',points='Pressure points',life='Circle of life',make='Make at home',meals='Recipes',lab='Natural lab',all='All pages',open='Open in the interactive site',other='עברית',used='What it is used for, and how',usedp='What it is pressed for, and how',more='More on this',care='Caution',
+ 'en':dict(f='{}: all the methods and topics',probs='All problems',site='Naveh',home='Home',feel='Feelings',herbs='Healing herbs',points='Pressure points',life='Circle of life',make='Make at home',meals='Recipes',lab='Natural lab',all='All pages',open='Open in the interactive site',other='עברית',used='What it is used for, and how',usedp='What it is pressed for, and how',more='More on this',care='Caution',
  foot='General information for adults, not a diagnosis and not a replacement for a doctor. Written with the help of AI and not reviewed by a medical professional. Do not stop a medicine because of something written here.',em='In an emergency call your local emergency number. In Israel: ambulance 101, emotional first aid 1201.',emh='In an emergency',about='About this site',upd='Updated',
  gt='All Naveh guides: alternative medicine from A to Z',gd='Every page in one place: feelings, healing herbs, pressure points, recipes, stages of life and traditions of the world.',places='Places and communities',
  c='{}: natural and alternative remedies, and when to see a doctor',g='{}: what it is, how it works and what research says',ways='Healing methods',whereami='Where am I',h='{}: benefits, how to use it, and cautions',p='{}: where the point is and how to press it',s='{}: what helps, what does not, and when to see a doctor',r='{}: how to make it at home',z='{}: a simple plant-based recipe',x='{}: what it is, what is special about it and what it teaches',j='{}: an in-depth guide, what helps and what does not',guides='In-depth guides',q='Pressing sequence: {}',deep='More in depth',worlds='Topics')}
@@ -56,7 +56,7 @@ JS=r'''([k,id,lang,X])=>{const q=document.createElement('div'),L=l=>`<span class
  if(id==='tongue'){const x=q.querySelector('#tq');x.innerHTML=TONGUE.g.map(([k,n,l])=>`<section class="sub"><h2>${n}</h2>${l.map(y=>`<article class="tres"><h3>${y[1]}</h3><p>${y[2]}</p><p>${y[3]}</p><p>${y[4]}</p><p><b>${y[5]}</b></p></article>`).join('')}</section>`).join('')+`<section class="sub">${TONGUE.flag.map(y=>`<p style="margin-top:10px"><b>${y[1]}.</b> ${y[2]}</p>`).join('')}</section>`;for(const y of q.querySelectorAll('.tn section,#tr'))y.remove();const c=q.querySelector('.chk');c?.closest('.sub').remove()}
  if(id==='dosha'){q.querySelector('.dq').innerHTML=DOSHA.map(y=>`<article><h3>${y[0]}</h3><p>${['vata','pitta','kapha'].map((z,i)=>`<a href="#g-${z}">${WAYS[z].n}</a>: ${y[i+1]}`).join('<br>')}</p></article>`).join('');q.querySelector('#dr')?.remove()}
  if(k==='v'&&/^[hg]-/.test(id))for(const n of q.querySelectorAll('details.ex'))n.open=true;
- for(const n of q.querySelectorAll('.cut'))n.classList.remove('cut');
+ for(const n of q.querySelectorAll('.cut,.off'))n.classList.remove('cut','off');
  for(const n of q.querySelectorAll('button,form,input,select,textarea,label,canvas,script,.seg,.who,.hold,.breath,.calc,[hidden],dialog,iframe'))n.remove();
  for(const n of q.querySelectorAll('a[href="#safety"],a[href="#remind"],a[href="#track"],a[href="#sheet"],a[href^="#ls-"]'))n.setAttribute('href','APP'+n.getAttribute('href'));
  for(let i=0;i<3;i++)for(const n of q.querySelectorAll('div,p,section,ul'))if(!n.textContent.trim()&&!n.querySelector('img,svg'))n.remove();
@@ -76,6 +76,7 @@ try:
         J=g.evaluate("({c:C.map(x=>x.id),h:Object.keys(HERBS),w:Object.keys(WAYS),p:Object.keys(POINTS),q:SEQ.map(x=>x.id),j:Object.keys(DP),s:STAGES.map(x=>'life-'+x.id),u:MAKE.map(x=>x[0]),z:MEALS.map(x=>x[0]),l:LAB.map(x=>x.id),i:Object.keys(BOOK).filter(x=>!/^[hpg]-/.test(x))})")
         jobs=[('v',i,i,i,None) for i in VT]+[('v',i,i,i,'c') for i in J['c']]+[('v',i,i.replace('life-','life/'),i,'s') for i in J['s']]+[('v','h-'+i,'herbs/'+i,'h-'+i,'h') for i in J['h']]+[('v','p-'+i,'points/'+i.lower(),'p-'+i,'p') for i in J['p']]+[('v','g-'+i,'ways/'+i,'g-'+i,'g') for i in J['w']]+[('v','sq-'+i,'points/for-'+i,'sq-'+i,'q') for i in J['q']]+[('v','j-'+i,'guides/'+i,'j-'+i,'j') for i in J['j']]
         jobs+=[('v','i-'+i,PRF[i[0]]+'/'+(i[2:] if i[0] in 'uzl' else i),'i-'+i,{'z':'z','u':'r','l':'r'}.get(i[0],'x')) for i in J['i']]
+        g.evaluate("location.hash='ways'");g.wait_for_timeout(200);jobs+=[('v',i,'ways/'+i.replace('fam-','world-'),i,'f') for i in g.evaluate("[...document.querySelectorAll('#wg a')].map(a=>a.getAttribute('href').slice(1)).filter(h=>h.startsWith('fam-'))")]
         for k,i,path,route,tk in jobs:
             g.evaluate(f"location.hash='{route}'");g.wait_for_timeout(60)
             o=g.evaluate(JS,[k,i,lang,TX[lang]]);o['tt']=VT[i][lang=='en'] if tk is None else TX[lang][tk].format(o['t']);o['key']=i if k=='v' else f'{k}-{i}';o['g']=tk or 'v';
@@ -135,7 +136,7 @@ urls=[BASE]
 for lang in('he','en'):
     X=TX[lang];pb=BASE+('en/' if lang=='en' else '')
     for path,o in R[lang].items():
-        par={'g':'ways','j':'guides','h':'herbs','p':'points','z':'meals','s':'life'}.get(o['g']) or (path.split('/')[0] if '/' in path else None)
+        par={'f':'ways','g':'ways','j':'guides','h':'herbs','p':'points','z':'meals','s':'life'}.get(o['g']) or (path.split('/')[0] if '/' in path else None)
         cr=[(X['home'],pb)]+([(R[lang][par]['t'],pb+par+'/')] if par else [])+[(o['t'],pb+path+'/')]
         urls.append(page(lang,path,o['tt'],cut(o['d']),o['b'],cr,o['r']))
     G=[('c',X['feel']),('j',X['guides']),('v',X['worlds']),('h',X['herbs']),('g',X['ways']),('p',X['points']),('q',X['q'].split(':')[0]),('s',X['life']),('r',X['make']),('z',X['meals']),('x',X['deep'])]
