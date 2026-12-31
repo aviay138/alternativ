@@ -1,4 +1,3 @@
-o-kiwi|Actinidia fruits.jpg|Crowhurst et al.|CC BY-SA 3.0
 o-prune|Rosales - Dried Prunus domestica d.jpg|Emőke Dénes|CC BY-SA 4.0
 o-tartcherryf|Sour cherries.jpg|Nicubunu|CC BY-SA 3.0
 o-pomegranatef|Pomegranate (opened).jpg|Ivar Leidus|CC BY-SA 4.0
@@ -89,8 +88,8 @@ o-almond|Almonds - in shell, shell cracked open, shelled, blanched.jpg|Ivar Leid
 o-cashew|Cashews.jpg|Bdieu|CC BY 3.0
 o-pistachio|Pistachio vera.jpg|THOR|CC BY 2.0
 o-hazelnut|Hazelnuts (Corylus avellana) - whole with kernels (cropped2).jpg|Ivar Leidus|CC BY-SA 4.0
-o-pecan|Carya illinoinensis.jpg|Bruce Marlin|CC BY 3.0|1
-o-brazilnut|Bertholletia excelsa compose.jpg|Lior Golgher, USDA, mauroguanandi, RoRo|CC BY-SA 4.0
+o-pecan|Roasted Pecans - Juglandaceae Carya illinoinensis (Pecan Tree).jpg|Botanyclass for catawba|CC0
+o-brazilnut|Brazil nuts 9576.jpg|Henning Schlottmann|CC BY-SA 4.0
 o-macadamia|Macadamia nuts on tree.JPG|MorePix|CC BY-SA 3.0
 o-peanut|Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg|Ivar Leidus|CC BY-SA 4.0
 o-pinenut|Pinoli.jpg|Wikimedia Commons|CC BY-SA 2.0 DE|1
