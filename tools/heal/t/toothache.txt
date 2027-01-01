@@ -1,0 +1,54 @@
+date: 2027-01-01
+icon: tooth
+kind: body
+src: שירות הבריאות הבריטי: כאב שיניים | https://www.nhs.uk/symptoms/toothache/ | NHS: toothache
+src: האקדמיה האמריקאית לרפואת ילדים: כאב שיניים | https://www.healthychildren.org/English/tips-tools/Symptom-Checker/Pages/symptomviewer.aspx?symptom=Toothache | American Academy of Pediatrics: toothache
+src: סקירה 2025: צמחים לכאבי שיניים | https://pmc.ncbi.nlm.nih.gov/articles/PMC12659986 | 2025 review: herbs for dental pain
+== he
+n: כאב שיניים
+s: שן שיניים כאב שן חניכיים עששת חור בשן סתימה שן בינה מורסה אבצס רגישות בשיניים ציפורן
+i: שן שכואבת כמעט תמיד צריכה רופא שיניים. מה שכאן מקל עד התור, ולא מתקן את הסיבה.
+what: חיידקים הופכים סוכר לחומצה, והחומצה פותחת חור באמייל. כשהוא מגיע לשכבה שמתחת, קור ומתוק מכאיבים לרגע. כשהעצב עצמו דלוק, הכאב פועם, נמשך ומעיר בלילה.
+what: אם העצב מת, הכאב יכול להיעלם והזיהום ממשיך אל העצם ויוצר מורסה. יש גם סיבות אחרות: סדק, סתימה גבוהה, חריקת שיניים, שן בינה, או סינוסים דלוקים שמכאיבים לכמה שיניים עליונות יחד.
+now: מעבירים חוט דנטלי פעם אחת, בעדינות, משני צידי השן. לפעמים זה אוכל שנתקע.
+now: שוטפים את הפה במים חמימים עם חצי כפית מלח לכוס, ויורקים.
+now: מניחים קור עטוף בבד על הלחי, 20 דקות, ובינתיים קובעים תור לרופא שיניים.
+help: רופא שיניים | הדבר היחיד שמטפל בסיבה: סתימה, ניקוי, טיפול שורש או ניקוז. | 3
+help: משכך כאבים פשוט | פרצטמול או איבופרופן, לפי העלון ואחרי שבודקים שהם מתאימים לכם. לא מניחים אספירין על החניכיים, הוא שורף אותן. | 3
+help: ציפורן | ציפורן שלמה ליד השן כמה דקות, או תכשיר שיניים מוכן. אאוגנול, החומר שבה, הקל על כאב בכמה ניסויים אצל רופאי שיניים. לשימוש בבית ההוכחה חלשה יותר. | 2 | h-clove
+help: שטיפה במי מלח | כמה פעמים ביום, ויורקים. לא לילדים, שעלולים לבלוע. | 1
+help: LI4, נקודת הפנים והפה | שתיים־שלוש דקות בכל יד. לא בהיריון. דיקור נבדק לכאבי שיניים ורוב המחקרים חיוביים, אבל לחיצה עצמית כמעט לא נבדקה. | 1 | p-LI4
+help: מרווה לחניכיים רגישות | חליטה חזקה שהתקררה. שוטפים ויורקים. | 1 | h-sage
+help: אוכל רך, לא חם ולא קר | לועסים בצד השני ומוותרים על מתוק עד הטיפול. | 1 | i-z-peas
+help: שמן ציפורן ישר מהבקבוק | צורב את החניכיים ואת הלשון. אצל פעוטות, בליעה של 10 מ"ל גרמה לכשל כבד. | 0
+help: לחכות שזה יעבור לבד | כאב שנעלם פתאום לא אומר שהזיהום נגמר. | 0
+trad: צפון אמריקה | עמי המישורים לעסו שורש אכינצאה לכאב שיניים, כי הוא מעקצץ ומקהה את הפה.
+live: מצחצחים פעמיים ביום במשחה עם פלואור, מנקים בין השיניים, ואוכלים מתוק עם הארוחה ולא בין הארוחות. בקיעת שיניים: טבעת נשיכה מוצקה או מטלית קרה, בלי ג׳ל מרדים, בלי טבליות ובלי שרשרת ענבר.
+dr: נפיחות סביב העין, בצוואר או מתחת ללשון, או קושי לנשום, לבלוע או לדבר: מיון
+dr: חום, לחי או לסת נפוחות, או טעם רע בפה: רופא שיניים היום
+dr: כאב שנמשך יותר מיומיים, או שלא נרגע במשכך כאבים. אצל ילד, יותר מיממה
+dr: כאב בלסת עם לחץ בחזה, הזעה או קוצר נשימה יכול לבוא מהלב: 101
+== en
+n: Toothache
+s: tooth teeth toothache gums cavity filling wisdom tooth abscess sensitive teeth dental clove
+i: A tooth that hurts almost always needs a dentist. What is here eases things until the appointment, and does not fix the cause.
+what: Bacteria turn sugar into acid, and the acid opens a hole in the enamel. When it reaches the layer beneath, cold and sweet hurt for a moment. When the nerve itself is inflamed, the pain throbs, lasts and wakes you at night.
+what: If the nerve dies, the pain can vanish while the infection moves on to the bone and forms an abscess. There are other causes too: a crack, a high filling, grinding, a wisdom tooth, or inflamed sinuses that make several upper teeth hurt together.
+now: Floss once, gently, on both sides of the tooth. Sometimes it is stuck food.
+now: Rinse your mouth with warm water and half a teaspoon of salt to a glass, and spit it out.
+now: Put something cold, wrapped in cloth, on the cheek for 20 minutes, and meanwhile book a dentist.
+help: A dentist | The only thing that treats the cause: a filling, cleaning, root canal or draining. | 3
+help: Simple pain relief | Paracetamol or ibuprofen, by the leaflet and after checking that they suit you. Do not lay aspirin on the gum, it burns it. | 3
+help: Clove | A whole clove beside the tooth for a few minutes, or a ready dental product. Eugenol, the substance in it, eased pain in a few trials at the dentist. For home use the proof is weaker. | 2 | h-clove
+help: Salt water rinse | A few times a day, and spit. Not for children, who may swallow it. | 1
+help: LI4, the face and mouth point | Two to three minutes on each hand. Not in pregnancy. Acupuncture has been tested for dental pain and most studies are positive, but self-pressure has hardly been tested. | 1 | p-LI4
+help: Sage for sore gums | A strong infusion, cooled. Rinse and spit. | 1 | h-sage
+help: Soft food, not hot or cold | Chew on the other side and skip sweets until the treatment. | 1 | i-z-peas
+help: Clove oil straight from the bottle | It burns the gums and tongue. In toddlers, swallowing 10 ml caused liver failure. | 0
+help: Waiting for it to pass | Pain that suddenly vanishes does not mean the infection is over. | 0
+trad: North America | Plains peoples chewed echinacea root for toothache, because it tingles and dulls the mouth.
+live: Brush twice a day with fluoride toothpaste, clean between the teeth, and eat sweets with a meal and not between meals. Teething: a solid teething ring or a cold cloth, no numbing gel, no tablets and no amber necklace.
+dr: Swelling around the eye, in the neck or under the tongue, or trouble breathing, swallowing or speaking: emergency room
+dr: Fever, a swollen cheek or jaw, or a bad taste in the mouth: a dentist today
+dr: Pain that lasts more than two days, or does not settle with pain relief. In a child, more than a day
+dr: Jaw pain with chest pressure, sweating or short breath can come from the heart: call an ambulance

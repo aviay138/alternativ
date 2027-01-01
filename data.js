@@ -46,7 +46,8 @@ const SRC = {
   ashw: ['NIH: אשווגנדה', 'https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional/'],
   acufat: ['JAMA Oncology: לחיצה עצמית ועייפות', 'https://pubmed.ncbi.nlm.nih.gov/27388752/'],
   selfacu: ['סקירה: לחיצה עצמית להקלת תסמינים', 'https://pubmed.ncbi.nlm.nih.gov/25637155/'],
-  adhd: ['NCCIH: קשב וגישות משלימות', 'https://nccih.nih.gov/health/providers/digest/adhd-science']
+  adhd: ['NCCIH: קשב וגישות משלימות', 'https://nccih.nih.gov/health/providers/digest/adhd-science'],
+  mignma: ["סקירה, נובמבר 2026: ויטמינים למניעת מיגרנה", "https://painresearchforum.org/paper/comparative-efficacy-of-vitamins-and-nutraceuticals-for-migraine-prevention-a-systematic-review-and-network-meta-analysis-of-randomized-controlled-trials"]
 };
 
 // f = מצבים שבהם צריך לבדוק עם רופא או רוקח לפני שימוש. q = מונח חיפוש למחקרים
@@ -74,7 +75,7 @@ const HERBS = {
   chestnut: { n: 'ערמון סוסים (תמצית)', l: 'Aesculus hippocastanum', t: 'רגליים כבדות, ורידים', w: 'רק תמצית מתוקננת. הזרעים והקליפה הגולמיים רעילים.', f: ['blood', 'preg', 'liver', 'kidney', 'child', 'diab'], q: 'horse chestnut seed extract', k: 'leaf' },
   sjw: { n: 'היפריקום (פרע)', l: 'Hypericum perforatum', t: 'דיכאון קל עד בינוני', w: 'מחליש תרופות רבות, ובהן גלולות. עם נוגדי דיכאון יכול לגרום לתסמונת סרוטונין מסכנת חיים. לא להתחיל בלי רופא או רוקח.', f: ['any', 'ssri', 'pill', 'blood', 'preg', 'sed', 'bp', 'thyroid', 'surg', 'child'], q: "St. John's wort", k: 'daisy' },
   saffron: { n: 'זעפרן (תמצית)', l: 'Crocus sativus', t: 'מצב רוח', w: 'לא לשלב עם נוגדי דיכאון בלי רופא. מינון גבוה מסוכן.', f: ['ssri', 'preg', 'blood', 'bp'], q: 'saffron', k: 'daisy' },
-  ashwagandha: { n: 'אשווגנדה', l: 'Withania somnifera', t: 'מתח, שינה', w: 'נבדקה עד כשלושה חודשים. דווחו מקרים נדירים של פגיעה בכבד, והיא משפיעה על בלוטת התריס.', f: ['preg', 'thyroid', 'liver', 'sed', 'diab', 'bp', 'surg', 'child', 'any'], q: 'ashwagandha', k: 'root' },
+  ashwagandha: { n: 'אשווגנדה', l: 'Withania somnifera', t: 'מתח, שינה', w: "נבדקה עד כשלושה חודשים, ומשפיעה על בלוטת התריס. פגיעה בכבד היא נדירה אבל אמיתית: ביולי 2026 פרסמה רשות התרופות האוסטרלית התרעה נוספת, אחרי מקרים שכללו ארבעה אשפוזים. לא למי שיש או הייתה לו מחלת כבד. עור צהוב, שתן כהה או גרד חזק: להפסיק ולגשת לרופא באותו יום.", f: ['preg', 'thyroid', 'liver', 'sed', 'diab', 'bp', 'surg', 'child', 'any'], q: 'ashwagandha', k: 'root' },
   ginseng: { n: "ג'ינסנג", l: 'Panax ginseng', t: 'עייפות', w: 'יכול להפריע לשינה ולהשפיע על סוכר ועל דילול דם.', f: ['blood', 'diab', 'preg', 'bp', 'surg', 'child', 'ssri'], q: 'ginseng', k: 'root' },
   rhodiola: { n: 'רודיולה', l: 'Rhodiola rosea', t: 'עייפות, מתח', w: 'המחקרים קטנים ואיכותם נמוכה. יכולה לעורר מדי.', f: ['ssri', 'preg', 'bp', 'diab'], q: 'Rhodiola rosea', k: 'umbel' },
   feverfew: { n: 'בת־חרצית (פיברפיו)', l: 'Tanacetum parthenium', t: 'מניעת מיגרנה', w: 'לא בהיריון. לא להפסיק בבת אחת אחרי שימוש ממושך.', f: ['preg', 'blood', 'aster', 'surg', 'child'], q: 'feverfew', k: 'daisy' },
@@ -128,7 +129,7 @@ const C = [
     i: 'כאב פועם, לרוב בצד אחד, עם בחילה או רגישות לאור ולרעש.',
     now: ['היכנסו לחדר חשוך ושקט, והניחו קומפרס קר על המצח או העורף.', "לגמו ג'ינג'ר אם יש בחילה.", 'אם יש לכם תרופה למיגרנה, היא עובדת הכי טוב בתחילת ההתקף.'],
     r: [['t', 'דיקור למניעה', 'סדרת טיפולים בין ההתקפים, לא רק בזמן כאב. סקירות מצאו הפחתה בתדירות.', 3, 'pain'],
-      ['f', 'magnesium', 'למניעה, אחרי תיאום עם רופא. ההשפעה, אם יש, מופיעה אחרי שבועות.', 2], ['f', 'riboflavin', 'למניעה, בדרך כלל שלושה חודשים לפני שמחליטים אם זה עוזר.', 2],
+      ['f', 'riboflavin', "למניעה, בתיאום עם רופא. סקירה מנובמבר 2026, 20 ניסויים: כשני התקפים פחות בחודש אצל מבוגרים, בוודאות בינונית. מחליטים אם זה עוזר אחרי כשלושה חודשים.", 2, 'mignma'], ['f', 'magnesium', "למניעה, והמחקר סותר. אותה סקירה מנובמבר 2026 לא מצאה בו תועלת, וסקירות קודמות כן. רק אחרי תיאום עם רופא.", 2, 'mignma'],
       ['h', 'ginger', 'חליטה או מוצר מוכן בתחילת התקף.', 2], ['h', 'feverfew', 'למניעה בלבד. התוצאות במחקרים מעורבות.', 2],
       ['m', 'פעילות אירובית קבועה', 'הליכה מהירה, שחייה או אופניים, שלוש פעמים בשבוע. לא בזמן התקף.', 2],
       ['p', 'PC6', 'לבחילה שמלווה את ההתקף, שתיים־שלוש דקות.', 2, 'pc6'], ['h', 'butterbur', 'היה פופולרי למניעה. היום לא מומלץ בגלל הכבד.', 0]],

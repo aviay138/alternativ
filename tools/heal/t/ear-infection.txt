@@ -1,0 +1,53 @@
+date: 2027-01-01
+icon: ear
+kind: body
+src: האקדמיה האמריקאית לרפואת ילדים: כאב אוזניים | https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Earache | American Academy of Pediatrics: earache
+src: קוקריין: אנטיביוטיקה ודלקת אוזן תיכונה בילדים | https://www.cochrane.org/evidence/CD000219_antibiotics-acute-middle-ear-infection-acute-otitis-media-children | Cochrane: antibiotics for middle ear infection in children
+== he
+n: כאב אוזניים ודלקת אוזניים
+s: אוזן אוזניים כאב אוזן דלקת אוזניים אוזן סתומה לחץ באוזן אוזן שחיין נוזלים תינוק מושך באוזן
+i: כאב בתוך האוזן או סביבה. אצל ילדים זו לרוב דלקת אחרי נזלת. אצל מבוגרים הוא מגיע לא פעם מהלסת, מהשיניים או מהגרון.
+what: האוזן התיכונה היא חלל קטן שמתאוורר דרך צינור דק אל האף. בהצטננות או באלרגיה הצינור נסתם, נוזל מצטבר ולוחץ על עור התוף. אצל ילדים הצינור קצר ושטוח יותר, ולכן זה קורה להם יותר.
+what: אוזן שחיין היא סיפור אחר: דלקת בעור של התעלה החיצונית, אחרי לחות או שריטה, ומשיכה באפרכסת מכאיבה. ואם האוזן נראית תקינה בבדיקה, מחפשים בלסת, בשיניים, בגרון ובצוואר.
+now: מניחים מטלית קרירה או חמימה, לא חמה, על האוזן מבחוץ, עד 20 דקות.
+now: יושבים, או שוכבים עם הראש מורם. בשכיבה שטוחה הלחץ גובר לא פעם.
+now: לא מכניסים כלום לאוזן: לא מקלון, לא שמן ולא טיפות, עד שבודקים שעור התוף שלם.
+help: משכך כאבים פשוט | פרצטמול או איבופרופן, לפי העלון ואחרי שבודקים שהם מתאימים לכם. לילדים, לפי הנחיית רופא או רוקח. זה הצעד הראשון, עם אנטיביוטיקה ובלעדיה. | 3
+help: בדיקה, ולפעמים המתנה | רוב דלקות האוזן התיכונה אצל ילדים חולפות לבד. אנטיביוטיקה לא הקלה על הכאב ביממה הראשונה, ואחר כך עזרה למעטים. אחרי בדיקה הרופא יכול להציע יומיים־שלושה של מעקב. | 3 | i-k-antib
+help: מסטיק עם קסיליטול, למניעה | לילדים בריאים שכבר יודעים ללעוס. בסקירת קוקריין חלו 22 מתוך 100 במקום 30, אבל זה לא עזר כשהתחילו בזמן הצטננות. רעיל מאוד לכלבים. | 2
+help: מטלית קרירה או חמימה | על האוזן מבחוץ, 20 דקות לכל היותר. יש מי שקור נעים לו, ויש מי שחום. | 1
+help: GB20, כשהעורף והלסת תפוסים | לחיצה של דקה, בנשיפה ארוכה. | 1 | p-GB20
+help: קומפרס קמומיל למבוגרים | מטלית סחוטה היטב על האוזן מבחוץ. לא מטפטפים לתוך האוזן. | 1 | h-chamomile
+help: טיפות שמן או צמחים בלי בדיקה | אין הוכחה טובה שהן עוזרות לכאב, ואם יש חור בעור התוף הן עלולות להזיק. | 0
+help: נר אוזניים | לא מוציא שעווה ולא לחץ, ועלול לגרום לכוויה ולפגיעה בעור התוף. | 0
+trad: אירופה | בצל חמים עטוף בבד, על האוזן מבחוץ. זה כמעט לא נבדק, וכנראה שהחום הוא מה שמרגיע.
+live: שוטפים ידיים, לא מעשנים ליד ילדים, ומטפלים באף סתום. אחרי שחייה מייבשים במגבת ולא במקלון. בנחיתה לועסים, בולעים או מפהקים. תינוקות: בלי טיפות, שמן, צמח או כרית חמה.
+dr: נפיחות או אודם מאחורי האוזן, עורף נוקשה, בלבול, הליכה לא יציבה או פנים צנוחות בצד אחד: מיון
+dr: תינוק מתחת לגיל חצי שנה עם חשד לכאב אוזן: עוד היום. חום של 38 ומעלה מתחת לגיל שלושה חודשים: מיון
+dr: הפרשה, ירידה בשמיעה או סחרחורת חזקה, חום גבוה, או כאב חזק שלא נרגע שעתיים אחרי משכך: היום
+dr: כל כאב אוזן אצל ילד: רופא תוך יממה. אצל מבוגר, אם נמשך יותר משלושה ימים
+dr: סוכרת או מערכת חיסון חלשה עם כאב אוזן: לא לחכות
+== en
+n: Earache and ear infection
+s: earache ear pain ear infection otitis media blocked ear pressure swimmers ear fluid baby pulling ear
+i: Pain in the ear or around it. In children it is usually an infection after a cold. In adults it often comes from the jaw, the teeth or the throat.
+what: The middle ear is a small space aired through a thin tube to the nose. In a cold or allergy the tube blocks, fluid gathers and presses on the eardrum. In children the tube is shorter and flatter, so it happens to them more.
+what: Swimmer's ear is another story: an infection in the skin of the outer canal, after damp or a scratch, and pulling the outer ear hurts. And if the ear looks fine when checked, look to the jaw, teeth, throat and neck.
+now: Put a cool or warm, not hot, cloth on the outside of the ear, for up to 20 minutes.
+now: Sit, or lie with the head raised. Pressure often grows when lying flat.
+now: Put nothing in the ear: no cotton bud, no oil and no drops, until someone has checked that the eardrum is whole.
+help: Simple pain relief | Paracetamol or ibuprofen, by the leaflet and after checking that they suit you. For children, as a doctor or pharmacist directs. This is the first step, with or without antibiotics. | 3
+help: A check, and sometimes waiting | Most middle ear infections in children pass on their own. Antibiotics did not ease pain in the first day, and later helped only a few. After a check, the doctor may offer two or three days of watching. | 3 | i-k-antib
+help: Chewing gum with xylitol, for prevention | For healthy children who can already chew gum. In a Cochrane review 22 in 100 fell ill instead of 30, but it did not help when started during a cold. Very poisonous to dogs. | 2
+help: A cool or warm cloth | On the outside of the ear, 20 minutes at most. Some like cold and some like warmth. | 1
+help: GB20, when the neck and jaw are tight | Press for one minute, with a long breath out. | 1 | p-GB20
+help: Chamomile compress for adults | A well wrung cloth on the outside of the ear. Nothing drips into the ear. | 1 | h-chamomile
+help: Oil or herbal drops without a check | There is no good proof that they ease the pain, and if there is a hole in the eardrum they can do harm. | 0
+help: Ear candle | It removes neither wax nor pressure, and can burn you and damage the eardrum. | 0
+trad: Europe | A warm onion wrapped in cloth, on the outside of the ear. It has hardly been studied, and the warmth is probably what soothes.
+live: Wash hands, do not smoke near children, and care for a blocked nose. After swimming dry with a towel and not a cotton bud. On landing chew, swallow or yawn. Babies: no drops, oil, herb or hot pad.
+dr: Swelling or redness behind the ear, a stiff neck, confusion, unsteady walking or a face drooping on one side: emergency room
+dr: A baby under six months who may have ear pain: today. A fever of 38 or more under three months: emergency room
+dr: Discharge, loss of hearing or strong dizziness, a high fever, or strong pain not eased two hours after pain relief: today
+dr: Any earache in a child: a doctor within a day. In an adult, if it lasts more than three days
+dr: Diabetes or a weak immune system with earache: do not wait
