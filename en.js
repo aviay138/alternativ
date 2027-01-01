@@ -2577,7 +2577,7 @@ const TR_EN={
 "אורגת בנול גב, כמו לפני אלפי שנים. הרי גואטמלה, 1978":"Weaving on a backstrap loom, as in ancient times. Highland Guatemala, 1978",
 "אנשי האחווה של מאיה קיצ׳ה בתהלוכה, 2014":"Members of a K’iche’ Maya brotherhood in procession, 2014",
 "יום שוק: חצאיות ארוגות וחגורות רקומות, 2023":"Market day: woven skirts and embroidered sashes, 2023",
-"ריקוד הקצאלים בקואצלן, עם כתרים של נוצות ונייר. מקסיקו, 2012":"The dance of the Quetzals in Cuetzalan, with great round crowns. Mexico, 2012",
+"ריקוד הקצאלים בקואצלן, עם כתרים עגולים וגדולים. מקסיקו, 2012":"The dance of the Quetzals in Cuetzalan, with great round crowns. Mexico, 2012",
 "אישה בלבוש הלבן של קואצלן, 2010":"A woman in the white dress of Cuetzalan, 2010",
 "הוולאדורס: טקס קדום שבו יורדים מעמוד גבוה במעגלים, 2016":"The voladores: an ancient rite of circling down from a tall pole, 2016",
 "האוכל המסורתי של הרי סונגוליקה, עם שמות בנאהואטל, 2018":"Traditional food of the Zongolica mountains, labelled in Nahuatl, 2018",
