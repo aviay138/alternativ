@@ -5,4 +5,5 @@ addEventListener('scroll',up,{passive:true});up();const shut=()=>{H.classList.re
 document.addEventListener('error',e=>{const i=e.target,f=i.closest?.('.pho'),n=+(i.dataset.n||0);if(f&&n<3){i.dataset.n=n+1;setTimeout(()=>{i.src=i.src},1200*(n+1)+Math.random()*1500);return}if(f){f.closest('.ph.two')?.classList.remove('two');f.remove()}},true)})();
 
 /* GoatCounter: anonymous visit counts, no cookies. Dashboard: https://alternativ.goatcounter.com */
-if(/(github\.io|avihaydigital\.com)$/.test(location.hostname)&&!window.__gcAlt){window.__gcAlt=1;var g=document.createElement('script');g.async=true;g.src='//gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://alternativ.goatcounter.com/count');document.head.appendChild(g)}
+if(/[?&]gc_off=1/.test(location.search)){document.cookie='gc_off=1;path=/;domain=.avihaydigital.com;max-age=315360000;samesite=lax'};
+if(/(github\.io|avihaydigital\.com)$/.test(location.hostname)&&!window.__gcAlt&&!/(^|;\s*)gc_off=1/.test(document.cookie)){window.__gcAlt=1;var g=document.createElement('script');g.async=true;g.src='//gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://alternativ.goatcounter.com/count');document.head.appendChild(g)}
