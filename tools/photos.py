@@ -1,7 +1,70 @@
 # תצלומים מוויקישיתוף: מפתח | קובץ | צלם | רישיון. נבנה ל־site/photos.js
 import json,hashlib
-SMALL={'bf-centaury':1,'bf-elm':1,'q-reishi':1,'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
-P='''q-spirulina|Spirulina tablets.jpg|Perdita|Public domain
+SMALL={'n0-4':1,'n1-5':1,'n2-0':1,'n2-1':1,'n2-2':1,'n2-3':1,'n2-4':1,'n4-3':1,'n6-1':1,'n8-3':1,'n8-4':1,'n10-1':1,'bf-centaury':1,'bf-elm':1,'q-reishi':1,'q-wheatgrass':1,'q-kimchi':1,'q-chaga':1,'j-gut':1,'g-acup':1,'g-reiki':1,'h-feverfew':1,'o-muna':1,'o-croton':1,'o-eucal':1,'h-clove':1,'h-anise':1,'h-blackpepper':1,'h-myrrh':1,'h-nettle':1,'h-linden':1,'h-astragalus':1,'h-schisandra':1,'h-eucalyptus':1,'h-boswellia':1,'h-bilberry':1,'h-andrographis':1,'h-eleuthero':1,'h-zuta':1,'h-fig':1,'h-eyebright':1,'h-angelica':1,'h-mustard':1,'h-oak':1,'h-slipperyelm':1,'h-flax':1,'h-aronia':1,'h-grape':1,'h-tartcherry':1,'h-haritaki':1,'h-arjuna':1,'h-longpepper':1,'h-sandalwood':1,'h-tamarind':1,'h-nard':1,'h-baikal':1,'h-notoginseng':1,'h-danshen':1,'h-nutmeg':1,'h-guava':1,'h-jasmine':1,'h-sesame':1}  # מקור צר מ־960: 1 = להשתמש במקור
+P='''n0-0|Quechua woman spinning and her children Peru.jpg|Peter van der Sluijs|CC BY-SA 3.0
+n0-1|Chinchero.- Drop spinning by woman.jpg|Pierre André Leclercq|CC BY-SA 4.0
+n0-2|Aymara ceremony copacabana 1.jpg|Kilobug|CC BY-SA 3.0
+n0-3|La paz 1911b.jpg|Yves Picq|CC BY-SA 3.0
+n0-4|Quechua Woman in Peru.JPG|Alexander Fiebrandt|CC BY-SA 2.0 DE
+n0-5|Mujeres en el carnaval de K’uchu Muela, Villa Rivero.jpg|Nicaela Phuyu|CC BY-SA 4.0
+n1-0|Shipibo ladies.jpg|Aetheling1125|CC BY-SA 3.0
+n1-1|Shipibo-art-2.jpg|Luke Hancock|CC0
+n1-2|Conibo am Rio Ucayali, circa 1888.jpg|Charles Kroehle|Public domain
+n1-3|Chaman Shipibo.jpg|Anthony Baratier|CC BY-SA 4.0
+n1-4|Don José Vela, sopla (icara) su maraca shipiba-2016.jpg|Kristi Denby, Centro Takiwasi|CC BY-SA 4.0
+n1-5|Shipiba.jpg|Baybizito1234|CC BY-SA 4.0
+n2-0|Benki Piyãko - Asháninka - ©NST-8500.jpg|Nelly Stul|CC BY-SA 4.0
+n2-1|Asháninka Dance.jpg|Carly Rojas|CC BY-SA 2.0
+n2-2|Asháninka group photograph, circa 1925.jpg|Ferdinand Anthony Stahl|Public domain
+n2-3|An Asháninka man, photographed by Charles Kroehle.jpg|Charles Kroehle|Public domain
+n2-4|Mujer Ashaninka del Perú.jpg|Joshua Martinez Z|CC BY-SA 4.0
+n3-0|FOTO DE HOMBRE KICHWA amazonico.jpg|Sergio Carranza Basantes|CC BY-SA 4.0
+n3-1|JANETH SALAZAR GREFA MUJER KICHWA AMAZONICA.jpg|Sergio Carranza Basantes|CC BY-SA 4.0
+n3-2|Patricia Gualinga (cropped).jpg|Climate Alliance|CC BY 2.0
+n3-3|Mujeres Kichwa lamistas en vestimentas tradicionales.jpg|Martín Huamán, Centro Takiwasi|CC BY-SA 4.0
+n3-4|Músicos kichwa lamistas.jpg|Martín Huamán, Centro Takiwasi|CC BY-SA 4.0
+n4-0|Mujeres mapuches en la entrega terreno a Comunidad Mapuche Lorenzo Quintrileo de Tirúa.jpg|Ministerio Bienes Nacionales|CC BY 2.0
+n4-1|Mapuche Machis.jpg|Unknown author|Public domain
+n4-2|Mapuche medicine women treating a patient.jpg|Women of all Nations|Public domain
+n4-3|Mujer Mapuche.jpg|Gustavo Milet Ramírez|Public domain
+n4-4|Kultrun.jpg|Cosmosanchez|CC BY-SA 4.0
+n4-5|Trapelakucha mapuche.jpg|Nicolescribe|CC BY-SA 4.0
+n4-6|Mapuches choreros celebraron el We Tripantu.jpg|Gastón Saavedra|CC BY-SA 2.0
+n5-0|Traditional guarani clothes.jpg|FrankOWeaver|CC BY-SA 3.0
+n5-1|Ña Silvia, spiritual leader of Pai Tavytera Indians in Amambay, inside traditional guarani hut.jpg|FrankOWeaver|CC BY-SA 3.0
+n5-2|Mujeres Indígenas Guaraní.jpg|Mamaguasu|CC BY-SA 4.0
+n5-3|Produção de artesanato na Tekoa Itakupe - Jaraguá, Terra indígena Guarani Mbya.jpg|Odara Santos|CC BY-SA 4.0
+n5-4|Pai tavytera roga house of guarani indian.JPG|FrankOWeaver|CC BY-SA 3.0
+n6-0|Chichicastenango Market (Guatemala, March 2020) - 2 women.jpg|Bruno Rijsman|CC BY-SA 2.0
+n6-1|Guatemalan woman hand loom 1970s.jpg|Steve Richards (YoTuT)|CC BY 2.0
+n6-2|Chichicastenango market, confraternity members (15932984856).jpg|Arian Zwegers|CC BY 2.0
+n6-3|Sellers in Chichicastenango Market.jpg|AnjaliSanders|CC BY-SA 4.0
+n7-0|Danza Los Quetzales de Cuetzalan.jpg|Luce051|CC BY-SA 4.0
+n7-1|Mujer indígena de Cuetzalan.JPG|Noyolcont|CC BY-SA 3.0
+n7-2|Voladores de Yohualichan.jpg|Francisco Popoca|CC BY-SA 4.0
+n7-3|Muestra de Cocina tradicional nahua de la Sierra de Zongolica, Veracruz 01.jpg|Isaacvp|CC BY-SA 4.0
+n7-4|Casa y Habitante de Cuetzalan, Puebla.jpg|Samantha Barajas|CC BY-SA 4.0
+n8-0|History of the discovery and conquest of Costa Rica (1913) (14783305763).jpg|R. Fernández Guardia, 1913|No restrictions
+n8-1|Palenque bribri. Costa Rica.jpg|Everjean|CC BY 2.0
+n8-2|History of the discovery and conquest of Costa Rica (1913) (14763101702).jpg|R. Fernández Guardia, 1913|No restrictions
+n8-3|Cacao artesanal en Yorkin Costa Rica.JPG|Axxis10|CC BY-SA 3.0
+n8-4|Rattle MET midp89.4.677.jpg|The Metropolitan Museum of Art|CC0
+n8-5|DíaDelIndígena.JPG|MJPRDP|CC BY 3.0 US
+n9-0|Kunawoman.jpg|Imakjak|CC BY-SA 2.5
+n9-1|Mola Guna, Panamá.jpg|Harminon2|CC BY 4.0
+n9-2|The shaman of the Kuna people.jpg|Mijail Lopez|CC BY-SA 4.0
+n9-3|Kuna Yala (2005) 06.jpg|LBM1948|CC BY-SA 4.0
+n9-4|Kuna yala.jpg|Immersia|CC BY-SA 3.0
+n10-0|Garifuna dancers in Dangriga, Belize.jpg|Rick Goldman|CC BY-SA 2.0
+n10-1|Garifuna SanIsidro 1996-05 2.jpg|Wikimedia Commons|CC BY-SA 3.0
+n10-2|GarifunaDrummers.jpg|Mike Murga|CC BY 2.0
+n10-3|BelizeanGarifuna.jpg|Yeshvir Daamineni|CC BY 2.0
+n10-4|Garifuna Celebration, 19th November, Dangriga, Belize.jpg|Garinagu Melivn|CC BY 4.0
+points|Ming Bronze Acupuncture Statue (9834291045).jpg|Gary Todd|CC0
+tongue|Person with tongue sticking out.jpg|Tommas Gunnarsson|CC BY-SA 4.0
+dance|Sunset Party Dancing Girl Silhouette.jpg|D. Sharon Pruitt|CC BY 2.0
+guides|Old books - old textures.jpg|Tom Woodward|CC BY-SA 2.0
+q-spirulina|Spirulina tablets.jpg|Perdita|Public domain
 q-chlorella|Chlorella vulgaris NIES2170.jpg|NEON|CC BY-SA 3.0
 q-wheatgrass|Wheatgrass.jpg|Anthon01|CC BY-SA 3.0
 q-kelp|Kelp In Freycinet Tasmania.jpg|Bjørn Christian Tørrissen|CC BY-SA 3.0
