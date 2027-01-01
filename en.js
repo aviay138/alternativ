@@ -2540,6 +2540,8 @@ const TR_EN={
 "מצב טוב. אין כאן סימן שמבקש שינוי.":"All good. No sign here asks for change.",
 "ציור: האטלס של קהלר, 1887":"Drawing: Köhler's atlas, 1887",
 "צילום:":"Photo:",
+"קרדיט לצילומים":"Photo credits",
+"אקסטטיק דאנס, נקודות לחיצה, קריאת הלשון והמדריכים לעומק עברו לריבועים הראשיים בדף הבית.":"Ecstatic dance, pressure points, tongue reading and the in-depth guides moved to the main squares on the home page.",
 "העיגול: כל יסוד מזין את הבא. הכוכב: כל יסוד מרסן אחר.":"The circle: each element feeds the next. The star: each element restrains another.",
 "אש":"Fire",
 "אדמה":"Earth",
