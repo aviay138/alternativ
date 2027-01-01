@@ -1,0 +1,12 @@
+diff --git a/index.html b/index.html
+index 617425a..016cdfc 100644
+--- a/index.html
++++ b/index.html
+@@ -78,6 +78,6 @@
+  if(/[?&]gc_off=1/.test(location.search)){document.cookie='gc_off=1;path=/;domain=.avihaydigital.com;max-age=315360000;samesite=lax'}
+   
+ /* GoatCounter: anonymous visit counts, no cookies. Dashboard: https://alternativ.goatcounter.com */
+-(function(){if(!/(github\.io|avihaydigital\.com)$/.test(location.hostname)||window.__gcAlt)return;window.__gcAlt=1;var g=document.createElement('script');g.async=true;g.src='//gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://alternativ.goatcounter.com/count');document.head.appendChild(g)})();
++(function(){if(!/(github\.io|avihaydigital\.com)$/.test(location.hostname)||window.__gcAlt||/(^|;\s*)gc_off=1/.test(document.cookie))return;window.__gcAlt=1;var g=document.createElement('script');g.async=true;g.src='//gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://alternativ.goatcounter.com/count');document.head.appendChild(g)})();
+ </script>
+ </body></html>
